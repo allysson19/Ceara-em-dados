@@ -1,4 +1,3 @@
-/* Fontes locais (sem depender do Google Fonts) */
 @font-face {
   font-family: "Inter";
   font-style: normal;
@@ -576,7 +575,6 @@ dd small {
     width: 100%;
   }
 }
-/* Legenda por categorias (indicadores de contagem com poucos valores) */
 .leg.leg-discrete {
   display: flex;
   flex-wrap: wrap;
@@ -601,7 +599,6 @@ dd small {
   border: 1px solid var(--ln);
 }
 
-/* Marcadores de hospitais no mapa */
 #map .ponto {
   cursor: pointer;
 }
@@ -620,7 +617,6 @@ dd small {
   pointer-events: none;
 }
 
-/* ---------- Lista de indicadores: busca + grupos recolhíveis ---------- */
 #busca {
   width: 100%;
   margin: 4px 0 10px;
@@ -723,7 +719,6 @@ details[hidden] {
   display: none;
 }
 
-/* Cartão do município */
 .card .cgs {
   margin-top: 4px;
 }
@@ -735,7 +730,6 @@ details.cg dl {
 .card #bar {
   margin-top: 10px;
 }
-/* ================= Visual refinado ================= */
 [hidden] { display: none !important; }
 
 body {
@@ -776,7 +770,6 @@ section > h2 { font-size: 22px; }
   border: 1px solid var(--ln); border-radius: 11px;
 }
 
-/* Legenda em faixas */
 .leg.leg-discrete { margin: 16px 0 14px; gap: 8px 16px; }
 .leg.leg-discrete span { font-size: 12px; color: var(--ink); font-variant-numeric: tabular-nums; }
 .leg.leg-discrete i { width: 22px; height: 12px; border-radius: 4px; }
@@ -788,7 +781,6 @@ section > h2 { font-size: 22px; }
 .ind { border-radius: 0 10px 10px 0; transition: background-color .15s, padding-left .15s; }
 .ind:hover { padding-left: 14px; }
 
-/* Cartão do município: painel flutuante */
 #card {
   position: fixed; right: 24px; bottom: 24px; z-index: 60;
   width: min(380px, calc(100vw - 32px)); max-height: min(80vh, 760px); overflow-y: auto;
@@ -829,7 +821,6 @@ section > h2 { font-size: 22px; }
   .leg.leg-discrete { gap: 6px 12px; }
 }
 
-/* ===== Rodada 1: destaques e animação ===== */
 .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0 0 14px; }
 .kpi {
   display: grid; gap: 3px; padding: 12px 14px; min-width: 0;
@@ -889,7 +880,6 @@ path.cmp { stroke: var(--cmp); stroke-width: 2.4; }
 #tour .nx { color: #fff; background: var(--ac); border-color: transparent; }
 @media (max-width: 900px) { #tour { left: 16px; right: 16px; width: auto; bottom: 16px; } }
 
-/* ===== Rodada 3 ===== */
 .hdr-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 .hdr-actions .tour-btn { margin-top: 0; }
 summary .gi { display: inline-block; margin-right: 8px; vertical-align: -3px; color: var(--ac); }
@@ -907,10 +897,8 @@ summary .gi { display: inline-block; margin-right: 8px; vertical-align: -3px; co
 @keyframes shimmer { to { background-position: -200% 0; } }
 @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
 
-/* Ícones de grupo: tamanho fixo (a regra global de svg os esticava) */
 svg.gi { display: inline-block; width: 16px; height: 16px; max-width: none; flex: none; }
 
-/* ===== Rodada A: coesão visual ===== */
 :root {
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px;
   --t-fast: 150ms; --t-med: 250ms; --t-slow: 450ms;
@@ -918,7 +906,6 @@ svg.gi { display: inline-block; width: 16px; height: 16px; max-width: none; flex
   --fonte-titulo: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
-/* Botões: um só estilo (pílula com ícone) */
 .tour-btn, .png-btn, button.pill {
   display: inline-flex; align-items: center; gap: var(--s1);
   padding: 9px 16px; font-size: 13px; font-weight: 600; line-height: 1;
@@ -928,7 +915,6 @@ svg.gi { display: inline-block; width: 16px; height: 16px; max-width: none; flex
 svg.bi { width: 16px; height: 16px; flex: none; }
 .hdr-actions { gap: var(--s1); }
 
-/* Cartões de destaque: faixa lateral no lugar da borda curva */
 .kpis { gap: var(--s2); margin-bottom: var(--s2); }
 .kpi {
   position: relative; overflow: hidden; padding: 14px 16px 14px 20px;
@@ -941,7 +927,6 @@ svg.bi { width: 16px; height: 16px; flex: none; }
 .leg.leg-discrete { margin: var(--s2) 0; }
 #card, #tour { animation-duration: var(--t-med); animation-timing-function: var(--ease); }
 
-/* Cabeçalho com números */
 .header { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--s4); align-items: end; }
 .header > * { grid-column: 1; }
 .header > .stats { grid-column: 2; grid-row: 1 / span 5; align-self: center; }
@@ -955,7 +940,6 @@ svg.bi { width: 16px; height: 16px; flex: none; }
   .stats strong { font-size: 28px; min-width: 0; }
 }
 
-/* Mapa: contorno do estado e rótulos */
 #map .sombra {
   fill: var(--sf); stroke: var(--ink); stroke-opacity: .3; stroke-width: 3.4px; stroke-linejoin: round;
   pointer-events: none; filter: drop-shadow(0 8px 12px rgba(15, 35, 65, .22));
@@ -966,22 +950,17 @@ svg.bi { width: 16px; height: 16px; flex: none; }
 }
 @media (max-width: 600px) { #map .rotulos { display: none; } }
 
-/* ===== Rodada B: melhorias visuais ===== */
 
-/* Menos caixas dentro de caixas */
 section, .card { border-radius: 16px; }
 .map-container { padding: 6px; border: 0; border-radius: 14px; }
 
-/* Municípios claros não se perdem no fundo */
 #map path { stroke: color-mix(in srgb, var(--ink) 20%, var(--sf)); stroke-width: 0.6; }
 
-/* Mapa maior no desktop */
 @media (min-width: 901px) {
   #map { max-height: min(88vh, 860px); min-height: 420px; }
   .grid { grid-template-columns: minmax(0, 1fr) 360px; }
 }
 
-/* Legenda sobre o espaço vazio do mapa (telas largas) */
 .map-container > .leg { margin: var(--s2) 4px 4px; }
 @media (min-width: 1200px) {
   .map-container > .leg {
@@ -996,7 +975,6 @@ section, .card { border-radius: 16px; }
   .map-container > .leg .leg-sel { flex-basis: auto; }
 }
 
-/* Números do cabeçalho: alinhados e sem competir com o título */
 .stats { display: flex; gap: var(--s4); padding: 18px 26px; }
 .stats div { display: grid; gap: 2px; justify-items: start; }
 .stats strong { min-width: 0; font-size: 30px; text-align: left; color: var(--ink); }
@@ -1007,11 +985,9 @@ section, .card { border-radius: 16px; }
   .stats span { font-size: 12px; }
 }
 
-/* Lista de indicadores: só o item ativo leva a barra lateral */
 .ind { border-left-color: transparent; }
 .ind:hover { border-left-color: var(--ac); }
 
-/* Painel de indicadores compacto */
 .cur-bar { display: none; align-items: center; justify-content: space-between; gap: var(--s2); margin: 4px 0 0; }
 .indicator-panel.has-bar .cur-bar { display: flex; }
 .indicator-panel.compact .ip-body { display: none; }
@@ -1025,7 +1001,6 @@ section, .card { border-radius: 16px; }
   .indicator-panel.compact .cur-bar { margin: 0; }
 }
 
-/* Cartão do município: dentro da lateral no desktop */
 @media (min-width: 901px) {
   #card {
     position: static; width: auto; max-height: none; overflow: visible; z-index: auto;
@@ -1033,18 +1008,15 @@ section, .card { border-radius: 16px; }
   }
 }
 
-/* Tour discreto: só destaca o botão */
 .tour-btn.pulse { animation: pulse 2s ease-out 3; }
 @keyframes pulse {
   0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ac) 45%, transparent); }
   100% { box-shadow: 0 0 0 12px transparent; }
 }
 
-/* Dispersão */
 #sc { max-height: 460px; }
 @media (max-width: 600px) { #sc { min-width: 0; } .scroll-x { overflow-x: visible; } }
 
-/* Tamanhos mínimos de texto */
 .desc { font-size: 13.5px; }
 .mun-search, .row label { font-size: 13px; }
 .leg.leg-discrete span { font-size: 13px; }
@@ -1058,7 +1030,6 @@ dd small { font-size: 12px; }
 #tip { font-size: 13px; }
 .footer { font-size: 13.5px; }
 
-/* Celular: seletores em coluna e nomes completos nos destaques */
 @media (max-width: 700px) {
   .kpi .kn { white-space: normal; }
 }
@@ -1066,7 +1037,6 @@ dd small { font-size: 12px; }
   .row label { flex: 1 1 100%; }
 }
 
-/* Celular: mapa logo depois do título; busca e destaques ficam abaixo dele */
 @media (max-width: 900px) {
   .main-content > section:first-child { display: flex; flex-direction: column; }
   .main-content > section:first-child > h2 { order: 1; }
@@ -1077,7 +1047,6 @@ dd small { font-size: 12px; }
   .main-content > section:first-child > .kpis { order: 6; }
 }
 
-/* ===== Abertura ===== */
 #intro { display: none; }
 .intro-on #intro {
   position: fixed; inset: 0; z-index: 200; display: grid; place-items: center;
@@ -1122,7 +1091,6 @@ dd small { font-size: 12px; }
 .intro-dica { color: var(--mut); font-size: 12px; animation-delay: 1.3s; }
 @keyframes introIn { from { opacity: 0; transform: translateY(10px); } }
 
-/* Comparação de municípios cabe na lateral */
 .cmp { table-layout: fixed; font-size: 12px; }
 .cmp th { width: 30%; padding-right: 6px; }
 .cmp td, .cmp th { overflow-wrap: anywhere; vertical-align: top; }
@@ -1132,12 +1100,9 @@ dd small { font-size: 12px; }
 .cmp td { font-size: 11px; white-space: nowrap; overflow-wrap: normal; }
 .cmp thead td { white-space: normal; overflow-wrap: anywhere; }
 
-/* ===== Animações ===== */
-/* 1) Cor de destaque que muda em fade (propriedade registrada) */
 @property --ac { syntax: '<color>'; inherits: true; initial-value: #2563EB; }
 :root { transition: --ac .6s var(--ease); }
 
-/* 4) Elementos que se desenham ao abrir o painel do município */
 #card.anima #sp .sp-linha {
   stroke-dasharray: var(--len, 1000); stroke-dashoffset: var(--len, 1000);
   animation: desenha .9s var(--ease) .1s forwards;
@@ -1189,7 +1154,6 @@ dd small { font-size: 12px; }
 @media (max-width: 700px) { #mov .mov-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .mov-row .mb i { animation: none; } }
 
-/* ===== Recorte no gráfico, ficha do dado e botões ===== */
 .map-tools { flex-wrap: wrap; justify-content: flex-start; gap: var(--s1); }
 .map-tools .mun-search { margin-right: auto; flex: 1 1 220px; }
 
@@ -1215,7 +1179,6 @@ dd small { font-size: 12px; }
 .info-desc { margin: 0; line-height: 1.55; }
 .info-nota { margin: 0 0 16px; font-size: 12px; line-height: 1.5; color: var(--mut); }
 
-/* ===== Paisagem de fundo (litoral cearense) ===== */
 :root {
   --p-ceu1: #FFE8CB00; --p-ceu2: #FFCFA0;
   --p-sol1: #FFC25F;  --p-sol2: #F58A3B; --p-brilho: #FFB36B;
@@ -1262,12 +1225,10 @@ dd small { font-size: 12px; }
 .p-estrelas { opacity: var(--p-estrelas); }
 .wrap { position: relative; z-index: 1; }
 
-/* O cabeçalho ganha respiro embaixo para a paisagem aparecer antes dos cartões */
 .header { padding-bottom: clamp(48px, 9vw, 130px); }
 .header .lead { color: color-mix(in srgb, var(--mut) 65%, var(--ink)); }
 .stats { backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 
-/* Movimento leve: jangadas balançam, brilho do sol respira */
 @media (prefers-reduced-motion: no-preference) {
   .p-barco { animation: pBalanca 6s ease-in-out infinite; transform-box: fill-box; }
   .p-barco2 { animation-duration: 7.5s; animation-delay: -2s; }
@@ -1283,7 +1244,6 @@ dd small { font-size: 12px; }
   .header { padding-bottom: 40px; }
 }
 
-/* Véu à esquerda: garante leitura do título e do texto sobre a paisagem */
 .paisagem::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(to right, color-mix(in srgb, var(--bg) 88%, transparent) 0, color-mix(in srgb, var(--bg) 70%, transparent) 30%, transparent 62%);
@@ -1297,15 +1257,12 @@ dd small { font-size: 12px; }
   .header { padding-bottom: 70px; }
 }
 
-/* Logo no cabeçalho */
 .header .eyebrow { display: flex; align-items: center; gap: 10px; }
 .marca { width: 40px; height: 40px; flex: none; border-radius: 11px; box-shadow: 0 4px 12px rgba(15,60,120,.25); }
 
-/* Logo na abertura */
 .marca-intro { width: 84px; height: 84px; border-radius: 22px; box-shadow: 0 10px 30px rgba(15,60,120,.35); animation-delay: .15s; }
 @media (max-width: 600px) { .marca-intro { width: 68px; height: 68px; border-radius: 18px; } }
 
-/* ===== Mosaico de fotos (cabeçalho) ===== */
 .paisagem { height: clamp(340px, 30vw, 430px); }
 .mosaico { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
 .mosaico i, .intro-fotos i { background-size: cover; background-position: center; display: block; }
@@ -1322,7 +1279,6 @@ dd small { font-size: 12px; }
   .paisagem::after { background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 70%, transparent) 0, color-mix(in srgb, var(--bg) 40%, transparent) 60%, transparent); }
 }
 
-/* ===== Mosaico de fotos (abertura) ===== */
 .intro-on #intro {
   --bg: #000000; --ink: #fff; --mut: #D3DEF0; --ac: #FFB347; --ln: rgba(255,255,255,.25);
   background: #000;
