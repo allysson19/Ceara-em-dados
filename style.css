@@ -1305,3 +1305,39 @@ dd small { font-size: 12px; }
 @media (min-width: 901px) {
   .paisagem::after { background: linear-gradient(to right, color-mix(in srgb, var(--bg) 94%, transparent) 0, color-mix(in srgb, var(--bg) 86%, transparent) 38%, color-mix(in srgb, var(--bg) 40%, transparent) 52%, transparent 70%); }
 }
+
+
+
+/* =====================================================================
+   Visual simplificado ("mais normal")
+   Para voltar ao visual anterior, apague tudo daqui até o fim do arquivo.
+   ===================================================================== */
+
+/* cantos menos arredondados e sem sombras decorativas */
+:root { --radius: 8px; --shadow: none; --shadow-hover: 0 1px 4px rgba(15, 35, 65, .10); }
+:root[data-theme="dark"] { --shadow: none; --shadow-hover: 0 1px 4px rgba(0, 0, 0, .35); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --shadow: none; --shadow-hover: 0 1px 4px rgba(0, 0, 0, .35); }
+}
+section, .card, .map-container, .kpi, .yr, .brush-info, .stats, .skel { border-radius: 8px; }
+.leg, .map-container > .leg { border-radius: 6px; }
+#info-dlg, #tour { border-radius: 10px; }
+#card { border-radius: 10px 10px 0 0; }
+.tour-btn, .png-btn, button.pill, .chip, .zoom-dica { border-radius: 6px; }
+.zoom-ctl button { border-radius: 6px; box-shadow: none; }
+.tour-alvo { border-radius: 8px; }
+
+/* títulos pequenos em texto normal, sem caixa-alta espaçada */
+.eyebrow, .gh, details.cg > summary, details.grp > summary, .kpi .kl, .cur-txt small, .mov-col h3 {
+  text-transform: none; letter-spacing: 0;
+}
+.eyebrow, .gh, details.cg > summary, details.grp > summary, .kpi .kl, .mov-col h3 { font-size: 13px; font-weight: 600; }
+
+/* logos mais discretos (as fotos de fundo do cabeçalho e da abertura foram mantidas) */
+.marca { border-radius: 8px; box-shadow: none; }
+.marca-intro { border-radius: 14px; box-shadow: none; }
+
+/* sem animações de entrada decorativas */
+#map.entrada path, .kpi { animation: none; }
+.tour-btn.pulse { animation: none; }
+#intro-go { animation: introIn .6s var(--ease) 1.1s both; }
