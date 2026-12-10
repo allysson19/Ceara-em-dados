@@ -434,6 +434,80 @@ if (!window.d3 || typeof D === 'undefined') {
       .text(nome);
   });
 
+  // ===== Zoom e arrasto do mapa =====
+  // Tudo que desenha o mapa vai para uma camada só, que recebe o zoom.
+  const camadaZoom = map.append('g').attr('id', 'zoom-layer');
+  [...map.node().children].forEach(n => { if (n !== camadaZoom.node()) camadaZoom.node().appendChild(n); });
+
+  const ZMAX = 14, ZPASSO = 1.7;
+  let kAtual = 1;
+  map.style('touch-action', 'pan-y pinch-zoom');
+
+  const zoom = d3.zoom()
+    .scaleExtent([1, ZMAX])
+    .wheelDelta(e => -e.deltaY * (e.deltaMode === 1 ? 0.08 : e.deltaMode ? 1 : (Math.abs(e.deltaY) < 30 ? 0.02 : 0.0035)))
+    .extent([[0, 0], [W, H]])
+    .translateExtent([[0, 0], [W, H]])
+    .filter(e => {
+      if (e.type === 'wheel') return e.ctrlKey || e.metaKey;           // Ctrl/⌘ + rolagem (ou pinça no trackpad)
+      if (e.type === 'dblclick') return false;                          // duplo clique não amplia (clique seleciona)
+      if (e.type.startsWith('touch')) return kAtual > 1.001 || (e.touches && e.touches.length > 1);
+      return !e.button && !e.ctrlKey && !e.metaKey && !e.shiftKey;      // arrastar com o botão esquerdo
+    })
+    .on('start', () => { hide(); hover(null); })
+    .on('zoom', e => {
+      kAtual = e.transform.k;
+      camadaZoom.attr('transform', e.transform);
+      map.style('--k', kAtual);
+      map.classed('ampliado', kAtual > 1.001);
+      map.style('touch-action', kAtual > 1.001 ? 'none' : 'pan-y pinch-zoom');
+      botoesZoom();
+    });
+  map.call(zoom).on('dblclick.zoom', null);
+
+  const caixaMapa = map.node().parentNode;
+  const ctlZoom = document.createElement('div');
+  ctlZoom.className = 'zoom-ctl';
+  ctlZoom.innerHTML =
+    '<button type="button" data-z="in" aria-label="Aproximar o mapa" title="Aproximar">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>' +
+    '<button type="button" data-z="out" aria-label="Afastar o mapa" title="Afastar">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>' +
+    '<button type="button" data-z="reset" aria-label="Mostrar o mapa inteiro" title="Mostrar o mapa inteiro">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>';
+  caixaMapa.appendChild(ctlZoom);
+
+  const dicaZoom = document.createElement('div');
+  dicaZoom.className = 'zoom-dica';
+  dicaZoom.setAttribute('aria-hidden', 'true');
+  dicaZoom.textContent = (/Mac|iPhone|iPad/.test(navigator.platform) ? '⌘' : 'Ctrl') + ' + rolagem para ampliar o mapa';
+  caixaMapa.appendChild(dicaZoom);
+
+  function botoesZoom() {
+    ctlZoom.querySelector('[data-z=in]').disabled = kAtual >= ZMAX - 0.001;
+    ctlZoom.querySelector('[data-z=out]').disabled = kAtual <= 1.001;
+    ctlZoom.querySelector('[data-z=reset]').disabled = kAtual <= 1.001;
+  }
+  botoesZoom();
+
+  ctlZoom.addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b || b.disabled) return;
+    const t = map.transition().duration(RM ? 0 : 250);
+    if (b.dataset.z === 'in') zoom.scaleBy(t, ZPASSO);
+    else if (b.dataset.z === 'out') zoom.scaleBy(t, 1 / ZPASSO);
+    else zoom.transform(t, d3.zoomIdentity);
+  });
+
+  // Rolagem comum sobre o mapa continua rolando a página; avisa como ampliar.
+  let tDica = 0;
+  map.on('wheel.dica', e => {
+    if (e.ctrlKey || e.metaKey) return;
+    dicaZoom.classList.add('on');
+    clearTimeout(tDica);
+    tDica = setTimeout(() => dicaZoom.classList.remove('on'), 1400);
+  }, { passive: true });
+
   function desenharPontos() {
     const pontos = (D.pontos?.[S.cur]) || [];
 
@@ -2167,14 +2241,24 @@ if (!window.d3 || typeof D === 'undefined') {
     if (!I || !svg) return;
     const root = getComputedStyle(document.documentElement);
     const cor = n => root.getPropertyValue(n).trim();
-    const clone = svg.cloneNode(true);
-    const o = svg.querySelectorAll('*'), d = clone.querySelectorAll('*');
-    o.forEach((el, i) => {
-      const cs = getComputedStyle(el);
-      ['fill', 'stroke', 'stroke-width', 'opacity', 'font-size', 'font-weight', 'text-anchor', 'paint-order']
-        .forEach(k => d[i].style.setProperty(k, cs.getPropertyValue(k)));
-      d[i].removeAttribute('class');
-    });
+    // exporta sempre o mapa inteiro, mesmo que a tela esteja ampliada
+    const clone = (() => {
+      const tz = camadaZoom.attr('transform'), kz = map.style('--k');
+      camadaZoom.attr('transform', null); map.style('--k', 1);
+      try {
+        const clone = svg.cloneNode(true);
+        const o = svg.querySelectorAll('*'), d = clone.querySelectorAll('*');
+        o.forEach((el, i) => {
+          const cs = getComputedStyle(el);
+          ['fill', 'stroke', 'stroke-width', 'opacity', 'font-size', 'font-weight', 'text-anchor', 'paint-order']
+            .forEach(k => d[i].style.setProperty(k, cs.getPropertyValue(k)));
+          d[i].removeAttribute('class');
+        });
+        return clone;
+      } finally {
+        camadaZoom.attr('transform', tz); map.style('--k', kz);
+      }
+    })();
     const W = 1200, H = 1320, R = 2, mh = 900, mw = mh * 600 / 680;
     clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     clone.setAttribute('width', mw);
