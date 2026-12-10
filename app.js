@@ -1205,7 +1205,8 @@ if (!window.d3 || typeof D === 'undefined') {
     const ord = [...feats.filter(f => !sel(f)), ...feats.filter(sel)];
     const xml = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${vb.width} ${vb.height}" width="${mw}" height="${mh}">${ord.map(caminho).join('')}</svg>`;
     const img = new Image();
-    img.onload = () => {
+    img.onload = async () => {
+      try { await document.fonts.ready; } catch (e) {}
       const W = 1080, H = 1350, R = 2;
       const cv = document.createElement('canvas');
       cv.width = W * R; cv.height = H * R;
@@ -2179,7 +2180,8 @@ if (!window.d3 || typeof D === 'undefined') {
     clone.setAttribute('width', mw);
     clone.setAttribute('height', mh);
     const img = new Image();
-    img.onload = () => {
+    img.onload = async () => {
+      try { await document.fonts.ready; } catch (e) {}
       const cv = document.createElement('canvas');
       cv.width = W * R; cv.height = H * R;
       const g = cv.getContext('2d');

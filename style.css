@@ -1,3 +1,19 @@
+/* Fontes locais (sem depender do Google Fonts) */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+}
+
 :root {
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -66,7 +82,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font: 15px/1.55 "Instrument Sans", system-ui, sans-serif;
+  font: 15px/1.55 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.2s, color 0.2s;
 }
@@ -605,7 +622,7 @@ dd small {
 
 #map .ponto text {
   fill: #fff;
-  font: 700 11px "Instrument Sans", sans-serif;
+  font: 700 11px Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   text-anchor: middle;
   pointer-events: none;
 }
