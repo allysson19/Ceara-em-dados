@@ -1,0 +1,35 @@
+WKT,id,sigla,tipo,nome,ano,situacao,municipio
+"POINT (-38.510989445283585 -3.98938983657186)",1,UPF,Unidade Prisional,Unidade Prisional Feminina Desembargadora Auri Moura Costa,1974,Ativado,Aquiraz
+"POINT (-38.55472922896017 -3.808102370640488)",2,IPPOO I,Unidade Prisional,Instituto Presndio Professor Olavo Oliveira I,1978,Desativado,Fortaleza
+"POINT (-38.505556611513065 -3.899563403970705)",3,UPPOO II,Unidade Prisional,Unidade Prisional Professor Olavo Oliveira II,2002,Ativado,Itaitinga
+"POINT (-38.508132096782852 -3.992382532865062)",4,IPPS,Unidade Prisional,Instituto Penal Paulo Sarasate,1970,Desativado,Aquiraz
+"POINT (-38.61434254458343 -4.00353966553627)",5,UP-Pacatuba,Unidade Prisional,Unidade Prisional Francisco Hélio Viana de Araújo,2011,Ativado,Pacatuba
+"POINT (-38.507420117437775 -3.901229067415477)",6,HSPPOL,Unidade Prisional,Hospital e Sanatório Prisional Professor Otávio Lobo,1968,Ativado,Itaitinga
+"POINT (-38.506573688595658 -3.900812428014548)",7,IPGSG,Unidade Prisional,Instituto Psiquiátrico Governador Stênio Gomes,1968,Ativado,Itaitinga
+"POINT (-39.28653651474243 -7.243623505576623)",8,UP-Cariri,Unidade Prisional,Unidade Prisional Regional do Cariri,2000,Ativado,Juaz do Nort
+"POINT (-40.33839482419792 -3.743483888532156)",9,UP-Sobral,Unidade Prisional,Unidade Prisional Regional de Sobral,2002,Ativado,Sobral
+"POINT (-38.683268104684991 -3.780729563928801)",10,UP-Caucaia,Unidade Prisional,Unidade Prisional Desembargador Francisco Adalberto de Oliveira Barros Leal,0,Ativado,Caucaia
+"POINT (-38.508185288173692 -3.901980381144149)",11,UP-Itaitinga1,Unidade Prisional,Unidade Prisional Agente Penitenciário Luciano Andrade Lima,0,Ativado,Itaitinga
+"POINT (-38.517755681209238 -3.987421694638185)",12,UP-Itaitinga2,Unidade Prisional,Unidade Prisional Professor Clodoaldo Pinto,2009,Ativado,Itaitinga
+"POINT (-38.520405275543474 -3.985324446140588)",13,UP-Itaitinga3,Unidade Prisional,Unidade Prisional Professor José Jucá Neto,2010,Ativado,Itaitinga
+"POINT (-38.521541368968499 -3.983461517623987)",14,UP-Itaitinga4,Unidade Prisional,Unidade Prisional Elias Alves da Silva,2012,Ativado,Itaitinga
+"POINT (-38.876849649195158 -4.005105074969343)",15,Colinia Agopastoril do Amanari,Unidade Prisional,Coldnia do Amanari,0,Desativado,Maranguape
+"POINT (-38.61409022101423 -4.003729526406958)",16,Casa do Albergado,Unidade Prisional,Caso do Albergado,0,Desativado,Pacatuba
+"POINT (-38.518351442058254 -3.989421361108626)",17,UP-Imelda,Unidade Prisional,Unidade Prisional Irmã Imelda Lima Pontes,2016,Ativado,Aquiraz
+"POINT (-38.517694803163387 -3.989130532548346)",18,UP-Itaitinga5,Unidade Prisional,Unidade Prisional Vasco Damasceno Weyne,0,Ativado,Itaitinga
+"POINT (-38.507458729560732 -3.90015488613647)",19,UP-Sobreira Amorim,Unidade Prisional,Unidade Prisional Professor José Sobreira de Amorim,2017,Ativado,Itaitinga
+"POINT (-38.507906134302715 -3.992594154514259)",20,UP-TOC,Unidade Prisional,Unidade Prisional de Triagem e Observação Criminológica,2018,Ativo,Aquiraz
+"POINT (-38.51521835112284 -3.989539078057057)",21,UP-Aquiraz,Unidade Prisional,Unidade Prisional de Aquiraz,2019,Ativado,Aquiraz
+"POINT (-38.516052802030956 -3.989561705772557)",22,UPECT-Itaitinga,Unidade Prisional,"Unidade Prisional de Ensino, Capacitação e Trabalho de Itaitinga",2022,Ativado,Itaitinga
+"POINT (-38.515977596999903 -3.988689398999955)",23,UP-Máxima,Unidade Prisional,Unidade Prisional de Segurança Máxima do Estado do Ceará,0,,Aquiraz
+"POINT (-39.271578580056712 -3.304655204169118)",24,UP-Trairi,Unidade Prisional,Unidade Prisional de Trairi,2010,,Trairi
+"POINT (-40.34746399254572 -3.784078631425134)",25,UPFSobral,Unidade Prisional,Unidade Prisional Feminina de Sobral (UPFSobral),0,,Sobral
+"POINT (-41.027275828927728 -3.733982604748275)",26,UP Tianguá,Unidade Prisional,Unidade Prisional de Tianguá,2023,,Tianguá
+"POINT (-40.775943995630399 -5.527582013117288)",27,UP-Novo Oriente,Unidade Prisional,Unidade Prisional de Novo Oriente,0,,Novo Oriente
+"POINT (-39.195735533209167 -4.221797269963576)",28,UP-Caridade,Unidade Prisional,Unidade Prisional de Caridade,0,,Caridade
+"POINT (-37.797265898703216 -4.439485804917613)",29,UP-Fortim,Unidade Prisional,Unidade Prisional de Fortim,0,,Fortim
+"POINT (-39.377978695187458 -7.235498538102383)",30,UP-Crato,Unidade Prisional,Unidade Prisional Feminina do Crato,2012,,Crato
+"POINT (-39.28077015894177 -7.246808119151052)",31,UP-Juazeiro,Unidade Prisional,Unidade Prisional Masculina do Juazeiro do Norte,2016,,J. do Norte
+"POINT (-39.470876535215865 -6.079243125714715)",32,UP-Acopiara,Unidade Prisional,Unidade Prisional de Acopiara,0,,Acopiara
+"POINT (-39.062197414526885 -6.606321389319283)",33,UP-Cedro,Unidade Prisional,Unidade Prisional do Cedro,0,,Cedro
+"POINT (-38.8960222464978 -6.403185565262967)",34,UP-Ico,Unidade Prisional,Unidade Prisional do Icó,2009,,Icó

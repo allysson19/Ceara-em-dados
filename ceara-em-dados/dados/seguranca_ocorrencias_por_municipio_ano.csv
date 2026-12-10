@@ -1,0 +1,3806 @@
+﻿indicador,municipio,ano,ocorrencias
+furto,Abaiara,2010,3
+furto,Abaiara,2011,4
+furto,Abaiara,2012,6
+furto,Abaiara,2013,9
+furto,Abaiara,2014,8
+furto,Abaiara,2015,18
+furto,Abaiara,2016,7
+furto,Abaiara,2017,5
+furto,Abaiara,2018,9
+furto,Abaiara,2019,6
+furto,Abaiara,2020,13
+furto,Abaiara,2021,6
+furto,Abaiara,2022,5
+furto,Abaiara,2023,19
+furto,Abaiara,2024,15
+furto,Abaiara,2025,12
+furto,Acarape,2009,3
+furto,Acarape,2010,5
+furto,Acarape,2011,34
+furto,Acarape,2012,11
+furto,Acarape,2013,22
+furto,Acarape,2014,33
+furto,Acarape,2015,35
+furto,Acarape,2016,37
+furto,Acarape,2017,43
+furto,Acarape,2018,51
+furto,Acarape,2019,21
+furto,Acarape,2020,12
+furto,Acarape,2021,18
+furto,Acarape,2022,15
+furto,Acarape,2023,25
+furto,Acarape,2024,36
+furto,Acarape,2025,19
+furto,Acaraú,2009,174
+furto,Acaraú,2010,368
+furto,Acaraú,2011,420
+furto,Acaraú,2012,334
+furto,Acaraú,2013,363
+furto,Acaraú,2014,201
+furto,Acaraú,2015,305
+furto,Acaraú,2016,295
+furto,Acaraú,2017,275
+furto,Acaraú,2018,202
+furto,Acaraú,2019,177
+furto,Acaraú,2020,126
+furto,Acaraú,2021,148
+furto,Acaraú,2022,142
+furto,Acaraú,2023,166
+furto,Acaraú,2024,129
+furto,Acaraú,2025,147
+furto,Acopiara,2009,12
+furto,Acopiara,2010,10
+furto,Acopiara,2011,13
+furto,Acopiara,2012,9
+furto,Acopiara,2013,65
+furto,Acopiara,2014,109
+furto,Acopiara,2015,128
+furto,Acopiara,2016,140
+furto,Acopiara,2017,158
+furto,Acopiara,2018,99
+furto,Acopiara,2019,97
+furto,Acopiara,2020,152
+furto,Acopiara,2021,92
+furto,Acopiara,2022,146
+furto,Acopiara,2023,83
+furto,Acopiara,2024,73
+furto,Acopiara,2025,70
+furto,Aiuaba,2011,2
+furto,Aiuaba,2012,3
+furto,Aiuaba,2013,3
+furto,Aiuaba,2014,9
+furto,Aiuaba,2015,13
+furto,Aiuaba,2016,8
+furto,Aiuaba,2017,16
+furto,Aiuaba,2018,7
+furto,Aiuaba,2019,13
+furto,Aiuaba,2020,10
+furto,Aiuaba,2021,6
+furto,Aiuaba,2022,13
+furto,Aiuaba,2023,12
+furto,Aiuaba,2024,14
+furto,Aiuaba,2025,11
+furto,Alcântaras,2009,3
+furto,Alcântaras,2010,2
+furto,Alcântaras,2011,5
+furto,Alcântaras,2012,7
+furto,Alcântaras,2013,14
+furto,Alcântaras,2014,10
+furto,Alcântaras,2015,16
+furto,Alcântaras,2016,17
+furto,Alcântaras,2017,16
+furto,Alcântaras,2018,16
+furto,Alcântaras,2019,11
+furto,Alcântaras,2020,8
+furto,Alcântaras,2021,10
+furto,Alcântaras,2022,8
+furto,Alcântaras,2023,21
+furto,Alcântaras,2024,16
+furto,Alcântaras,2025,10
+furto,Altaneira,2009,1
+furto,Altaneira,2010,2
+furto,Altaneira,2011,1
+furto,Altaneira,2012,1
+furto,Altaneira,2013,1
+furto,Altaneira,2014,6
+furto,Altaneira,2015,8
+furto,Altaneira,2016,10
+furto,Altaneira,2017,13
+furto,Altaneira,2018,14
+furto,Altaneira,2019,11
+furto,Altaneira,2020,8
+furto,Altaneira,2021,10
+furto,Altaneira,2022,6
+furto,Altaneira,2023,9
+furto,Altaneira,2024,12
+furto,Altaneira,2025,22
+furto,Alto Santo,2009,1
+furto,Alto Santo,2010,6
+furto,Alto Santo,2011,3
+furto,Alto Santo,2012,7
+furto,Alto Santo,2013,4
+furto,Alto Santo,2014,4
+furto,Alto Santo,2015,8
+furto,Alto Santo,2016,39
+furto,Alto Santo,2017,34
+furto,Alto Santo,2018,71
+furto,Alto Santo,2019,46
+furto,Alto Santo,2020,31
+furto,Alto Santo,2021,37
+furto,Alto Santo,2022,33
+furto,Alto Santo,2023,41
+furto,Alto Santo,2024,28
+furto,Alto Santo,2025,44
+furto,Amontada,2009,3
+furto,Amontada,2010,20
+furto,Amontada,2011,123
+furto,Amontada,2012,145
+furto,Amontada,2013,142
+furto,Amontada,2014,76
+furto,Amontada,2015,90
+furto,Amontada,2016,77
+furto,Amontada,2017,66
+furto,Amontada,2018,71
+furto,Amontada,2019,82
+furto,Amontada,2020,43
+furto,Amontada,2021,44
+furto,Amontada,2022,65
+furto,Amontada,2023,92
+furto,Amontada,2024,108
+furto,Amontada,2025,69
+furto,Antonina do Norte,2009,4
+furto,Antonina do Norte,2010,2
+furto,Antonina do Norte,2011,2
+furto,Antonina do Norte,2012,4
+furto,Antonina do Norte,2013,8
+furto,Antonina do Norte,2014,8
+furto,Antonina do Norte,2015,11
+furto,Antonina do Norte,2016,10
+furto,Antonina do Norte,2017,5
+furto,Antonina do Norte,2018,7
+furto,Antonina do Norte,2019,15
+furto,Antonina do Norte,2020,5
+furto,Antonina do Norte,2021,5
+furto,Antonina do Norte,2022,16
+furto,Antonina do Norte,2023,9
+furto,Antonina do Norte,2024,14
+furto,Antonina do Norte,2025,17
+furto,Apuiarés,2010,5
+furto,Apuiarés,2011,18
+furto,Apuiarés,2012,2
+furto,Apuiarés,2013,8
+furto,Apuiarés,2014,5
+furto,Apuiarés,2015,15
+furto,Apuiarés,2016,23
+furto,Apuiarés,2017,27
+furto,Apuiarés,2018,38
+furto,Apuiarés,2019,26
+furto,Apuiarés,2020,16
+furto,Apuiarés,2021,12
+furto,Apuiarés,2022,20
+furto,Apuiarés,2023,25
+furto,Apuiarés,2024,19
+furto,Apuiarés,2025,13
+furto,Aquiraz,2009,606
+furto,Aquiraz,2010,535
+furto,Aquiraz,2011,527
+furto,Aquiraz,2012,622
+furto,Aquiraz,2013,695
+furto,Aquiraz,2014,456
+furto,Aquiraz,2015,534
+furto,Aquiraz,2016,616
+furto,Aquiraz,2017,595
+furto,Aquiraz,2018,522
+furto,Aquiraz,2019,450
+furto,Aquiraz,2020,332
+furto,Aquiraz,2021,453
+furto,Aquiraz,2022,443
+furto,Aquiraz,2023,558
+furto,Aquiraz,2024,543
+furto,Aquiraz,2025,501
+furto,Aracati,2009,800
+furto,Aracati,2010,762
+furto,Aracati,2011,654
+furto,Aracati,2012,741
+furto,Aracati,2013,724
+furto,Aracati,2014,509
+furto,Aracati,2015,587
+furto,Aracati,2016,476
+furto,Aracati,2017,569
+furto,Aracati,2018,647
+furto,Aracati,2019,604
+furto,Aracati,2020,642
+furto,Aracati,2021,373
+furto,Aracati,2022,524
+furto,Aracati,2023,800
+furto,Aracati,2024,691
+furto,Aracati,2025,555
+furto,Aracoiaba,2009,15
+furto,Aracoiaba,2010,23
+furto,Aracoiaba,2011,13
+furto,Aracoiaba,2012,81
+furto,Aracoiaba,2013,97
+furto,Aracoiaba,2014,58
+furto,Aracoiaba,2015,109
+furto,Aracoiaba,2016,102
+furto,Aracoiaba,2017,87
+furto,Aracoiaba,2018,88
+furto,Aracoiaba,2019,60
+furto,Aracoiaba,2020,41
+furto,Aracoiaba,2021,47
+furto,Aracoiaba,2022,41
+furto,Aracoiaba,2023,57
+furto,Aracoiaba,2024,62
+furto,Aracoiaba,2025,60
+furto,Ararendá,2009,1
+furto,Ararendá,2010,3
+furto,Ararendá,2011,4
+furto,Ararendá,2012,2
+furto,Ararendá,2013,15
+furto,Ararendá,2014,6
+furto,Ararendá,2015,6
+furto,Ararendá,2016,5
+furto,Ararendá,2017,14
+furto,Ararendá,2018,9
+furto,Ararendá,2019,9
+furto,Ararendá,2020,8
+furto,Ararendá,2021,18
+furto,Ararendá,2022,17
+furto,Ararendá,2023,11
+furto,Ararendá,2024,13
+furto,Ararendá,2025,16
+furto,Araripe,2009,1
+furto,Araripe,2010,2
+furto,Araripe,2011,4
+furto,Araripe,2012,28
+furto,Araripe,2013,44
+furto,Araripe,2014,29
+furto,Araripe,2015,22
+furto,Araripe,2016,30
+furto,Araripe,2017,45
+furto,Araripe,2018,36
+furto,Araripe,2019,41
+furto,Araripe,2020,25
+furto,Araripe,2021,27
+furto,Araripe,2022,34
+furto,Araripe,2023,25
+furto,Araripe,2024,26
+furto,Araripe,2025,29
+furto,Aratuba,2009,5
+furto,Aratuba,2010,7
+furto,Aratuba,2011,4
+furto,Aratuba,2012,20
+furto,Aratuba,2013,21
+furto,Aratuba,2014,13
+furto,Aratuba,2015,16
+furto,Aratuba,2016,21
+furto,Aratuba,2017,20
+furto,Aratuba,2018,11
+furto,Aratuba,2019,11
+furto,Aratuba,2020,9
+furto,Aratuba,2021,11
+furto,Aratuba,2022,15
+furto,Aratuba,2023,13
+furto,Aratuba,2024,14
+furto,Aratuba,2025,11
+furto,Arneiroz,2010,1
+furto,Arneiroz,2011,4
+furto,Arneiroz,2012,9
+furto,Arneiroz,2013,3
+furto,Arneiroz,2014,5
+furto,Arneiroz,2015,7
+furto,Arneiroz,2016,10
+furto,Arneiroz,2017,10
+furto,Arneiroz,2018,5
+furto,Arneiroz,2019,10
+furto,Arneiroz,2020,6
+furto,Arneiroz,2021,13
+furto,Arneiroz,2022,21
+furto,Arneiroz,2023,15
+furto,Arneiroz,2024,10
+furto,Arneiroz,2025,14
+furto,Assaré,2009,3
+furto,Assaré,2010,3
+furto,Assaré,2011,11
+furto,Assaré,2012,11
+furto,Assaré,2013,43
+furto,Assaré,2014,31
+furto,Assaré,2015,48
+furto,Assaré,2016,47
+furto,Assaré,2017,54
+furto,Assaré,2018,68
+furto,Assaré,2019,55
+furto,Assaré,2020,37
+furto,Assaré,2021,31
+furto,Assaré,2022,57
+furto,Assaré,2023,54
+furto,Assaré,2024,51
+furto,Assaré,2025,34
+furto,Aurora,2009,2
+furto,Aurora,2011,3
+furto,Aurora,2012,20
+furto,Aurora,2013,35
+furto,Aurora,2014,48
+furto,Aurora,2015,50
+furto,Aurora,2016,53
+furto,Aurora,2017,63
+furto,Aurora,2018,41
+furto,Aurora,2019,54
+furto,Aurora,2020,43
+furto,Aurora,2021,42
+furto,Aurora,2022,46
+furto,Aurora,2023,70
+furto,Aurora,2024,79
+furto,Aurora,2025,80
+furto,Baixio,2010,3
+furto,Baixio,2011,3
+furto,Baixio,2012,1
+furto,Baixio,2013,11
+furto,Baixio,2014,6
+furto,Baixio,2015,5
+furto,Baixio,2016,7
+furto,Baixio,2017,10
+furto,Baixio,2018,13
+furto,Baixio,2019,9
+furto,Baixio,2020,9
+furto,Baixio,2021,13
+furto,Baixio,2022,8
+furto,Baixio,2023,6
+furto,Baixio,2024,16
+furto,Baixio,2025,10
+furto,Banabuiú,2010,2
+furto,Banabuiú,2012,14
+furto,Banabuiú,2013,35
+furto,Banabuiú,2014,43
+furto,Banabuiú,2015,48
+furto,Banabuiú,2016,38
+furto,Banabuiú,2017,46
+furto,Banabuiú,2018,33
+furto,Banabuiú,2019,30
+furto,Banabuiú,2020,22
+furto,Banabuiú,2021,29
+furto,Banabuiú,2022,71
+furto,Banabuiú,2023,39
+furto,Banabuiú,2024,53
+furto,Banabuiú,2025,28
+furto,Barbalha,2009,55
+furto,Barbalha,2010,38
+furto,Barbalha,2011,72
+furto,Barbalha,2012,151
+furto,Barbalha,2013,198
+furto,Barbalha,2014,123
+furto,Barbalha,2015,228
+furto,Barbalha,2016,305
+furto,Barbalha,2017,294
+furto,Barbalha,2018,259
+furto,Barbalha,2019,282
+furto,Barbalha,2020,253
+furto,Barbalha,2021,250
+furto,Barbalha,2022,387
+furto,Barbalha,2023,410
+furto,Barbalha,2024,411
+furto,Barbalha,2025,616
+furto,Barreira,2010,5
+furto,Barreira,2011,8
+furto,Barreira,2012,3
+furto,Barreira,2013,8
+furto,Barreira,2014,7
+furto,Barreira,2015,56
+furto,Barreira,2016,44
+furto,Barreira,2017,51
+furto,Barreira,2018,57
+furto,Barreira,2019,41
+furto,Barreira,2020,23
+furto,Barreira,2021,21
+furto,Barreira,2022,22
+furto,Barreira,2023,31
+furto,Barreira,2024,39
+furto,Barreira,2025,46
+furto,Barro,2009,4
+furto,Barro,2010,3
+furto,Barro,2011,4
+furto,Barro,2012,23
+furto,Barro,2013,26
+furto,Barro,2014,20
+furto,Barro,2015,20
+furto,Barro,2016,22
+furto,Barro,2017,29
+furto,Barro,2018,24
+furto,Barro,2019,33
+furto,Barro,2020,19
+furto,Barro,2021,19
+furto,Barro,2022,22
+furto,Barro,2023,28
+furto,Barro,2024,30
+furto,Barro,2025,18
+furto,Barroquinha,2009,1
+furto,Barroquinha,2012,2
+furto,Barroquinha,2013,21
+furto,Barroquinha,2014,17
+furto,Barroquinha,2015,26
+furto,Barroquinha,2016,22
+furto,Barroquinha,2017,36
+furto,Barroquinha,2018,39
+furto,Barroquinha,2019,23
+furto,Barroquinha,2020,13
+furto,Barroquinha,2021,25
+furto,Barroquinha,2022,15
+furto,Barroquinha,2023,30
+furto,Barroquinha,2024,19
+furto,Barroquinha,2025,11
+furto,Baturité,2009,165
+furto,Baturité,2010,151
+furto,Baturité,2011,126
+furto,Baturité,2012,196
+furto,Baturité,2013,192
+furto,Baturité,2014,116
+furto,Baturité,2015,174
+furto,Baturité,2016,162
+furto,Baturité,2017,170
+furto,Baturité,2018,138
+furto,Baturité,2019,153
+furto,Baturité,2020,168
+furto,Baturité,2021,129
+furto,Baturité,2022,159
+furto,Baturité,2023,159
+furto,Baturité,2024,126
+furto,Baturité,2025,114
+furto,Beberibe,2009,57
+furto,Beberibe,2010,107
+furto,Beberibe,2011,279
+furto,Beberibe,2012,253
+furto,Beberibe,2013,251
+furto,Beberibe,2014,269
+furto,Beberibe,2015,301
+furto,Beberibe,2016,315
+furto,Beberibe,2017,209
+furto,Beberibe,2018,169
+furto,Beberibe,2019,199
+furto,Beberibe,2020,181
+furto,Beberibe,2021,161
+furto,Beberibe,2022,159
+furto,Beberibe,2023,190
+furto,Beberibe,2024,246
+furto,Beberibe,2025,199
+furto,Bela Cruz,2009,9
+furto,Bela Cruz,2010,10
+furto,Bela Cruz,2011,17
+furto,Bela Cruz,2012,14
+furto,Bela Cruz,2013,114
+furto,Bela Cruz,2014,56
+furto,Bela Cruz,2015,69
+furto,Bela Cruz,2016,86
+furto,Bela Cruz,2017,68
+furto,Bela Cruz,2018,44
+furto,Bela Cruz,2019,51
+furto,Bela Cruz,2020,38
+furto,Bela Cruz,2021,66
+furto,Bela Cruz,2022,58
+furto,Bela Cruz,2023,82
+furto,Bela Cruz,2024,51
+furto,Bela Cruz,2025,67
+furto,Boa Viagem,2009,2
+furto,Boa Viagem,2010,3
+furto,Boa Viagem,2011,3
+furto,Boa Viagem,2012,2
+furto,Boa Viagem,2013,35
+furto,Boa Viagem,2014,80
+furto,Boa Viagem,2015,142
+furto,Boa Viagem,2016,132
+furto,Boa Viagem,2017,155
+furto,Boa Viagem,2018,149
+furto,Boa Viagem,2019,154
+furto,Boa Viagem,2020,79
+furto,Boa Viagem,2021,108
+furto,Boa Viagem,2022,125
+furto,Boa Viagem,2023,128
+furto,Boa Viagem,2024,119
+furto,Boa Viagem,2025,112
+furto,Brejo Santo,2009,2
+furto,Brejo Santo,2010,4
+furto,Brejo Santo,2011,34
+furto,Brejo Santo,2012,113
+furto,Brejo Santo,2013,92
+furto,Brejo Santo,2014,71
+furto,Brejo Santo,2015,128
+furto,Brejo Santo,2016,150
+furto,Brejo Santo,2017,194
+furto,Brejo Santo,2018,205
+furto,Brejo Santo,2019,162
+furto,Brejo Santo,2020,96
+furto,Brejo Santo,2021,114
+furto,Brejo Santo,2022,191
+furto,Brejo Santo,2023,183
+furto,Brejo Santo,2024,186
+furto,Brejo Santo,2025,172
+furto,Camocim,2009,5
+furto,Camocim,2010,9
+furto,Camocim,2011,14
+furto,Camocim,2012,13
+furto,Camocim,2013,140
+furto,Camocim,2014,355
+furto,Camocim,2015,331
+furto,Camocim,2016,302
+furto,Camocim,2017,352
+furto,Camocim,2018,321
+furto,Camocim,2019,318
+furto,Camocim,2020,293
+furto,Camocim,2021,260
+furto,Camocim,2022,255
+furto,Camocim,2023,202
+furto,Camocim,2024,245
+furto,Camocim,2025,233
+furto,Campos Sales,2009,30
+furto,Campos Sales,2010,184
+furto,Campos Sales,2011,139
+furto,Campos Sales,2012,117
+furto,Campos Sales,2013,122
+furto,Campos Sales,2014,105
+furto,Campos Sales,2015,105
+furto,Campos Sales,2016,84
+furto,Campos Sales,2017,73
+furto,Campos Sales,2018,90
+furto,Campos Sales,2019,94
+furto,Campos Sales,2020,87
+furto,Campos Sales,2021,61
+furto,Campos Sales,2022,93
+furto,Campos Sales,2023,77
+furto,Campos Sales,2024,105
+furto,Campos Sales,2025,83
+furto,Canindé,2009,218
+furto,Canindé,2010,461
+furto,Canindé,2011,434
+furto,Canindé,2012,440
+furto,Canindé,2013,474
+furto,Canindé,2014,421
+furto,Canindé,2015,336
+furto,Canindé,2016,445
+furto,Canindé,2017,491
+furto,Canindé,2018,354
+furto,Canindé,2019,306
+furto,Canindé,2020,187
+furto,Canindé,2021,212
+furto,Canindé,2022,219
+furto,Canindé,2023,253
+furto,Canindé,2024,276
+furto,Canindé,2025,318
+furto,Capistrano,2009,2
+furto,Capistrano,2010,2
+furto,Capistrano,2011,7
+furto,Capistrano,2012,16
+furto,Capistrano,2013,6
+furto,Capistrano,2014,6
+furto,Capistrano,2015,13
+furto,Capistrano,2016,28
+furto,Capistrano,2017,45
+furto,Capistrano,2018,23
+furto,Capistrano,2019,22
+furto,Capistrano,2020,13
+furto,Capistrano,2021,20
+furto,Capistrano,2022,31
+furto,Capistrano,2023,23
+furto,Capistrano,2024,12
+furto,Capistrano,2025,15
+furto,Caridade,2009,17
+furto,Caridade,2010,18
+furto,Caridade,2011,24
+furto,Caridade,2012,24
+furto,Caridade,2013,16
+furto,Caridade,2014,23
+furto,Caridade,2015,13
+furto,Caridade,2016,15
+furto,Caridade,2017,16
+furto,Caridade,2018,50
+furto,Caridade,2019,39
+furto,Caridade,2020,18
+furto,Caridade,2021,19
+furto,Caridade,2022,21
+furto,Caridade,2023,29
+furto,Caridade,2024,15
+furto,Caridade,2025,26
+furto,Caririaçu,2009,23
+furto,Caririaçu,2010,52
+furto,Caririaçu,2011,54
+furto,Caririaçu,2012,85
+furto,Caririaçu,2013,57
+furto,Caririaçu,2014,17
+furto,Caririaçu,2015,42
+furto,Caririaçu,2016,44
+furto,Caririaçu,2017,48
+furto,Caririaçu,2018,48
+furto,Caririaçu,2019,59
+furto,Caririaçu,2020,27
+furto,Caririaçu,2021,32
+furto,Caririaçu,2022,44
+furto,Caririaçu,2023,51
+furto,Caririaçu,2024,75
+furto,Caririaçu,2025,53
+furto,Cariré,2009,8
+furto,Cariré,2010,20
+furto,Cariré,2011,14
+furto,Cariré,2012,14
+furto,Cariré,2013,21
+furto,Cariré,2014,15
+furto,Cariré,2015,8
+furto,Cariré,2016,12
+furto,Cariré,2017,36
+furto,Cariré,2018,26
+furto,Cariré,2019,18
+furto,Cariré,2020,16
+furto,Cariré,2021,23
+furto,Cariré,2022,36
+furto,Cariré,2023,31
+furto,Cariré,2024,34
+furto,Cariré,2025,17
+furto,Cariús,2009,16
+furto,Cariús,2010,9
+furto,Cariús,2011,10
+furto,Cariús,2012,20
+furto,Cariús,2013,23
+furto,Cariús,2014,14
+furto,Cariús,2015,19
+furto,Cariús,2016,19
+furto,Cariús,2017,10
+furto,Cariús,2018,21
+furto,Cariús,2019,26
+furto,Cariús,2020,19
+furto,Cariús,2021,21
+furto,Cariús,2022,19
+furto,Cariús,2023,34
+furto,Cariús,2024,23
+furto,Cariús,2025,32
+furto,Carnaubal,2010,1
+furto,Carnaubal,2011,2
+furto,Carnaubal,2013,11
+furto,Carnaubal,2014,21
+furto,Carnaubal,2015,37
+furto,Carnaubal,2016,23
+furto,Carnaubal,2017,29
+furto,Carnaubal,2018,39
+furto,Carnaubal,2019,32
+furto,Carnaubal,2020,13
+furto,Carnaubal,2021,18
+furto,Carnaubal,2022,17
+furto,Carnaubal,2023,15
+furto,Carnaubal,2024,13
+furto,Carnaubal,2025,16
+furto,Cascavel,2009,57
+furto,Cascavel,2010,84
+furto,Cascavel,2011,535
+furto,Cascavel,2012,509
+furto,Cascavel,2013,575
+furto,Cascavel,2014,308
+furto,Cascavel,2015,380
+furto,Cascavel,2016,426
+furto,Cascavel,2017,400
+furto,Cascavel,2018,303
+furto,Cascavel,2019,307
+furto,Cascavel,2020,309
+furto,Cascavel,2021,391
+furto,Cascavel,2022,416
+furto,Cascavel,2023,391
+furto,Cascavel,2024,412
+furto,Cascavel,2025,389
+furto,Catarina,2010,1
+furto,Catarina,2011,1
+furto,Catarina,2012,6
+furto,Catarina,2013,8
+furto,Catarina,2014,6
+furto,Catarina,2015,12
+furto,Catarina,2016,14
+furto,Catarina,2017,9
+furto,Catarina,2018,5
+furto,Catarina,2019,5
+furto,Catarina,2020,5
+furto,Catarina,2021,11
+furto,Catarina,2022,5
+furto,Catarina,2023,21
+furto,Catarina,2024,7
+furto,Catarina,2025,7
+furto,Catunda,2009,1
+furto,Catunda,2010,3
+furto,Catunda,2011,3
+furto,Catunda,2012,5
+furto,Catunda,2013,6
+furto,Catunda,2014,10
+furto,Catunda,2015,14
+furto,Catunda,2016,13
+furto,Catunda,2017,8
+furto,Catunda,2018,12
+furto,Catunda,2019,9
+furto,Catunda,2020,1
+furto,Catunda,2021,1
+furto,Catunda,2022,1
+furto,Catunda,2023,4
+furto,Catunda,2024,10
+furto,Catunda,2025,10
+furto,Caucaia,2009,2197
+furto,Caucaia,2010,2012
+furto,Caucaia,2011,1861
+furto,Caucaia,2012,2369
+furto,Caucaia,2013,2616
+furto,Caucaia,2014,1665
+furto,Caucaia,2015,2370
+furto,Caucaia,2016,2244
+furto,Caucaia,2017,2166
+furto,Caucaia,2018,1997
+furto,Caucaia,2019,2067
+furto,Caucaia,2020,1656
+furto,Caucaia,2021,1684
+furto,Caucaia,2022,2067
+furto,Caucaia,2023,1960
+furto,Caucaia,2024,2161
+furto,Caucaia,2025,1904
+furto,Cedro,2009,19
+furto,Cedro,2010,12
+furto,Cedro,2011,29
+furto,Cedro,2012,26
+furto,Cedro,2013,79
+furto,Cedro,2014,48
+furto,Cedro,2015,71
+furto,Cedro,2016,50
+furto,Cedro,2017,61
+furto,Cedro,2018,47
+furto,Cedro,2019,59
+furto,Cedro,2020,47
+furto,Cedro,2021,35
+furto,Cedro,2022,52
+furto,Cedro,2023,67
+furto,Cedro,2024,79
+furto,Cedro,2025,40
+furto,Chaval,2012,11
+furto,Chaval,2013,49
+furto,Chaval,2014,58
+furto,Chaval,2015,93
+furto,Chaval,2016,47
+furto,Chaval,2017,62
+furto,Chaval,2018,41
+furto,Chaval,2019,53
+furto,Chaval,2020,22
+furto,Chaval,2021,35
+furto,Chaval,2022,25
+furto,Chaval,2023,19
+furto,Chaval,2024,16
+furto,Chaval,2025,4
+furto,Chorozinho,2009,4
+furto,Chorozinho,2010,7
+furto,Chorozinho,2011,10
+furto,Chorozinho,2012,75
+furto,Chorozinho,2013,90
+furto,Chorozinho,2014,56
+furto,Chorozinho,2015,81
+furto,Chorozinho,2016,79
+furto,Chorozinho,2017,84
+furto,Chorozinho,2018,65
+furto,Chorozinho,2019,54
+furto,Chorozinho,2020,35
+furto,Chorozinho,2021,36
+furto,Chorozinho,2022,49
+furto,Chorozinho,2023,56
+furto,Chorozinho,2024,49
+furto,Chorozinho,2025,53
+furto,Choró,2011,1
+furto,Choró,2012,1
+furto,Choró,2013,29
+furto,Choró,2014,17
+furto,Choró,2015,19
+furto,Choró,2016,22
+furto,Choró,2017,19
+furto,Choró,2018,16
+furto,Choró,2019,6
+furto,Choró,2020,7
+furto,Choró,2021,9
+furto,Choró,2022,7
+furto,Choró,2023,12
+furto,Choró,2024,14
+furto,Choró,2025,8
+furto,Coreaú,2009,6
+furto,Coreaú,2010,13
+furto,Coreaú,2011,12
+furto,Coreaú,2012,13
+furto,Coreaú,2013,73
+furto,Coreaú,2014,65
+furto,Coreaú,2015,87
+furto,Coreaú,2016,70
+furto,Coreaú,2017,81
+furto,Coreaú,2018,56
+furto,Coreaú,2019,40
+furto,Coreaú,2020,29
+furto,Coreaú,2021,28
+furto,Coreaú,2022,32
+furto,Coreaú,2023,33
+furto,Coreaú,2024,38
+furto,Coreaú,2025,29
+furto,Crateús,2009,9
+furto,Crateús,2010,6
+furto,Crateús,2011,10
+furto,Crateús,2012,10
+furto,Crateús,2013,230
+furto,Crateús,2014,299
+furto,Crateús,2015,404
+furto,Crateús,2016,399
+furto,Crateús,2017,524
+furto,Crateús,2018,441
+furto,Crateús,2019,492
+furto,Crateús,2020,310
+furto,Crateús,2021,268
+furto,Crateús,2022,408
+furto,Crateús,2023,454
+furto,Crateús,2024,416
+furto,Crateús,2025,324
+furto,Crato,2009,1412
+furto,Crato,2010,766
+furto,Crato,2011,854
+furto,Crato,2012,859
+furto,Crato,2013,955
+furto,Crato,2014,573
+furto,Crato,2015,902
+furto,Crato,2016,957
+furto,Crato,2017,1240
+furto,Crato,2018,922
+furto,Crato,2019,1121
+furto,Crato,2020,666
+furto,Crato,2021,778
+furto,Crato,2022,1213
+furto,Crato,2023,1026
+furto,Crato,2024,915
+furto,Crato,2025,766
+furto,Croatá,2009,1
+furto,Croatá,2011,8
+furto,Croatá,2012,5
+furto,Croatá,2013,7
+furto,Croatá,2014,6
+furto,Croatá,2015,15
+furto,Croatá,2016,12
+furto,Croatá,2017,17
+furto,Croatá,2018,15
+furto,Croatá,2019,15
+furto,Croatá,2020,14
+furto,Croatá,2021,14
+furto,Croatá,2022,25
+furto,Croatá,2023,20
+furto,Croatá,2024,23
+furto,Croatá,2025,35
+furto,Cruz,2009,8
+furto,Cruz,2010,29
+furto,Cruz,2011,37
+furto,Cruz,2012,34
+furto,Cruz,2013,46
+furto,Cruz,2014,41
+furto,Cruz,2015,42
+furto,Cruz,2016,55
+furto,Cruz,2017,47
+furto,Cruz,2018,69
+furto,Cruz,2019,106
+furto,Cruz,2020,76
+furto,Cruz,2021,83
+furto,Cruz,2022,80
+furto,Cruz,2023,95
+furto,Cruz,2024,75
+furto,Cruz,2025,88
+furto,Deputado Irapuan Pinheiro,2010,2
+furto,Deputado Irapuan Pinheiro,2012,3
+furto,Deputado Irapuan Pinheiro,2013,2
+furto,Deputado Irapuan Pinheiro,2014,6
+furto,Deputado Irapuan Pinheiro,2015,8
+furto,Deputado Irapuan Pinheiro,2016,6
+furto,Deputado Irapuan Pinheiro,2017,7
+furto,Deputado Irapuan Pinheiro,2018,4
+furto,Deputado Irapuan Pinheiro,2019,9
+furto,Deputado Irapuan Pinheiro,2020,6
+furto,Deputado Irapuan Pinheiro,2021,5
+furto,Deputado Irapuan Pinheiro,2022,8
+furto,Deputado Irapuan Pinheiro,2023,5
+furto,Deputado Irapuan Pinheiro,2024,7
+furto,Deputado Irapuan Pinheiro,2025,10
+furto,Ereré,2009,1
+furto,Ereré,2010,2
+furto,Ereré,2011,2
+furto,Ereré,2012,4
+furto,Ereré,2013,5
+furto,Ereré,2014,2
+furto,Ereré,2015,5
+furto,Ereré,2016,13
+furto,Ereré,2017,9
+furto,Ereré,2018,12
+furto,Ereré,2019,8
+furto,Ereré,2020,8
+furto,Ereré,2021,5
+furto,Ereré,2022,3
+furto,Ereré,2023,3
+furto,Ereré,2024,10
+furto,Ereré,2025,4
+furto,Eusébio,2009,461
+furto,Eusébio,2010,461
+furto,Eusébio,2011,450
+furto,Eusébio,2012,412
+furto,Eusébio,2013,435
+furto,Eusébio,2014,252
+furto,Eusébio,2015,435
+furto,Eusébio,2016,406
+furto,Eusébio,2017,488
+furto,Eusébio,2018,374
+furto,Eusébio,2019,339
+furto,Eusébio,2020,274
+furto,Eusébio,2021,315
+furto,Eusébio,2022,376
+furto,Eusébio,2023,414
+furto,Eusébio,2024,523
+furto,Eusébio,2025,504
+furto,Farias Brito,2009,16
+furto,Farias Brito,2010,6
+furto,Farias Brito,2011,4
+furto,Farias Brito,2012,32
+furto,Farias Brito,2013,31
+furto,Farias Brito,2014,45
+furto,Farias Brito,2015,49
+furto,Farias Brito,2016,53
+furto,Farias Brito,2017,53
+furto,Farias Brito,2018,45
+furto,Farias Brito,2019,38
+furto,Farias Brito,2020,27
+furto,Farias Brito,2021,27
+furto,Farias Brito,2022,41
+furto,Farias Brito,2023,51
+furto,Farias Brito,2024,56
+furto,Farias Brito,2025,31
+furto,Forquilha,2009,12
+furto,Forquilha,2010,8
+furto,Forquilha,2011,23
+furto,Forquilha,2012,14
+furto,Forquilha,2013,28
+furto,Forquilha,2014,18
+furto,Forquilha,2015,24
+furto,Forquilha,2016,31
+furto,Forquilha,2017,34
+furto,Forquilha,2018,54
+furto,Forquilha,2019,51
+furto,Forquilha,2020,34
+furto,Forquilha,2021,48
+furto,Forquilha,2022,78
+furto,Forquilha,2023,72
+furto,Forquilha,2024,76
+furto,Forquilha,2025,36
+furto,Fortaleza,2009,38444
+furto,Fortaleza,2010,34905
+furto,Fortaleza,2011,31710
+furto,Fortaleza,2012,34511
+furto,Fortaleza,2013,35690
+furto,Fortaleza,2014,21577
+furto,Fortaleza,2015,30139
+furto,Fortaleza,2016,31768
+furto,Fortaleza,2017,32223
+furto,Fortaleza,2018,31826
+furto,Fortaleza,2019,31259
+furto,Fortaleza,2020,25159
+furto,Fortaleza,2021,25327
+furto,Fortaleza,2022,32476
+furto,Fortaleza,2023,33005
+furto,Fortaleza,2024,34700
+furto,Fortaleza,2025,32707
+furto,Fortim,2009,6
+furto,Fortim,2010,2
+furto,Fortim,2011,5
+furto,Fortim,2012,15
+furto,Fortim,2013,9
+furto,Fortim,2014,16
+furto,Fortim,2015,118
+furto,Fortim,2016,93
+furto,Fortim,2017,82
+furto,Fortim,2018,47
+furto,Fortim,2019,59
+furto,Fortim,2020,51
+furto,Fortim,2021,53
+furto,Fortim,2022,67
+furto,Fortim,2023,89
+furto,Fortim,2024,96
+furto,Fortim,2025,65
+furto,Frecheirinha,2009,10
+furto,Frecheirinha,2010,5
+furto,Frecheirinha,2011,16
+furto,Frecheirinha,2012,28
+furto,Frecheirinha,2013,24
+furto,Frecheirinha,2014,13
+furto,Frecheirinha,2015,16
+furto,Frecheirinha,2016,29
+furto,Frecheirinha,2017,35
+furto,Frecheirinha,2018,46
+furto,Frecheirinha,2019,24
+furto,Frecheirinha,2020,19
+furto,Frecheirinha,2021,26
+furto,Frecheirinha,2022,16
+furto,Frecheirinha,2023,11
+furto,Frecheirinha,2024,22
+furto,Frecheirinha,2025,15
+furto,General Sampaio,2009,1
+furto,General Sampaio,2010,2
+furto,General Sampaio,2011,8
+furto,General Sampaio,2012,14
+furto,General Sampaio,2013,12
+furto,General Sampaio,2014,13
+furto,General Sampaio,2015,9
+furto,General Sampaio,2016,14
+furto,General Sampaio,2017,15
+furto,General Sampaio,2018,12
+furto,General Sampaio,2019,17
+furto,General Sampaio,2020,6
+furto,General Sampaio,2021,8
+furto,General Sampaio,2022,11
+furto,General Sampaio,2023,3
+furto,General Sampaio,2024,8
+furto,General Sampaio,2025,10
+furto,Granja,2009,1
+furto,Granja,2010,4
+furto,Granja,2011,24
+furto,Granja,2012,162
+furto,Granja,2013,139
+furto,Granja,2014,129
+furto,Granja,2015,169
+furto,Granja,2016,152
+furto,Granja,2017,169
+furto,Granja,2018,159
+furto,Granja,2019,184
+furto,Granja,2020,123
+furto,Granja,2021,137
+furto,Granja,2022,199
+furto,Granja,2023,148
+furto,Granja,2024,136
+furto,Granja,2025,108
+furto,Granjeiro,2009,1
+furto,Granjeiro,2011,2
+furto,Granjeiro,2012,2
+furto,Granjeiro,2013,1
+furto,Granjeiro,2014,1
+furto,Granjeiro,2015,6
+furto,Granjeiro,2016,6
+furto,Granjeiro,2017,3
+furto,Granjeiro,2018,5
+furto,Granjeiro,2019,5
+furto,Granjeiro,2020,5
+furto,Granjeiro,2021,5
+furto,Granjeiro,2022,2
+furto,Granjeiro,2023,4
+furto,Granjeiro,2024,7
+furto,Granjeiro,2025,4
+furto,Graça,2011,1
+furto,Graça,2012,2
+furto,Graça,2013,10
+furto,Graça,2014,14
+furto,Graça,2015,13
+furto,Graça,2016,28
+furto,Graça,2017,35
+furto,Graça,2018,37
+furto,Graça,2019,22
+furto,Graça,2020,24
+furto,Graça,2021,28
+furto,Graça,2022,31
+furto,Graça,2023,27
+furto,Graça,2024,36
+furto,Graça,2025,15
+furto,Groaíras,2009,19
+furto,Groaíras,2010,15
+furto,Groaíras,2011,17
+furto,Groaíras,2012,22
+furto,Groaíras,2013,17
+furto,Groaíras,2014,7
+furto,Groaíras,2015,6
+furto,Groaíras,2016,18
+furto,Groaíras,2017,11
+furto,Groaíras,2018,16
+furto,Groaíras,2019,8
+furto,Groaíras,2020,12
+furto,Groaíras,2021,14
+furto,Groaíras,2022,13
+furto,Groaíras,2023,5
+furto,Groaíras,2024,16
+furto,Groaíras,2025,19
+furto,Guaiúba,2009,105
+furto,Guaiúba,2010,106
+furto,Guaiúba,2011,96
+furto,Guaiúba,2012,129
+furto,Guaiúba,2013,97
+furto,Guaiúba,2014,62
+furto,Guaiúba,2015,95
+furto,Guaiúba,2016,122
+furto,Guaiúba,2017,127
+furto,Guaiúba,2018,103
+furto,Guaiúba,2019,75
+furto,Guaiúba,2020,52
+furto,Guaiúba,2021,35
+furto,Guaiúba,2022,47
+furto,Guaiúba,2023,37
+furto,Guaiúba,2024,37
+furto,Guaiúba,2025,31
+furto,Guaraciaba do Norte,2009,1
+furto,Guaraciaba do Norte,2010,4
+furto,Guaraciaba do Norte,2012,6
+furto,Guaraciaba do Norte,2013,25
+furto,Guaraciaba do Norte,2014,75
+furto,Guaraciaba do Norte,2015,62
+furto,Guaraciaba do Norte,2016,51
+furto,Guaraciaba do Norte,2017,121
+furto,Guaraciaba do Norte,2018,112
+furto,Guaraciaba do Norte,2019,107
+furto,Guaraciaba do Norte,2020,95
+furto,Guaraciaba do Norte,2021,78
+furto,Guaraciaba do Norte,2022,119
+furto,Guaraciaba do Norte,2023,78
+furto,Guaraciaba do Norte,2024,123
+furto,Guaraciaba do Norte,2025,106
+furto,Guaramiranga,2009,11
+furto,Guaramiranga,2010,9
+furto,Guaramiranga,2011,19
+furto,Guaramiranga,2012,10
+furto,Guaramiranga,2013,27
+furto,Guaramiranga,2014,27
+furto,Guaramiranga,2015,36
+furto,Guaramiranga,2016,46
+furto,Guaramiranga,2017,50
+furto,Guaramiranga,2018,49
+furto,Guaramiranga,2019,32
+furto,Guaramiranga,2020,17
+furto,Guaramiranga,2021,27
+furto,Guaramiranga,2022,20
+furto,Guaramiranga,2023,17
+furto,Guaramiranga,2024,20
+furto,Guaramiranga,2025,40
+furto,Hidrolândia,2010,1
+furto,Hidrolândia,2011,4
+furto,Hidrolândia,2012,1
+furto,Hidrolândia,2013,17
+furto,Hidrolândia,2014,8
+furto,Hidrolândia,2015,27
+furto,Hidrolândia,2016,20
+furto,Hidrolândia,2017,18
+furto,Hidrolândia,2018,13
+furto,Hidrolândia,2019,18
+furto,Hidrolândia,2020,14
+furto,Hidrolândia,2021,9
+furto,Hidrolândia,2022,9
+furto,Hidrolândia,2023,40
+furto,Hidrolândia,2024,10
+furto,Hidrolândia,2025,18
+furto,Horizonte,2009,107
+furto,Horizonte,2010,255
+furto,Horizonte,2011,493
+furto,Horizonte,2012,480
+furto,Horizonte,2013,518
+furto,Horizonte,2014,286
+furto,Horizonte,2015,442
+furto,Horizonte,2016,484
+furto,Horizonte,2017,572
+furto,Horizonte,2018,432
+furto,Horizonte,2019,393
+furto,Horizonte,2020,368
+furto,Horizonte,2021,328
+furto,Horizonte,2022,482
+furto,Horizonte,2023,455
+furto,Horizonte,2024,629
+furto,Horizonte,2025,557
+furto,Ibaretama,2009,3
+furto,Ibaretama,2010,1
+furto,Ibaretama,2011,1
+furto,Ibaretama,2012,3
+furto,Ibaretama,2013,9
+furto,Ibaretama,2014,20
+furto,Ibaretama,2015,24
+furto,Ibaretama,2016,41
+furto,Ibaretama,2017,24
+furto,Ibaretama,2018,23
+furto,Ibaretama,2019,12
+furto,Ibaretama,2020,7
+furto,Ibaretama,2021,16
+furto,Ibaretama,2022,19
+furto,Ibaretama,2023,29
+furto,Ibaretama,2024,13
+furto,Ibaretama,2025,24
+furto,Ibiapina,2009,1
+furto,Ibiapina,2010,3
+furto,Ibiapina,2011,1
+furto,Ibiapina,2012,4
+furto,Ibiapina,2013,31
+furto,Ibiapina,2014,30
+furto,Ibiapina,2015,63
+furto,Ibiapina,2016,43
+furto,Ibiapina,2017,109
+furto,Ibiapina,2018,119
+furto,Ibiapina,2019,59
+furto,Ibiapina,2020,48
+furto,Ibiapina,2021,41
+furto,Ibiapina,2022,67
+furto,Ibiapina,2023,50
+furto,Ibiapina,2024,56
+furto,Ibiapina,2025,43
+furto,Ibicuitinga,2009,5
+furto,Ibicuitinga,2010,8
+furto,Ibicuitinga,2011,2
+furto,Ibicuitinga,2012,8
+furto,Ibicuitinga,2013,19
+furto,Ibicuitinga,2014,9
+furto,Ibicuitinga,2015,4
+furto,Ibicuitinga,2016,8
+furto,Ibicuitinga,2017,12
+furto,Ibicuitinga,2018,9
+furto,Ibicuitinga,2019,8
+furto,Ibicuitinga,2020,7
+furto,Ibicuitinga,2021,8
+furto,Ibicuitinga,2022,19
+furto,Ibicuitinga,2023,9
+furto,Ibicuitinga,2024,28
+furto,Ibicuitinga,2025,11
+furto,Icapuí,2009,39
+furto,Icapuí,2010,10
+furto,Icapuí,2011,14
+furto,Icapuí,2012,14
+furto,Icapuí,2013,83
+furto,Icapuí,2014,84
+furto,Icapuí,2015,100
+furto,Icapuí,2016,114
+furto,Icapuí,2017,171
+furto,Icapuí,2018,136
+furto,Icapuí,2019,128
+furto,Icapuí,2020,122
+furto,Icapuí,2021,131
+furto,Icapuí,2022,109
+furto,Icapuí,2023,132
+furto,Icapuí,2024,136
+furto,Icapuí,2025,80
+furto,Icó,2009,180
+furto,Icó,2010,260
+furto,Icó,2011,267
+furto,Icó,2012,245
+furto,Icó,2013,287
+furto,Icó,2014,152
+furto,Icó,2015,230
+furto,Icó,2016,179
+furto,Icó,2017,273
+furto,Icó,2018,228
+furto,Icó,2019,268
+furto,Icó,2020,154
+furto,Icó,2021,147
+furto,Icó,2022,262
+furto,Icó,2023,255
+furto,Icó,2024,217
+furto,Icó,2025,182
+furto,Iguatu,2009,916
+furto,Iguatu,2010,669
+furto,Iguatu,2011,785
+furto,Iguatu,2012,767
+furto,Iguatu,2013,617
+furto,Iguatu,2014,438
+furto,Iguatu,2015,462
+furto,Iguatu,2016,458
+furto,Iguatu,2017,540
+furto,Iguatu,2018,530
+furto,Iguatu,2019,556
+furto,Iguatu,2020,373
+furto,Iguatu,2021,434
+furto,Iguatu,2022,578
+furto,Iguatu,2023,654
+furto,Iguatu,2024,727
+furto,Iguatu,2025,581
+furto,Independência,2009,1
+furto,Independência,2010,1
+furto,Independência,2011,2
+furto,Independência,2012,2
+furto,Independência,2013,70
+furto,Independência,2014,56
+furto,Independência,2015,75
+furto,Independência,2016,60
+furto,Independência,2017,86
+furto,Independência,2018,62
+furto,Independência,2019,49
+furto,Independência,2020,58
+furto,Independência,2021,66
+furto,Independência,2022,83
+furto,Independência,2023,46
+furto,Independência,2024,77
+furto,Independência,2025,50
+furto,Ipaporanga,2013,4
+furto,Ipaporanga,2014,6
+furto,Ipaporanga,2015,10
+furto,Ipaporanga,2016,18
+furto,Ipaporanga,2017,19
+furto,Ipaporanga,2018,8
+furto,Ipaporanga,2019,9
+furto,Ipaporanga,2020,12
+furto,Ipaporanga,2021,11
+furto,Ipaporanga,2022,20
+furto,Ipaporanga,2023,28
+furto,Ipaporanga,2024,15
+furto,Ipaporanga,2025,15
+furto,Ipaumirim,2009,2
+furto,Ipaumirim,2010,5
+furto,Ipaumirim,2011,10
+furto,Ipaumirim,2012,4
+furto,Ipaumirim,2013,25
+furto,Ipaumirim,2014,16
+furto,Ipaumirim,2015,28
+furto,Ipaumirim,2016,32
+furto,Ipaumirim,2017,40
+furto,Ipaumirim,2018,51
+furto,Ipaumirim,2019,48
+furto,Ipaumirim,2020,15
+furto,Ipaumirim,2021,30
+furto,Ipaumirim,2022,41
+furto,Ipaumirim,2023,40
+furto,Ipaumirim,2024,43
+furto,Ipaumirim,2025,39
+furto,Ipu,2009,1
+furto,Ipu,2010,3
+furto,Ipu,2011,6
+furto,Ipu,2012,7
+furto,Ipu,2013,22
+furto,Ipu,2014,84
+furto,Ipu,2015,99
+furto,Ipu,2016,118
+furto,Ipu,2017,143
+furto,Ipu,2018,95
+furto,Ipu,2019,131
+furto,Ipu,2020,132
+furto,Ipu,2021,81
+furto,Ipu,2022,170
+furto,Ipu,2023,106
+furto,Ipu,2024,127
+furto,Ipu,2025,91
+furto,Ipueiras,2009,1
+furto,Ipueiras,2011,2
+furto,Ipueiras,2012,1
+furto,Ipueiras,2013,16
+furto,Ipueiras,2014,40
+furto,Ipueiras,2015,76
+furto,Ipueiras,2016,109
+furto,Ipueiras,2017,114
+furto,Ipueiras,2018,109
+furto,Ipueiras,2019,77
+furto,Ipueiras,2020,48
+furto,Ipueiras,2021,78
+furto,Ipueiras,2022,92
+furto,Ipueiras,2023,103
+furto,Ipueiras,2024,128
+furto,Ipueiras,2025,86
+furto,Iracema,2009,9
+furto,Iracema,2010,3
+furto,Iracema,2011,1
+furto,Iracema,2012,8
+furto,Iracema,2013,18
+furto,Iracema,2014,22
+furto,Iracema,2015,18
+furto,Iracema,2016,23
+furto,Iracema,2017,41
+furto,Iracema,2018,37
+furto,Iracema,2019,37
+furto,Iracema,2020,24
+furto,Iracema,2021,29
+furto,Iracema,2022,27
+furto,Iracema,2023,35
+furto,Iracema,2024,14
+furto,Iracema,2025,24
+furto,Irauçuba,2009,1
+furto,Irauçuba,2010,3
+furto,Irauçuba,2011,3
+furto,Irauçuba,2012,6
+furto,Irauçuba,2013,9
+furto,Irauçuba,2014,14
+furto,Irauçuba,2015,17
+furto,Irauçuba,2016,10
+furto,Irauçuba,2017,26
+furto,Irauçuba,2018,31
+furto,Irauçuba,2019,41
+furto,Irauçuba,2020,44
+furto,Irauçuba,2021,52
+furto,Irauçuba,2022,46
+furto,Irauçuba,2023,67
+furto,Irauçuba,2024,63
+furto,Irauçuba,2025,43
+furto,Itaitinga,2009,176
+furto,Itaitinga,2010,200
+furto,Itaitinga,2011,158
+furto,Itaitinga,2012,149
+furto,Itaitinga,2013,152
+furto,Itaitinga,2014,136
+furto,Itaitinga,2015,146
+furto,Itaitinga,2016,178
+furto,Itaitinga,2017,192
+furto,Itaitinga,2018,112
+furto,Itaitinga,2019,138
+furto,Itaitinga,2020,123
+furto,Itaitinga,2021,126
+furto,Itaitinga,2022,155
+furto,Itaitinga,2023,226
+furto,Itaitinga,2024,268
+furto,Itaitinga,2025,208
+furto,Itaiçaba,2009,3
+furto,Itaiçaba,2010,10
+furto,Itaiçaba,2011,22
+furto,Itaiçaba,2012,7
+furto,Itaiçaba,2013,6
+furto,Itaiçaba,2014,16
+furto,Itaiçaba,2015,16
+furto,Itaiçaba,2016,23
+furto,Itaiçaba,2017,13
+furto,Itaiçaba,2018,5
+furto,Itaiçaba,2019,11
+furto,Itaiçaba,2020,10
+furto,Itaiçaba,2021,13
+furto,Itaiçaba,2022,8
+furto,Itaiçaba,2023,17
+furto,Itaiçaba,2024,17
+furto,Itaiçaba,2025,34
+furto,Itapajé,2009,4
+furto,Itapajé,2010,11
+furto,Itapajé,2011,9
+furto,Itapajé,2012,93
+furto,Itapajé,2013,183
+furto,Itapajé,2014,110
+furto,Itapajé,2015,127
+furto,Itapajé,2016,115
+furto,Itapajé,2017,116
+furto,Itapajé,2018,112
+furto,Itapajé,2019,141
+furto,Itapajé,2020,95
+furto,Itapajé,2021,108
+furto,Itapajé,2022,94
+furto,Itapajé,2023,101
+furto,Itapajé,2024,104
+furto,Itapajé,2025,88
+furto,Itapipoca,2009,21
+furto,Itapipoca,2010,489
+furto,Itapipoca,2011,620
+furto,Itapipoca,2012,630
+furto,Itapipoca,2013,600
+furto,Itapipoca,2014,257
+furto,Itapipoca,2015,360
+furto,Itapipoca,2016,423
+furto,Itapipoca,2017,391
+furto,Itapipoca,2018,384
+furto,Itapipoca,2019,415
+furto,Itapipoca,2020,248
+furto,Itapipoca,2021,325
+furto,Itapipoca,2022,351
+furto,Itapipoca,2023,336
+furto,Itapipoca,2024,363
+furto,Itapipoca,2025,327
+furto,Itapiúna,2009,4
+furto,Itapiúna,2010,4
+furto,Itapiúna,2011,7
+furto,Itapiúna,2012,6
+furto,Itapiúna,2013,11
+furto,Itapiúna,2014,15
+furto,Itapiúna,2015,26
+furto,Itapiúna,2016,29
+furto,Itapiúna,2017,26
+furto,Itapiúna,2018,24
+furto,Itapiúna,2019,15
+furto,Itapiúna,2020,17
+furto,Itapiúna,2021,14
+furto,Itapiúna,2022,13
+furto,Itapiúna,2023,24
+furto,Itapiúna,2024,27
+furto,Itapiúna,2025,24
+furto,Itarema,2009,11
+furto,Itarema,2010,113
+furto,Itarema,2011,181
+furto,Itarema,2012,155
+furto,Itarema,2013,96
+furto,Itarema,2014,65
+furto,Itarema,2015,98
+furto,Itarema,2016,140
+furto,Itarema,2017,172
+furto,Itarema,2018,102
+furto,Itarema,2019,107
+furto,Itarema,2020,92
+furto,Itarema,2021,69
+furto,Itarema,2022,79
+furto,Itarema,2023,61
+furto,Itarema,2024,63
+furto,Itarema,2025,66
+furto,Itatira,2009,7
+furto,Itatira,2010,7
+furto,Itatira,2011,18
+furto,Itatira,2012,5
+furto,Itatira,2013,25
+furto,Itatira,2014,23
+furto,Itatira,2015,11
+furto,Itatira,2016,32
+furto,Itatira,2017,27
+furto,Itatira,2018,26
+furto,Itatira,2019,17
+furto,Itatira,2020,12
+furto,Itatira,2021,11
+furto,Itatira,2022,12
+furto,Itatira,2023,10
+furto,Itatira,2024,8
+furto,Itatira,2025,8
+furto,Jaguaretama,2009,12
+furto,Jaguaretama,2010,2
+furto,Jaguaretama,2011,3
+furto,Jaguaretama,2012,13
+furto,Jaguaretama,2013,9
+furto,Jaguaretama,2014,24
+furto,Jaguaretama,2015,21
+furto,Jaguaretama,2016,19
+furto,Jaguaretama,2017,33
+furto,Jaguaretama,2018,39
+furto,Jaguaretama,2019,29
+furto,Jaguaretama,2020,33
+furto,Jaguaretama,2021,40
+furto,Jaguaretama,2022,54
+furto,Jaguaretama,2023,40
+furto,Jaguaretama,2024,31
+furto,Jaguaretama,2025,23
+furto,Jaguaribara,2009,3
+furto,Jaguaribara,2010,7
+furto,Jaguaribara,2011,8
+furto,Jaguaribara,2012,5
+furto,Jaguaribara,2013,15
+furto,Jaguaribara,2014,13
+furto,Jaguaribara,2015,13
+furto,Jaguaribara,2016,20
+furto,Jaguaribara,2017,27
+furto,Jaguaribara,2018,18
+furto,Jaguaribara,2019,15
+furto,Jaguaribara,2020,8
+furto,Jaguaribara,2021,7
+furto,Jaguaribara,2022,11
+furto,Jaguaribara,2023,8
+furto,Jaguaribara,2024,17
+furto,Jaguaribara,2025,8
+furto,Jaguaribe,2009,32
+furto,Jaguaribe,2010,79
+furto,Jaguaribe,2011,103
+furto,Jaguaribe,2012,143
+furto,Jaguaribe,2013,118
+furto,Jaguaribe,2014,54
+furto,Jaguaribe,2015,56
+furto,Jaguaribe,2016,76
+furto,Jaguaribe,2017,114
+furto,Jaguaribe,2018,91
+furto,Jaguaribe,2019,98
+furto,Jaguaribe,2020,74
+furto,Jaguaribe,2021,67
+furto,Jaguaribe,2022,59
+furto,Jaguaribe,2023,119
+furto,Jaguaribe,2024,87
+furto,Jaguaribe,2025,76
+furto,Jaguaruana,2009,11
+furto,Jaguaruana,2010,8
+furto,Jaguaruana,2011,19
+furto,Jaguaruana,2012,5
+furto,Jaguaruana,2013,18
+furto,Jaguaruana,2014,66
+furto,Jaguaruana,2015,81
+furto,Jaguaruana,2016,107
+furto,Jaguaruana,2017,122
+furto,Jaguaruana,2018,112
+furto,Jaguaruana,2019,104
+furto,Jaguaruana,2020,75
+furto,Jaguaruana,2021,60
+furto,Jaguaruana,2022,75
+furto,Jaguaruana,2023,112
+furto,Jaguaruana,2024,107
+furto,Jaguaruana,2025,88
+furto,Jardim,2009,7
+furto,Jardim,2010,16
+furto,Jardim,2011,10
+furto,Jardim,2012,12
+furto,Jardim,2013,35
+furto,Jardim,2014,28
+furto,Jardim,2015,28
+furto,Jardim,2016,24
+furto,Jardim,2017,36
+furto,Jardim,2018,34
+furto,Jardim,2019,36
+furto,Jardim,2020,23
+furto,Jardim,2021,43
+furto,Jardim,2022,35
+furto,Jardim,2023,48
+furto,Jardim,2024,57
+furto,Jardim,2025,50
+furto,Jati,2009,2
+furto,Jati,2010,2
+furto,Jati,2011,4
+furto,Jati,2012,4
+furto,Jati,2013,16
+furto,Jati,2014,12
+furto,Jati,2015,12
+furto,Jati,2016,14
+furto,Jati,2017,5
+furto,Jati,2018,10
+furto,Jati,2019,13
+furto,Jati,2020,14
+furto,Jati,2021,9
+furto,Jati,2022,9
+furto,Jati,2023,23
+furto,Jati,2024,29
+furto,Jati,2025,24
+furto,Jijoca de Jericoacoara,2009,13
+furto,Jijoca de Jericoacoara,2010,26
+furto,Jijoca de Jericoacoara,2011,31
+furto,Jijoca de Jericoacoara,2012,38
+furto,Jijoca de Jericoacoara,2013,34
+furto,Jijoca de Jericoacoara,2014,32
+furto,Jijoca de Jericoacoara,2015,54
+furto,Jijoca de Jericoacoara,2016,100
+furto,Jijoca de Jericoacoara,2017,186
+furto,Jijoca de Jericoacoara,2018,212
+furto,Jijoca de Jericoacoara,2019,217
+furto,Jijoca de Jericoacoara,2020,103
+furto,Jijoca de Jericoacoara,2021,135
+furto,Jijoca de Jericoacoara,2022,115
+furto,Jijoca de Jericoacoara,2023,123
+furto,Jijoca de Jericoacoara,2024,112
+furto,Jijoca de Jericoacoara,2025,92
+furto,Juazeiro do Norte,2009,1954
+furto,Juazeiro do Norte,2010,1996
+furto,Juazeiro do Norte,2011,1689
+furto,Juazeiro do Norte,2012,1713
+furto,Juazeiro do Norte,2013,1846
+furto,Juazeiro do Norte,2014,1183
+furto,Juazeiro do Norte,2015,1806
+furto,Juazeiro do Norte,2016,1749
+furto,Juazeiro do Norte,2017,1815
+furto,Juazeiro do Norte,2018,1573
+furto,Juazeiro do Norte,2019,1806
+furto,Juazeiro do Norte,2020,1445
+furto,Juazeiro do Norte,2021,1348
+furto,Juazeiro do Norte,2022,1881
+furto,Juazeiro do Norte,2023,2084
+furto,Juazeiro do Norte,2024,2383
+furto,Juazeiro do Norte,2025,2082
+furto,Jucás,2009,20
+furto,Jucás,2010,12
+furto,Jucás,2011,7
+furto,Jucás,2012,36
+furto,Jucás,2013,48
+furto,Jucás,2014,41
+furto,Jucás,2015,47
+furto,Jucás,2016,38
+furto,Jucás,2017,51
+furto,Jucás,2018,52
+furto,Jucás,2019,39
+furto,Jucás,2020,36
+furto,Jucás,2021,36
+furto,Jucás,2022,51
+furto,Jucás,2023,35
+furto,Jucás,2024,45
+furto,Jucás,2025,29
+furto,Lavras da Mangabeira,2009,7
+furto,Lavras da Mangabeira,2010,35
+furto,Lavras da Mangabeira,2011,54
+furto,Lavras da Mangabeira,2012,57
+furto,Lavras da Mangabeira,2013,82
+furto,Lavras da Mangabeira,2014,40
+furto,Lavras da Mangabeira,2015,71
+furto,Lavras da Mangabeira,2016,77
+furto,Lavras da Mangabeira,2017,65
+furto,Lavras da Mangabeira,2018,68
+furto,Lavras da Mangabeira,2019,60
+furto,Lavras da Mangabeira,2020,55
+furto,Lavras da Mangabeira,2021,61
+furto,Lavras da Mangabeira,2022,103
+furto,Lavras da Mangabeira,2023,66
+furto,Lavras da Mangabeira,2024,52
+furto,Lavras da Mangabeira,2025,65
+furto,Limoeiro do Norte,2009,11
+furto,Limoeiro do Norte,2010,10
+furto,Limoeiro do Norte,2011,15
+furto,Limoeiro do Norte,2012,3
+furto,Limoeiro do Norte,2013,249
+furto,Limoeiro do Norte,2014,221
+furto,Limoeiro do Norte,2015,274
+furto,Limoeiro do Norte,2016,316
+furto,Limoeiro do Norte,2017,341
+furto,Limoeiro do Norte,2018,276
+furto,Limoeiro do Norte,2019,245
+furto,Limoeiro do Norte,2020,208
+furto,Limoeiro do Norte,2021,230
+furto,Limoeiro do Norte,2022,272
+furto,Limoeiro do Norte,2023,198
+furto,Limoeiro do Norte,2024,233
+furto,Limoeiro do Norte,2025,208
+furto,Madalena,2009,7
+furto,Madalena,2010,14
+furto,Madalena,2011,13
+furto,Madalena,2012,13
+furto,Madalena,2013,19
+furto,Madalena,2014,15
+furto,Madalena,2015,28
+furto,Madalena,2016,23
+furto,Madalena,2017,25
+furto,Madalena,2018,43
+furto,Madalena,2019,19
+furto,Madalena,2020,22
+furto,Madalena,2021,18
+furto,Madalena,2022,30
+furto,Madalena,2023,18
+furto,Madalena,2024,17
+furto,Madalena,2025,28
+furto,Maracanaú,2009,1930
+furto,Maracanaú,2010,1796
+furto,Maracanaú,2011,1314
+furto,Maracanaú,2012,1574
+furto,Maracanaú,2013,1792
+furto,Maracanaú,2014,1080
+furto,Maracanaú,2015,1468
+furto,Maracanaú,2016,1529
+furto,Maracanaú,2017,1798
+furto,Maracanaú,2018,1459
+furto,Maracanaú,2019,1537
+furto,Maracanaú,2020,1238
+furto,Maracanaú,2021,1217
+furto,Maracanaú,2022,1475
+furto,Maracanaú,2023,1733
+furto,Maracanaú,2024,1820
+furto,Maracanaú,2025,1715
+furto,Maranguape,2009,498
+furto,Maranguape,2010,498
+furto,Maranguape,2011,448
+furto,Maranguape,2012,560
+furto,Maranguape,2013,641
+furto,Maranguape,2014,388
+furto,Maranguape,2015,486
+furto,Maranguape,2016,428
+furto,Maranguape,2017,529
+furto,Maranguape,2018,392
+furto,Maranguape,2019,416
+furto,Maranguape,2020,311
+furto,Maranguape,2021,360
+furto,Maranguape,2022,337
+furto,Maranguape,2023,422
+furto,Maranguape,2024,365
+furto,Maranguape,2025,307
+furto,Marco,2009,4
+furto,Marco,2010,5
+furto,Marco,2011,12
+furto,Marco,2012,17
+furto,Marco,2013,30
+furto,Marco,2014,19
+furto,Marco,2015,28
+furto,Marco,2016,26
+furto,Marco,2017,42
+furto,Marco,2018,26
+furto,Marco,2019,21
+furto,Marco,2020,25
+furto,Marco,2021,27
+furto,Marco,2022,26
+furto,Marco,2023,33
+furto,Marco,2024,37
+furto,Marco,2025,24
+furto,Martinópole,2009,2
+furto,Martinópole,2010,1
+furto,Martinópole,2011,2
+furto,Martinópole,2012,6
+furto,Martinópole,2013,14
+furto,Martinópole,2014,19
+furto,Martinópole,2015,20
+furto,Martinópole,2016,15
+furto,Martinópole,2017,30
+furto,Martinópole,2018,19
+furto,Martinópole,2019,17
+furto,Martinópole,2020,8
+furto,Martinópole,2021,17
+furto,Martinópole,2022,25
+furto,Martinópole,2023,18
+furto,Martinópole,2024,15
+furto,Martinópole,2025,16
+furto,Massapê,2009,24
+furto,Massapê,2010,43
+furto,Massapê,2011,146
+furto,Massapê,2012,207
+furto,Massapê,2013,166
+furto,Massapê,2014,106
+furto,Massapê,2015,93
+furto,Massapê,2016,122
+furto,Massapê,2017,118
+furto,Massapê,2018,107
+furto,Massapê,2019,78
+furto,Massapê,2020,67
+furto,Massapê,2021,107
+furto,Massapê,2022,87
+furto,Massapê,2023,64
+furto,Massapê,2024,95
+furto,Massapê,2025,52
+furto,Mauriti,2009,3
+furto,Mauriti,2010,6
+furto,Mauriti,2011,86
+furto,Mauriti,2012,81
+furto,Mauriti,2013,67
+furto,Mauriti,2014,51
+furto,Mauriti,2015,104
+furto,Mauriti,2016,114
+furto,Mauriti,2017,69
+furto,Mauriti,2018,66
+furto,Mauriti,2019,78
+furto,Mauriti,2020,61
+furto,Mauriti,2021,60
+furto,Mauriti,2022,72
+furto,Mauriti,2023,84
+furto,Mauriti,2024,97
+furto,Mauriti,2025,40
+furto,Meruoca,2009,14
+furto,Meruoca,2010,24
+furto,Meruoca,2011,24
+furto,Meruoca,2012,32
+furto,Meruoca,2013,19
+furto,Meruoca,2014,24
+furto,Meruoca,2015,20
+furto,Meruoca,2016,27
+furto,Meruoca,2017,28
+furto,Meruoca,2018,17
+furto,Meruoca,2019,23
+furto,Meruoca,2020,10
+furto,Meruoca,2021,31
+furto,Meruoca,2022,23
+furto,Meruoca,2023,25
+furto,Meruoca,2024,29
+furto,Meruoca,2025,21
+furto,Milagres,2009,8
+furto,Milagres,2010,2
+furto,Milagres,2011,54
+furto,Milagres,2012,75
+furto,Milagres,2013,42
+furto,Milagres,2014,53
+furto,Milagres,2015,84
+furto,Milagres,2016,82
+furto,Milagres,2017,57
+furto,Milagres,2018,59
+furto,Milagres,2019,28
+furto,Milagres,2020,49
+furto,Milagres,2021,44
+furto,Milagres,2022,58
+furto,Milagres,2023,53
+furto,Milagres,2024,63
+furto,Milagres,2025,53
+furto,Milhã,2009,3
+furto,Milhã,2010,10
+furto,Milhã,2011,18
+furto,Milhã,2012,16
+furto,Milhã,2013,8
+furto,Milhã,2014,7
+furto,Milhã,2015,15
+furto,Milhã,2016,19
+furto,Milhã,2017,16
+furto,Milhã,2018,6
+furto,Milhã,2019,15
+furto,Milhã,2020,12
+furto,Milhã,2021,6
+furto,Milhã,2022,10
+furto,Milhã,2023,23
+furto,Milhã,2024,8
+furto,Milhã,2025,20
+furto,Miraíma,2010,6
+furto,Miraíma,2011,19
+furto,Miraíma,2012,22
+furto,Miraíma,2013,18
+furto,Miraíma,2014,6
+furto,Miraíma,2015,15
+furto,Miraíma,2016,16
+furto,Miraíma,2017,18
+furto,Miraíma,2018,6
+furto,Miraíma,2019,16
+furto,Miraíma,2020,9
+furto,Miraíma,2021,7
+furto,Miraíma,2022,12
+furto,Miraíma,2023,10
+furto,Miraíma,2024,7
+furto,Miraíma,2025,11
+furto,Missão Velha,2009,12
+furto,Missão Velha,2010,35
+furto,Missão Velha,2011,50
+furto,Missão Velha,2012,65
+furto,Missão Velha,2013,32
+furto,Missão Velha,2014,48
+furto,Missão Velha,2015,85
+furto,Missão Velha,2016,102
+furto,Missão Velha,2017,81
+furto,Missão Velha,2018,65
+furto,Missão Velha,2019,78
+furto,Missão Velha,2020,68
+furto,Missão Velha,2021,81
+furto,Missão Velha,2022,111
+furto,Missão Velha,2023,87
+furto,Missão Velha,2024,74
+furto,Missão Velha,2025,104
+furto,Mombaça,2009,4
+furto,Mombaça,2010,3
+furto,Mombaça,2011,3
+furto,Mombaça,2012,6
+furto,Mombaça,2013,5
+furto,Mombaça,2014,95
+furto,Mombaça,2015,108
+furto,Mombaça,2016,101
+furto,Mombaça,2017,98
+furto,Mombaça,2018,108
+furto,Mombaça,2019,87
+furto,Mombaça,2020,61
+furto,Mombaça,2021,56
+furto,Mombaça,2022,70
+furto,Mombaça,2023,100
+furto,Mombaça,2024,66
+furto,Mombaça,2025,91
+furto,Monsenhor Tabosa,2009,3
+furto,Monsenhor Tabosa,2010,3
+furto,Monsenhor Tabosa,2011,2
+furto,Monsenhor Tabosa,2013,5
+furto,Monsenhor Tabosa,2014,17
+furto,Monsenhor Tabosa,2015,21
+furto,Monsenhor Tabosa,2016,32
+furto,Monsenhor Tabosa,2017,37
+furto,Monsenhor Tabosa,2018,29
+furto,Monsenhor Tabosa,2019,59
+furto,Monsenhor Tabosa,2020,33
+furto,Monsenhor Tabosa,2021,12
+furto,Monsenhor Tabosa,2022,11
+furto,Monsenhor Tabosa,2023,20
+furto,Monsenhor Tabosa,2024,26
+furto,Monsenhor Tabosa,2025,57
+furto,Morada Nova,2009,9
+furto,Morada Nova,2010,7
+furto,Morada Nova,2011,235
+furto,Morada Nova,2012,174
+furto,Morada Nova,2013,157
+furto,Morada Nova,2014,173
+furto,Morada Nova,2015,229
+furto,Morada Nova,2016,201
+furto,Morada Nova,2017,174
+furto,Morada Nova,2018,173
+furto,Morada Nova,2019,131
+furto,Morada Nova,2020,118
+furto,Morada Nova,2021,136
+furto,Morada Nova,2022,164
+furto,Morada Nova,2023,185
+furto,Morada Nova,2024,309
+furto,Morada Nova,2025,206
+furto,Moraújo,2009,2
+furto,Moraújo,2010,1
+furto,Moraújo,2011,3
+furto,Moraújo,2013,8
+furto,Moraújo,2014,1
+furto,Moraújo,2015,17
+furto,Moraújo,2016,13
+furto,Moraújo,2017,14
+furto,Moraújo,2018,12
+furto,Moraújo,2019,26
+furto,Moraújo,2020,23
+furto,Moraújo,2021,14
+furto,Moraújo,2022,7
+furto,Moraújo,2023,9
+furto,Moraújo,2024,14
+furto,Moraújo,2025,12
+furto,Morrinhos,2009,2
+furto,Morrinhos,2010,9
+furto,Morrinhos,2011,9
+furto,Morrinhos,2012,4
+furto,Morrinhos,2013,16
+furto,Morrinhos,2014,13
+furto,Morrinhos,2015,11
+furto,Morrinhos,2016,10
+furto,Morrinhos,2017,9
+furto,Morrinhos,2018,19
+furto,Morrinhos,2019,14
+furto,Morrinhos,2020,14
+furto,Morrinhos,2021,12
+furto,Morrinhos,2022,16
+furto,Morrinhos,2023,21
+furto,Morrinhos,2024,8
+furto,Morrinhos,2025,9
+furto,Mucambo,2009,7
+furto,Mucambo,2010,14
+furto,Mucambo,2011,13
+furto,Mucambo,2012,14
+furto,Mucambo,2013,18
+furto,Mucambo,2014,27
+furto,Mucambo,2015,28
+furto,Mucambo,2016,30
+furto,Mucambo,2017,31
+furto,Mucambo,2018,19
+furto,Mucambo,2019,24
+furto,Mucambo,2020,28
+furto,Mucambo,2021,16
+furto,Mucambo,2022,25
+furto,Mucambo,2023,15
+furto,Mucambo,2024,20
+furto,Mucambo,2025,13
+furto,Mulungu,2009,5
+furto,Mulungu,2010,4
+furto,Mulungu,2011,6
+furto,Mulungu,2012,7
+furto,Mulungu,2013,5
+furto,Mulungu,2014,13
+furto,Mulungu,2015,16
+furto,Mulungu,2016,23
+furto,Mulungu,2017,32
+furto,Mulungu,2018,24
+furto,Mulungu,2019,21
+furto,Mulungu,2020,20
+furto,Mulungu,2021,13
+furto,Mulungu,2022,9
+furto,Mulungu,2023,14
+furto,Mulungu,2024,14
+furto,Mulungu,2025,12
+furto,Nova Olinda,2009,17
+furto,Nova Olinda,2010,18
+furto,Nova Olinda,2011,12
+furto,Nova Olinda,2012,12
+furto,Nova Olinda,2013,12
+furto,Nova Olinda,2014,13
+furto,Nova Olinda,2015,22
+furto,Nova Olinda,2016,25
+furto,Nova Olinda,2017,26
+furto,Nova Olinda,2018,28
+furto,Nova Olinda,2019,19
+furto,Nova Olinda,2020,28
+furto,Nova Olinda,2021,15
+furto,Nova Olinda,2022,31
+furto,Nova Olinda,2023,40
+furto,Nova Olinda,2024,36
+furto,Nova Olinda,2025,25
+furto,Nova Russas,2009,3
+furto,Nova Russas,2011,1
+furto,Nova Russas,2012,2
+furto,Nova Russas,2013,166
+furto,Nova Russas,2014,71
+furto,Nova Russas,2015,110
+furto,Nova Russas,2016,140
+furto,Nova Russas,2017,130
+furto,Nova Russas,2018,103
+furto,Nova Russas,2019,69
+furto,Nova Russas,2020,55
+furto,Nova Russas,2021,44
+furto,Nova Russas,2022,109
+furto,Nova Russas,2023,139
+furto,Nova Russas,2024,152
+furto,Nova Russas,2025,105
+furto,Novo Oriente,2009,1
+furto,Novo Oriente,2010,1
+furto,Novo Oriente,2011,2
+furto,Novo Oriente,2012,1
+furto,Novo Oriente,2013,25
+furto,Novo Oriente,2014,37
+furto,Novo Oriente,2015,51
+furto,Novo Oriente,2016,55
+furto,Novo Oriente,2017,78
+furto,Novo Oriente,2018,64
+furto,Novo Oriente,2019,65
+furto,Novo Oriente,2020,36
+furto,Novo Oriente,2021,33
+furto,Novo Oriente,2022,51
+furto,Novo Oriente,2023,85
+furto,Novo Oriente,2024,60
+furto,Novo Oriente,2025,35
+furto,Ocara,2009,5
+furto,Ocara,2010,3
+furto,Ocara,2011,4
+furto,Ocara,2012,10
+furto,Ocara,2013,18
+furto,Ocara,2014,12
+furto,Ocara,2015,45
+furto,Ocara,2016,68
+furto,Ocara,2017,70
+furto,Ocara,2018,60
+furto,Ocara,2019,36
+furto,Ocara,2020,26
+furto,Ocara,2021,33
+furto,Ocara,2022,37
+furto,Ocara,2023,58
+furto,Ocara,2024,40
+furto,Ocara,2025,45
+furto,Orós,2009,10
+furto,Orós,2010,17
+furto,Orós,2011,12
+furto,Orós,2012,12
+furto,Orós,2013,9
+furto,Orós,2014,6
+furto,Orós,2015,14
+furto,Orós,2016,15
+furto,Orós,2017,100
+furto,Orós,2018,55
+furto,Orós,2019,45
+furto,Orós,2020,29
+furto,Orós,2021,44
+furto,Orós,2022,49
+furto,Orós,2023,39
+furto,Orós,2024,40
+furto,Orós,2025,29
+furto,Pacajus,2009,36
+furto,Pacajus,2010,228
+furto,Pacajus,2011,458
+furto,Pacajus,2012,496
+furto,Pacajus,2013,441
+furto,Pacajus,2014,281
+furto,Pacajus,2015,331
+furto,Pacajus,2016,387
+furto,Pacajus,2017,376
+furto,Pacajus,2018,460
+furto,Pacajus,2019,455
+furto,Pacajus,2020,306
+furto,Pacajus,2021,283
+furto,Pacajus,2022,319
+furto,Pacajus,2023,375
+furto,Pacajus,2024,366
+furto,Pacajus,2025,307
+furto,Pacatuba,2009,243
+furto,Pacatuba,2010,263
+furto,Pacatuba,2011,243
+furto,Pacatuba,2012,256
+furto,Pacatuba,2013,275
+furto,Pacatuba,2014,157
+furto,Pacatuba,2015,208
+furto,Pacatuba,2016,296
+furto,Pacatuba,2017,285
+furto,Pacatuba,2018,233
+furto,Pacatuba,2019,270
+furto,Pacatuba,2020,310
+furto,Pacatuba,2021,257
+furto,Pacatuba,2022,293
+furto,Pacatuba,2023,281
+furto,Pacatuba,2024,278
+furto,Pacatuba,2025,208
+furto,Pacoti,2009,11
+furto,Pacoti,2010,4
+furto,Pacoti,2011,12
+furto,Pacoti,2012,25
+furto,Pacoti,2013,25
+furto,Pacoti,2014,24
+furto,Pacoti,2015,28
+furto,Pacoti,2016,36
+furto,Pacoti,2017,27
+furto,Pacoti,2018,30
+furto,Pacoti,2019,26
+furto,Pacoti,2020,10
+furto,Pacoti,2021,12
+furto,Pacoti,2022,16
+furto,Pacoti,2023,8
+furto,Pacoti,2024,9
+furto,Pacoti,2025,6
+furto,Pacujá,2009,1
+furto,Pacujá,2010,11
+furto,Pacujá,2011,5
+furto,Pacujá,2012,5
+furto,Pacujá,2013,23
+furto,Pacujá,2014,13
+furto,Pacujá,2015,27
+furto,Pacujá,2016,39
+furto,Pacujá,2017,39
+furto,Pacujá,2018,30
+furto,Pacujá,2019,32
+furto,Pacujá,2020,18
+furto,Pacujá,2021,20
+furto,Pacujá,2022,38
+furto,Pacujá,2023,25
+furto,Pacujá,2024,23
+furto,Pacujá,2025,16
+furto,Palhano,2009,2
+furto,Palhano,2010,2
+furto,Palhano,2011,2
+furto,Palhano,2012,4
+furto,Palhano,2013,10
+furto,Palhano,2014,1
+furto,Palhano,2015,7
+furto,Palhano,2016,14
+furto,Palhano,2017,13
+furto,Palhano,2018,11
+furto,Palhano,2019,10
+furto,Palhano,2020,15
+furto,Palhano,2021,20
+furto,Palhano,2022,18
+furto,Palhano,2023,23
+furto,Palhano,2024,17
+furto,Palhano,2025,9
+furto,Palmácia,2009,5
+furto,Palmácia,2010,2
+furto,Palmácia,2011,5
+furto,Palmácia,2012,9
+furto,Palmácia,2013,7
+furto,Palmácia,2014,16
+furto,Palmácia,2015,14
+furto,Palmácia,2016,25
+furto,Palmácia,2017,23
+furto,Palmácia,2018,16
+furto,Palmácia,2019,22
+furto,Palmácia,2020,10
+furto,Palmácia,2021,7
+furto,Palmácia,2022,9
+furto,Palmácia,2023,7
+furto,Palmácia,2024,16
+furto,Palmácia,2025,8
+furto,Paracuru,2009,17
+furto,Paracuru,2010,11
+furto,Paracuru,2011,27
+furto,Paracuru,2012,49
+furto,Paracuru,2013,416
+furto,Paracuru,2014,296
+furto,Paracuru,2015,421
+furto,Paracuru,2016,388
+furto,Paracuru,2017,349
+furto,Paracuru,2018,342
+furto,Paracuru,2019,318
+furto,Paracuru,2020,141
+furto,Paracuru,2021,155
+furto,Paracuru,2022,173
+furto,Paracuru,2023,179
+furto,Paracuru,2024,165
+furto,Paracuru,2025,145
+furto,Paraipaba,2009,3
+furto,Paraipaba,2010,10
+furto,Paraipaba,2011,7
+furto,Paraipaba,2012,12
+furto,Paraipaba,2013,100
+furto,Paraipaba,2014,120
+furto,Paraipaba,2015,138
+furto,Paraipaba,2016,126
+furto,Paraipaba,2017,128
+furto,Paraipaba,2018,110
+furto,Paraipaba,2019,144
+furto,Paraipaba,2020,117
+furto,Paraipaba,2021,100
+furto,Paraipaba,2022,94
+furto,Paraipaba,2023,83
+furto,Paraipaba,2024,113
+furto,Paraipaba,2025,91
+furto,Parambu,2009,1
+furto,Parambu,2010,27
+furto,Parambu,2011,68
+furto,Parambu,2012,57
+furto,Parambu,2013,59
+furto,Parambu,2014,49
+furto,Parambu,2015,67
+furto,Parambu,2016,88
+furto,Parambu,2017,76
+furto,Parambu,2018,77
+furto,Parambu,2019,57
+furto,Parambu,2020,37
+furto,Parambu,2021,46
+furto,Parambu,2022,101
+furto,Parambu,2023,93
+furto,Parambu,2024,81
+furto,Parambu,2025,52
+furto,Paramoti,2009,5
+furto,Paramoti,2010,19
+furto,Paramoti,2011,8
+furto,Paramoti,2012,13
+furto,Paramoti,2013,9
+furto,Paramoti,2014,8
+furto,Paramoti,2015,7
+furto,Paramoti,2016,15
+furto,Paramoti,2017,10
+furto,Paramoti,2018,35
+furto,Paramoti,2019,38
+furto,Paramoti,2020,8
+furto,Paramoti,2021,9
+furto,Paramoti,2022,12
+furto,Paramoti,2023,13
+furto,Paramoti,2024,10
+furto,Paramoti,2025,25
+furto,Pedra Branca,2009,4
+furto,Pedra Branca,2010,12
+furto,Pedra Branca,2011,69
+furto,Pedra Branca,2012,54
+furto,Pedra Branca,2013,65
+furto,Pedra Branca,2014,77
+furto,Pedra Branca,2015,70
+furto,Pedra Branca,2016,78
+furto,Pedra Branca,2017,82
+furto,Pedra Branca,2018,63
+furto,Pedra Branca,2019,78
+furto,Pedra Branca,2020,54
+furto,Pedra Branca,2021,68
+furto,Pedra Branca,2022,67
+furto,Pedra Branca,2023,83
+furto,Pedra Branca,2024,54
+furto,Pedra Branca,2025,34
+furto,Penaforte,2009,1
+furto,Penaforte,2010,2
+furto,Penaforte,2011,5
+furto,Penaforte,2012,11
+furto,Penaforte,2013,23
+furto,Penaforte,2014,9
+furto,Penaforte,2015,15
+furto,Penaforte,2016,30
+furto,Penaforte,2017,22
+furto,Penaforte,2018,22
+furto,Penaforte,2019,37
+furto,Penaforte,2020,16
+furto,Penaforte,2021,19
+furto,Penaforte,2022,27
+furto,Penaforte,2023,22
+furto,Penaforte,2024,24
+furto,Penaforte,2025,23
+furto,Pentecoste,2009,3
+furto,Pentecoste,2010,35
+furto,Pentecoste,2011,149
+furto,Pentecoste,2012,135
+furto,Pentecoste,2013,178
+furto,Pentecoste,2014,114
+furto,Pentecoste,2015,145
+furto,Pentecoste,2016,123
+furto,Pentecoste,2017,190
+furto,Pentecoste,2018,130
+furto,Pentecoste,2019,156
+furto,Pentecoste,2020,91
+furto,Pentecoste,2021,99
+furto,Pentecoste,2022,126
+furto,Pentecoste,2023,103
+furto,Pentecoste,2024,146
+furto,Pentecoste,2025,126
+furto,Pereiro,2010,3
+furto,Pereiro,2011,13
+furto,Pereiro,2012,7
+furto,Pereiro,2013,5
+furto,Pereiro,2014,11
+furto,Pereiro,2015,21
+furto,Pereiro,2016,17
+furto,Pereiro,2017,20
+furto,Pereiro,2018,18
+furto,Pereiro,2019,12
+furto,Pereiro,2020,10
+furto,Pereiro,2021,10
+furto,Pereiro,2022,13
+furto,Pereiro,2023,18
+furto,Pereiro,2024,17
+furto,Pereiro,2025,11
+furto,Pindoretama,2009,5
+furto,Pindoretama,2010,7
+furto,Pindoretama,2011,12
+furto,Pindoretama,2012,83
+furto,Pindoretama,2013,143
+furto,Pindoretama,2014,108
+furto,Pindoretama,2015,167
+furto,Pindoretama,2016,140
+furto,Pindoretama,2017,155
+furto,Pindoretama,2018,132
+furto,Pindoretama,2019,142
+furto,Pindoretama,2020,98
+furto,Pindoretama,2021,87
+furto,Pindoretama,2022,103
+furto,Pindoretama,2023,107
+furto,Pindoretama,2024,115
+furto,Pindoretama,2025,100
+furto,Piquet Carneiro,2010,3
+furto,Piquet Carneiro,2012,5
+furto,Piquet Carneiro,2013,6
+furto,Piquet Carneiro,2014,14
+furto,Piquet Carneiro,2015,32
+furto,Piquet Carneiro,2016,17
+furto,Piquet Carneiro,2017,18
+furto,Piquet Carneiro,2018,16
+furto,Piquet Carneiro,2019,12
+furto,Piquet Carneiro,2020,7
+furto,Piquet Carneiro,2021,13
+furto,Piquet Carneiro,2022,6
+furto,Piquet Carneiro,2023,9
+furto,Piquet Carneiro,2024,9
+furto,Piquet Carneiro,2025,14
+furto,Pires Ferreira,2012,1
+furto,Pires Ferreira,2013,4
+furto,Pires Ferreira,2014,5
+furto,Pires Ferreira,2015,13
+furto,Pires Ferreira,2016,4
+furto,Pires Ferreira,2017,6
+furto,Pires Ferreira,2018,14
+furto,Pires Ferreira,2019,10
+furto,Pires Ferreira,2020,5
+furto,Pires Ferreira,2021,8
+furto,Pires Ferreira,2022,21
+furto,Pires Ferreira,2023,13
+furto,Pires Ferreira,2024,8
+furto,Pires Ferreira,2025,13
+furto,Poranga,2009,1
+furto,Poranga,2013,8
+furto,Poranga,2014,7
+furto,Poranga,2015,13
+furto,Poranga,2016,10
+furto,Poranga,2017,19
+furto,Poranga,2018,10
+furto,Poranga,2019,18
+furto,Poranga,2020,12
+furto,Poranga,2021,5
+furto,Poranga,2022,7
+furto,Poranga,2023,14
+furto,Poranga,2024,7
+furto,Poranga,2025,9
+furto,Porteiras,2011,4
+furto,Porteiras,2012,8
+furto,Porteiras,2013,7
+furto,Porteiras,2014,8
+furto,Porteiras,2015,16
+furto,Porteiras,2016,14
+furto,Porteiras,2017,17
+furto,Porteiras,2018,12
+furto,Porteiras,2019,21
+furto,Porteiras,2020,11
+furto,Porteiras,2021,15
+furto,Porteiras,2022,18
+furto,Porteiras,2023,8
+furto,Porteiras,2024,21
+furto,Porteiras,2025,35
+furto,Potengi,2009,2
+furto,Potengi,2010,5
+furto,Potengi,2011,5
+furto,Potengi,2012,4
+furto,Potengi,2013,6
+furto,Potengi,2014,7
+furto,Potengi,2015,11
+furto,Potengi,2016,5
+furto,Potengi,2017,14
+furto,Potengi,2018,10
+furto,Potengi,2019,18
+furto,Potengi,2020,12
+furto,Potengi,2021,5
+furto,Potengi,2022,5
+furto,Potengi,2023,21
+furto,Potengi,2024,13
+furto,Potengi,2025,14
+furto,Potiretama,2009,2
+furto,Potiretama,2010,2
+furto,Potiretama,2012,2
+furto,Potiretama,2013,3
+furto,Potiretama,2014,3
+furto,Potiretama,2015,3
+furto,Potiretama,2016,6
+furto,Potiretama,2017,2
+furto,Potiretama,2018,8
+furto,Potiretama,2019,6
+furto,Potiretama,2020,6
+furto,Potiretama,2021,9
+furto,Potiretama,2022,10
+furto,Potiretama,2023,5
+furto,Potiretama,2024,6
+furto,Potiretama,2025,4
+furto,Quiterianópolis,2010,1
+furto,Quiterianópolis,2011,5
+furto,Quiterianópolis,2012,3
+furto,Quiterianópolis,2013,9
+furto,Quiterianópolis,2014,9
+furto,Quiterianópolis,2015,17
+furto,Quiterianópolis,2016,38
+furto,Quiterianópolis,2017,26
+furto,Quiterianópolis,2018,50
+furto,Quiterianópolis,2019,45
+furto,Quiterianópolis,2020,24
+furto,Quiterianópolis,2021,42
+furto,Quiterianópolis,2022,41
+furto,Quiterianópolis,2023,46
+furto,Quiterianópolis,2024,37
+furto,Quiterianópolis,2025,35
+furto,Quixadá,2009,14
+furto,Quixadá,2010,14
+furto,Quixadá,2011,16
+furto,Quixadá,2012,13
+furto,Quixadá,2013,445
+furto,Quixadá,2014,282
+furto,Quixadá,2015,370
+furto,Quixadá,2016,398
+furto,Quixadá,2017,470
+furto,Quixadá,2018,363
+furto,Quixadá,2019,347
+furto,Quixadá,2020,314
+furto,Quixadá,2021,346
+furto,Quixadá,2022,434
+furto,Quixadá,2023,392
+furto,Quixadá,2024,508
+furto,Quixadá,2025,353
+furto,Quixelô,2009,15
+furto,Quixelô,2010,12
+furto,Quixelô,2011,12
+furto,Quixelô,2012,12
+furto,Quixelô,2013,15
+furto,Quixelô,2014,10
+furto,Quixelô,2015,21
+furto,Quixelô,2016,29
+furto,Quixelô,2017,19
+furto,Quixelô,2018,27
+furto,Quixelô,2019,28
+furto,Quixelô,2020,12
+furto,Quixelô,2021,21
+furto,Quixelô,2022,26
+furto,Quixelô,2023,23
+furto,Quixelô,2024,27
+furto,Quixelô,2025,25
+furto,Quixeramobim,2009,6
+furto,Quixeramobim,2010,7
+furto,Quixeramobim,2011,12
+furto,Quixeramobim,2012,4
+furto,Quixeramobim,2013,167
+furto,Quixeramobim,2014,228
+furto,Quixeramobim,2015,366
+furto,Quixeramobim,2016,283
+furto,Quixeramobim,2017,273
+furto,Quixeramobim,2018,301
+furto,Quixeramobim,2019,351
+furto,Quixeramobim,2020,323
+furto,Quixeramobim,2021,316
+furto,Quixeramobim,2022,352
+furto,Quixeramobim,2023,427
+furto,Quixeramobim,2024,436
+furto,Quixeramobim,2025,340
+furto,Quixeré,2009,19
+furto,Quixeré,2010,12
+furto,Quixeré,2011,14
+furto,Quixeré,2012,26
+furto,Quixeré,2013,24
+furto,Quixeré,2014,32
+furto,Quixeré,2015,49
+furto,Quixeré,2016,33
+furto,Quixeré,2017,34
+furto,Quixeré,2018,42
+furto,Quixeré,2019,42
+furto,Quixeré,2020,13
+furto,Quixeré,2021,25
+furto,Quixeré,2022,38
+furto,Quixeré,2023,42
+furto,Quixeré,2024,34
+furto,Quixeré,2025,28
+furto,Redenção,2009,14
+furto,Redenção,2010,23
+furto,Redenção,2011,92
+furto,Redenção,2012,95
+furto,Redenção,2013,98
+furto,Redenção,2014,75
+furto,Redenção,2015,71
+furto,Redenção,2016,57
+furto,Redenção,2017,139
+furto,Redenção,2018,81
+furto,Redenção,2019,87
+furto,Redenção,2020,40
+furto,Redenção,2021,48
+furto,Redenção,2022,30
+furto,Redenção,2023,61
+furto,Redenção,2024,52
+furto,Redenção,2025,44
+furto,Reriutaba,2009,7
+furto,Reriutaba,2010,10
+furto,Reriutaba,2011,3
+furto,Reriutaba,2012,10
+furto,Reriutaba,2013,19
+furto,Reriutaba,2014,16
+furto,Reriutaba,2015,25
+furto,Reriutaba,2016,30
+furto,Reriutaba,2017,37
+furto,Reriutaba,2018,38
+furto,Reriutaba,2019,54
+furto,Reriutaba,2020,32
+furto,Reriutaba,2021,23
+furto,Reriutaba,2022,29
+furto,Reriutaba,2023,41
+furto,Reriutaba,2024,32
+furto,Reriutaba,2025,20
+furto,Russas,2009,435
+furto,Russas,2010,413
+furto,Russas,2011,450
+furto,Russas,2012,333
+furto,Russas,2013,471
+furto,Russas,2014,234
+furto,Russas,2015,351
+furto,Russas,2016,336
+furto,Russas,2017,402
+furto,Russas,2018,387
+furto,Russas,2019,318
+furto,Russas,2020,247
+furto,Russas,2021,288
+furto,Russas,2022,350
+furto,Russas,2023,434
+furto,Russas,2024,374
+furto,Russas,2025,246
+furto,Saboeiro,2009,4
+furto,Saboeiro,2010,8
+furto,Saboeiro,2011,4
+furto,Saboeiro,2012,31
+furto,Saboeiro,2013,37
+furto,Saboeiro,2014,26
+furto,Saboeiro,2015,30
+furto,Saboeiro,2016,40
+furto,Saboeiro,2017,44
+furto,Saboeiro,2018,19
+furto,Saboeiro,2019,21
+furto,Saboeiro,2020,11
+furto,Saboeiro,2021,9
+furto,Saboeiro,2022,26
+furto,Saboeiro,2023,17
+furto,Saboeiro,2024,17
+furto,Saboeiro,2025,11
+furto,Salitre,2009,3
+furto,Salitre,2010,7
+furto,Salitre,2011,2
+furto,Salitre,2012,6
+furto,Salitre,2013,12
+furto,Salitre,2014,14
+furto,Salitre,2015,13
+furto,Salitre,2016,14
+furto,Salitre,2017,16
+furto,Salitre,2018,15
+furto,Salitre,2019,21
+furto,Salitre,2020,10
+furto,Salitre,2021,5
+furto,Salitre,2022,9
+furto,Salitre,2023,21
+furto,Salitre,2024,24
+furto,Salitre,2025,19
+furto,Santa Quitéria,2009,2
+furto,Santa Quitéria,2010,4
+furto,Santa Quitéria,2011,5
+furto,Santa Quitéria,2012,2
+furto,Santa Quitéria,2013,64
+furto,Santa Quitéria,2014,109
+furto,Santa Quitéria,2015,145
+furto,Santa Quitéria,2016,109
+furto,Santa Quitéria,2017,114
+furto,Santa Quitéria,2018,97
+furto,Santa Quitéria,2019,83
+furto,Santa Quitéria,2020,67
+furto,Santa Quitéria,2021,70
+furto,Santa Quitéria,2022,57
+furto,Santa Quitéria,2023,83
+furto,Santa Quitéria,2024,101
+furto,Santa Quitéria,2025,57
+furto,Santana do Acaraú,2009,6
+furto,Santana do Acaraú,2010,17
+furto,Santana do Acaraú,2011,72
+furto,Santana do Acaraú,2012,98
+furto,Santana do Acaraú,2013,97
+furto,Santana do Acaraú,2014,74
+furto,Santana do Acaraú,2015,99
+furto,Santana do Acaraú,2016,125
+furto,Santana do Acaraú,2017,94
+furto,Santana do Acaraú,2018,77
+furto,Santana do Acaraú,2019,46
+furto,Santana do Acaraú,2020,20
+furto,Santana do Acaraú,2021,30
+furto,Santana do Acaraú,2022,57
+furto,Santana do Acaraú,2023,49
+furto,Santana do Acaraú,2024,44
+furto,Santana do Acaraú,2025,26
+furto,Santana do Cariri,2009,7
+furto,Santana do Cariri,2010,4
+furto,Santana do Cariri,2011,7
+furto,Santana do Cariri,2012,7
+furto,Santana do Cariri,2013,7
+furto,Santana do Cariri,2014,14
+furto,Santana do Cariri,2015,14
+furto,Santana do Cariri,2016,21
+furto,Santana do Cariri,2017,24
+furto,Santana do Cariri,2018,17
+furto,Santana do Cariri,2019,22
+furto,Santana do Cariri,2020,17
+furto,Santana do Cariri,2021,11
+furto,Santana do Cariri,2022,14
+furto,Santana do Cariri,2023,14
+furto,Santana do Cariri,2024,13
+furto,Santana do Cariri,2025,20
+furto,Senador Pompeu,2009,22
+furto,Senador Pompeu,2010,149
+furto,Senador Pompeu,2011,207
+furto,Senador Pompeu,2012,206
+furto,Senador Pompeu,2013,110
+furto,Senador Pompeu,2014,86
+furto,Senador Pompeu,2015,93
+furto,Senador Pompeu,2016,87
+furto,Senador Pompeu,2017,62
+furto,Senador Pompeu,2018,24
+furto,Senador Pompeu,2019,51
+furto,Senador Pompeu,2020,47
+furto,Senador Pompeu,2021,52
+furto,Senador Pompeu,2022,44
+furto,Senador Pompeu,2023,63
+furto,Senador Pompeu,2024,51
+furto,Senador Pompeu,2025,54
+furto,Senador Sá,2011,4
+furto,Senador Sá,2012,10
+furto,Senador Sá,2013,7
+furto,Senador Sá,2014,5
+furto,Senador Sá,2015,6
+furto,Senador Sá,2016,6
+furto,Senador Sá,2017,13
+furto,Senador Sá,2018,6
+furto,Senador Sá,2019,9
+furto,Senador Sá,2020,5
+furto,Senador Sá,2021,7
+furto,Senador Sá,2022,15
+furto,Senador Sá,2023,2
+furto,Senador Sá,2024,11
+furto,Senador Sá,2025,11
+furto,Sobral,2009,1680
+furto,Sobral,2010,1811
+furto,Sobral,2011,1724
+furto,Sobral,2012,1653
+furto,Sobral,2013,1348
+furto,Sobral,2014,748
+furto,Sobral,2015,966
+furto,Sobral,2016,1046
+furto,Sobral,2017,1219
+furto,Sobral,2018,1192
+furto,Sobral,2019,1285
+furto,Sobral,2020,1061
+furto,Sobral,2021,982
+furto,Sobral,2022,1157
+furto,Sobral,2023,1603
+furto,Sobral,2024,1421
+furto,Sobral,2025,1285
+furto,Solonópole,2010,9
+furto,Solonópole,2011,13
+furto,Solonópole,2012,19
+furto,Solonópole,2013,24
+furto,Solonópole,2014,36
+furto,Solonópole,2015,46
+furto,Solonópole,2016,50
+furto,Solonópole,2017,61
+furto,Solonópole,2018,58
+furto,Solonópole,2019,44
+furto,Solonópole,2020,35
+furto,Solonópole,2021,21
+furto,Solonópole,2022,59
+furto,Solonópole,2023,44
+furto,Solonópole,2024,18
+furto,Solonópole,2025,23
+furto,São Benedito,2009,3
+furto,São Benedito,2010,6
+furto,São Benedito,2011,11
+furto,São Benedito,2012,7
+furto,São Benedito,2013,101
+furto,São Benedito,2014,160
+furto,São Benedito,2015,220
+furto,São Benedito,2016,199
+furto,São Benedito,2017,247
+furto,São Benedito,2018,249
+furto,São Benedito,2019,173
+furto,São Benedito,2020,125
+furto,São Benedito,2021,117
+furto,São Benedito,2022,143
+furto,São Benedito,2023,126
+furto,São Benedito,2024,153
+furto,São Benedito,2025,117
+furto,São Gonçalo do Amarante,2009,436
+furto,São Gonçalo do Amarante,2010,473
+furto,São Gonçalo do Amarante,2011,627
+furto,São Gonçalo do Amarante,2012,544
+furto,São Gonçalo do Amarante,2013,478
+furto,São Gonçalo do Amarante,2014,314
+furto,São Gonçalo do Amarante,2015,473
+furto,São Gonçalo do Amarante,2016,419
+furto,São Gonçalo do Amarante,2017,386
+furto,São Gonçalo do Amarante,2018,342
+furto,São Gonçalo do Amarante,2019,348
+furto,São Gonçalo do Amarante,2020,291
+furto,São Gonçalo do Amarante,2021,261
+furto,São Gonçalo do Amarante,2022,312
+furto,São Gonçalo do Amarante,2023,259
+furto,São Gonçalo do Amarante,2024,315
+furto,São Gonçalo do Amarante,2025,319
+furto,São João do Jaguaribe,2014,2
+furto,São João do Jaguaribe,2015,5
+furto,São João do Jaguaribe,2016,10
+furto,São João do Jaguaribe,2017,7
+furto,São João do Jaguaribe,2018,4
+furto,São João do Jaguaribe,2019,12
+furto,São João do Jaguaribe,2020,18
+furto,São João do Jaguaribe,2021,57
+furto,São João do Jaguaribe,2022,19
+furto,São João do Jaguaribe,2023,4
+furto,São João do Jaguaribe,2024,15
+furto,São João do Jaguaribe,2025,1
+furto,São Luís do Curu,2009,3
+furto,São Luís do Curu,2010,10
+furto,São Luís do Curu,2011,2
+furto,São Luís do Curu,2012,3
+furto,São Luís do Curu,2013,8
+furto,São Luís do Curu,2014,5
+furto,São Luís do Curu,2015,12
+furto,São Luís do Curu,2016,16
+furto,São Luís do Curu,2017,29
+furto,São Luís do Curu,2018,34
+furto,São Luís do Curu,2019,23
+furto,São Luís do Curu,2020,23
+furto,São Luís do Curu,2021,38
+furto,São Luís do Curu,2022,31
+furto,São Luís do Curu,2023,46
+furto,São Luís do Curu,2024,29
+furto,São Luís do Curu,2025,25
+furto,Tabuleiro do Norte,2009,5
+furto,Tabuleiro do Norte,2012,3
+furto,Tabuleiro do Norte,2013,39
+furto,Tabuleiro do Norte,2014,97
+furto,Tabuleiro do Norte,2015,89
+furto,Tabuleiro do Norte,2016,90
+furto,Tabuleiro do Norte,2017,106
+furto,Tabuleiro do Norte,2018,66
+furto,Tabuleiro do Norte,2019,77
+furto,Tabuleiro do Norte,2020,79
+furto,Tabuleiro do Norte,2021,90
+furto,Tabuleiro do Norte,2022,97
+furto,Tabuleiro do Norte,2023,63
+furto,Tabuleiro do Norte,2024,101
+furto,Tabuleiro do Norte,2025,72
+furto,Tamboril,2009,1
+furto,Tamboril,2011,9
+furto,Tamboril,2012,4
+furto,Tamboril,2013,22
+furto,Tamboril,2014,42
+furto,Tamboril,2015,52
+furto,Tamboril,2016,64
+furto,Tamboril,2017,61
+furto,Tamboril,2018,67
+furto,Tamboril,2019,52
+furto,Tamboril,2020,46
+furto,Tamboril,2021,32
+furto,Tamboril,2022,73
+furto,Tamboril,2023,47
+furto,Tamboril,2024,63
+furto,Tamboril,2025,37
+furto,Tarrafas,2009,1
+furto,Tarrafas,2010,2
+furto,Tarrafas,2011,2
+furto,Tarrafas,2013,4
+furto,Tarrafas,2014,6
+furto,Tarrafas,2015,5
+furto,Tarrafas,2016,2
+furto,Tarrafas,2017,5
+furto,Tarrafas,2018,7
+furto,Tarrafas,2019,6
+furto,Tarrafas,2020,4
+furto,Tarrafas,2021,6
+furto,Tarrafas,2022,4
+furto,Tarrafas,2023,8
+furto,Tarrafas,2024,7
+furto,Tarrafas,2025,3
+furto,Tauá,2009,9
+furto,Tauá,2010,9
+furto,Tauá,2011,344
+furto,Tauá,2012,309
+furto,Tauá,2013,326
+furto,Tauá,2014,194
+furto,Tauá,2015,237
+furto,Tauá,2016,217
+furto,Tauá,2017,261
+furto,Tauá,2018,220
+furto,Tauá,2019,265
+furto,Tauá,2020,248
+furto,Tauá,2021,238
+furto,Tauá,2022,233
+furto,Tauá,2023,285
+furto,Tauá,2024,238
+furto,Tauá,2025,173
+furto,Tejuçuoca,2009,1
+furto,Tejuçuoca,2010,2
+furto,Tejuçuoca,2011,8
+furto,Tejuçuoca,2012,12
+furto,Tejuçuoca,2013,7
+furto,Tejuçuoca,2014,5
+furto,Tejuçuoca,2015,8
+furto,Tejuçuoca,2016,13
+furto,Tejuçuoca,2017,10
+furto,Tejuçuoca,2018,12
+furto,Tejuçuoca,2019,7
+furto,Tejuçuoca,2020,13
+furto,Tejuçuoca,2021,18
+furto,Tejuçuoca,2022,13
+furto,Tejuçuoca,2023,19
+furto,Tejuçuoca,2024,24
+furto,Tejuçuoca,2025,10
+furto,Tianguá,2009,9
+furto,Tianguá,2010,8
+furto,Tianguá,2011,9
+furto,Tianguá,2012,296
+furto,Tianguá,2013,390
+furto,Tianguá,2014,215
+furto,Tianguá,2015,318
+furto,Tianguá,2016,291
+furto,Tianguá,2017,521
+furto,Tianguá,2018,446
+furto,Tianguá,2019,433
+furto,Tianguá,2020,344
+furto,Tianguá,2021,327
+furto,Tianguá,2022,440
+furto,Tianguá,2023,345
+furto,Tianguá,2024,367
+furto,Tianguá,2025,325
+furto,Trairi,2009,11
+furto,Trairi,2010,194
+furto,Trairi,2011,233
+furto,Trairi,2012,264
+furto,Trairi,2013,322
+furto,Trairi,2014,141
+furto,Trairi,2015,184
+furto,Trairi,2016,195
+furto,Trairi,2017,159
+furto,Trairi,2018,127
+furto,Trairi,2019,137
+furto,Trairi,2020,111
+furto,Trairi,2021,123
+furto,Trairi,2022,184
+furto,Trairi,2023,164
+furto,Trairi,2024,172
+furto,Trairi,2025,167
+furto,Tururu,2010,5
+furto,Tururu,2011,7
+furto,Tururu,2012,3
+furto,Tururu,2013,12
+furto,Tururu,2014,5
+furto,Tururu,2015,8
+furto,Tururu,2016,9
+furto,Tururu,2017,11
+furto,Tururu,2018,13
+furto,Tururu,2019,17
+furto,Tururu,2020,15
+furto,Tururu,2021,18
+furto,Tururu,2022,19
+furto,Tururu,2023,22
+furto,Tururu,2024,17
+furto,Tururu,2025,24
+furto,Ubajara,2009,5
+furto,Ubajara,2010,3
+furto,Ubajara,2011,4
+furto,Ubajara,2012,96
+furto,Ubajara,2013,172
+furto,Ubajara,2014,110
+furto,Ubajara,2015,162
+furto,Ubajara,2016,105
+furto,Ubajara,2017,176
+furto,Ubajara,2018,153
+furto,Ubajara,2019,138
+furto,Ubajara,2020,58
+furto,Ubajara,2021,68
+furto,Ubajara,2022,124
+furto,Ubajara,2023,79
+furto,Ubajara,2024,52
+furto,Ubajara,2025,57
+furto,Umari,2009,3
+furto,Umari,2010,4
+furto,Umari,2011,4
+furto,Umari,2012,5
+furto,Umari,2013,3
+furto,Umari,2014,5
+furto,Umari,2015,1
+furto,Umari,2016,6
+furto,Umari,2017,7
+furto,Umari,2018,11
+furto,Umari,2019,5
+furto,Umari,2020,9
+furto,Umari,2021,9
+furto,Umari,2022,12
+furto,Umari,2023,10
+furto,Umari,2024,17
+furto,Umari,2025,7
+furto,Umirim,2009,1
+furto,Umirim,2010,5
+furto,Umirim,2011,3
+furto,Umirim,2012,6
+furto,Umirim,2013,16
+furto,Umirim,2014,13
+furto,Umirim,2015,14
+furto,Umirim,2016,38
+furto,Umirim,2017,38
+furto,Umirim,2018,49
+furto,Umirim,2019,43
+furto,Umirim,2020,22
+furto,Umirim,2021,40
+furto,Umirim,2022,41
+furto,Umirim,2023,30
+furto,Umirim,2024,42
+furto,Umirim,2025,15
+furto,Uruburetama,2009,2
+furto,Uruburetama,2010,3
+furto,Uruburetama,2011,7
+furto,Uruburetama,2012,37
+furto,Uruburetama,2013,47
+furto,Uruburetama,2014,42
+furto,Uruburetama,2015,61
+furto,Uruburetama,2016,60
+furto,Uruburetama,2017,66
+furto,Uruburetama,2018,54
+furto,Uruburetama,2019,53
+furto,Uruburetama,2020,23
+furto,Uruburetama,2021,32
+furto,Uruburetama,2022,31
+furto,Uruburetama,2023,21
+furto,Uruburetama,2024,15
+furto,Uruburetama,2025,24
+furto,Uruoca,2009,3
+furto,Uruoca,2010,1
+furto,Uruoca,2011,3
+furto,Uruoca,2012,5
+furto,Uruoca,2013,16
+furto,Uruoca,2014,22
+furto,Uruoca,2015,17
+furto,Uruoca,2016,25
+furto,Uruoca,2017,57
+furto,Uruoca,2018,36
+furto,Uruoca,2019,35
+furto,Uruoca,2020,36
+furto,Uruoca,2021,23
+furto,Uruoca,2022,43
+furto,Uruoca,2023,34
+furto,Uruoca,2024,49
+furto,Uruoca,2025,23
+furto,Varjota,2009,8
+furto,Varjota,2010,16
+furto,Varjota,2011,16
+furto,Varjota,2012,14
+furto,Varjota,2013,47
+furto,Varjota,2014,35
+furto,Varjota,2015,63
+furto,Varjota,2016,53
+furto,Varjota,2017,48
+furto,Varjota,2018,55
+furto,Varjota,2019,46
+furto,Varjota,2020,29
+furto,Varjota,2021,25
+furto,Varjota,2022,32
+furto,Varjota,2023,40
+furto,Varjota,2024,66
+furto,Varjota,2025,38
+furto,Viçosa do Ceará,2009,2
+furto,Viçosa do Ceará,2010,1
+furto,Viçosa do Ceará,2011,3
+furto,Viçosa do Ceará,2012,9
+furto,Viçosa do Ceará,2013,127
+furto,Viçosa do Ceará,2014,48
+furto,Viçosa do Ceará,2015,107
+furto,Viçosa do Ceará,2016,164
+furto,Viçosa do Ceará,2017,190
+furto,Viçosa do Ceará,2018,193
+furto,Viçosa do Ceará,2019,150
+furto,Viçosa do Ceará,2020,108
+furto,Viçosa do Ceará,2021,104
+furto,Viçosa do Ceará,2022,128
+furto,Viçosa do Ceará,2023,123
+furto,Viçosa do Ceará,2024,135
+furto,Viçosa do Ceará,2025,115
+furto,Várzea Alegre,2009,11
+furto,Várzea Alegre,2010,26
+furto,Várzea Alegre,2011,18
+furto,Várzea Alegre,2012,51
+furto,Várzea Alegre,2013,129
+furto,Várzea Alegre,2014,106
+furto,Várzea Alegre,2015,121
+furto,Várzea Alegre,2016,102
+furto,Várzea Alegre,2017,154
+furto,Várzea Alegre,2018,130
+furto,Várzea Alegre,2019,118
+furto,Várzea Alegre,2020,91
+furto,Várzea Alegre,2021,97
+furto,Várzea Alegre,2022,139
+furto,Várzea Alegre,2023,110
+furto,Várzea Alegre,2024,124
+furto,Várzea Alegre,2025,82
+homofobia_transfobia,Acaraú,2021,1
+homofobia_transfobia,Acaraú,2023,1
+homofobia_transfobia,Acaraú,2025,1
+homofobia_transfobia,Acopiara,2021,1
+homofobia_transfobia,Acopiara,2022,3
+homofobia_transfobia,Acopiara,2023,1
+homofobia_transfobia,Acopiara,2024,2
+homofobia_transfobia,Acopiara,2025,2
+homofobia_transfobia,Altaneira,2024,1
+homofobia_transfobia,Altaneira,2025,1
+homofobia_transfobia,Amontada,2021,2
+homofobia_transfobia,Amontada,2022,2
+homofobia_transfobia,Antonina do Norte,2024,2
+homofobia_transfobia,Aquiraz,2021,1
+homofobia_transfobia,Aquiraz,2022,3
+homofobia_transfobia,Aquiraz,2023,1
+homofobia_transfobia,Aquiraz,2024,2
+homofobia_transfobia,Aquiraz,2025,6
+homofobia_transfobia,Aracati,2022,2
+homofobia_transfobia,Aracati,2023,4
+homofobia_transfobia,Aracati,2024,2
+homofobia_transfobia,Aracati,2025,2
+homofobia_transfobia,Aracoiaba,2022,2
+homofobia_transfobia,Ararendá,2021,1
+homofobia_transfobia,Araripe,2023,1
+homofobia_transfobia,Aratuba,2021,2
+homofobia_transfobia,Aratuba,2023,2
+homofobia_transfobia,Arneiroz,2024,1
+homofobia_transfobia,Assaré,2022,1
+homofobia_transfobia,Assaré,2025,1
+homofobia_transfobia,Aurora,2021,2
+homofobia_transfobia,Aurora,2025,1
+homofobia_transfobia,Barbalha,2023,1
+homofobia_transfobia,Barbalha,2025,3
+homofobia_transfobia,Barreira,2022,1
+homofobia_transfobia,Barreira,2024,1
+homofobia_transfobia,Barreira,2025,2
+homofobia_transfobia,Baturité,2022,1
+homofobia_transfobia,Baturité,2024,1
+homofobia_transfobia,Baturité,2025,1
+homofobia_transfobia,Beberibe,2024,1
+homofobia_transfobia,Beberibe,2025,3
+homofobia_transfobia,Boa Viagem,2022,1
+homofobia_transfobia,Boa Viagem,2023,1
+homofobia_transfobia,Brejo Santo,2023,1
+homofobia_transfobia,Camocim,2022,1
+homofobia_transfobia,Camocim,2024,3
+homofobia_transfobia,Canindé,2022,2
+homofobia_transfobia,Canindé,2023,5
+homofobia_transfobia,Canindé,2024,3
+homofobia_transfobia,Canindé,2025,2
+homofobia_transfobia,Capistrano,2022,1
+homofobia_transfobia,Capistrano,2023,1
+homofobia_transfobia,Capistrano,2024,2
+homofobia_transfobia,Caridade,2025,1
+homofobia_transfobia,Caririaçu,2022,1
+homofobia_transfobia,Caririaçu,2023,1
+homofobia_transfobia,Caririaçu,2024,1
+homofobia_transfobia,Caririaçu,2025,7
+homofobia_transfobia,Cascavel,2022,1
+homofobia_transfobia,Cascavel,2025,2
+homofobia_transfobia,Catarina,2021,1
+homofobia_transfobia,Caucaia,2021,5
+homofobia_transfobia,Caucaia,2022,9
+homofobia_transfobia,Caucaia,2023,6
+homofobia_transfobia,Caucaia,2024,12
+homofobia_transfobia,Caucaia,2025,13
+homofobia_transfobia,Coreaú,2025,1
+homofobia_transfobia,Crateús,2021,4
+homofobia_transfobia,Crateús,2022,3
+homofobia_transfobia,Crateús,2023,4
+homofobia_transfobia,Crateús,2024,7
+homofobia_transfobia,Crateús,2025,1
+homofobia_transfobia,Crato,2021,1
+homofobia_transfobia,Crato,2022,8
+homofobia_transfobia,Crato,2023,6
+homofobia_transfobia,Crato,2024,4
+homofobia_transfobia,Crato,2025,7
+homofobia_transfobia,Cruz,2021,1
+homofobia_transfobia,Cruz,2022,1
+homofobia_transfobia,Cruz,2024,1
+homofobia_transfobia,Deputado Irapuan Pinheiro,2023,1
+homofobia_transfobia,Deputado Irapuan Pinheiro,2024,2
+homofobia_transfobia,Eusébio,2022,3
+homofobia_transfobia,Eusébio,2023,3
+homofobia_transfobia,Eusébio,2024,3
+homofobia_transfobia,Eusébio,2025,6
+homofobia_transfobia,Forquilha,2021,1
+homofobia_transfobia,Forquilha,2022,1
+homofobia_transfobia,Forquilha,2023,1
+homofobia_transfobia,Fortaleza,2021,83
+homofobia_transfobia,Fortaleza,2022,177
+homofobia_transfobia,Fortaleza,2023,201
+homofobia_transfobia,Fortaleza,2024,213
+homofobia_transfobia,Fortaleza,2025,227
+homofobia_transfobia,Frecheirinha,2023,2
+homofobia_transfobia,Frecheirinha,2025,1
+homofobia_transfobia,Graça,2025,1
+homofobia_transfobia,Groaíras,2024,1
+homofobia_transfobia,Guaraciaba do Norte,2023,1
+homofobia_transfobia,Guaraciaba do Norte,2024,2
+homofobia_transfobia,Guaramiranga,2024,1
+homofobia_transfobia,Hidrolândia,2024,1
+homofobia_transfobia,Horizonte,2023,1
+homofobia_transfobia,Ibiapina,2024,1
+homofobia_transfobia,Ibicuitinga,2025,1
+homofobia_transfobia,Icapuí,2022,1
+homofobia_transfobia,Icó,2021,2
+homofobia_transfobia,Icó,2022,1
+homofobia_transfobia,Icó,2023,5
+homofobia_transfobia,Icó,2024,1
+homofobia_transfobia,Iguatu,2022,1
+homofobia_transfobia,Iguatu,2023,5
+homofobia_transfobia,Iguatu,2024,4
+homofobia_transfobia,Iguatu,2025,6
+homofobia_transfobia,Independência,2022,1
+homofobia_transfobia,Independência,2024,1
+homofobia_transfobia,Ipu,2021,1
+homofobia_transfobia,Ipu,2024,1
+homofobia_transfobia,Ipu,2025,1
+homofobia_transfobia,Ipueiras,2023,2
+homofobia_transfobia,Irauçuba,2023,4
+homofobia_transfobia,Irauçuba,2024,1
+homofobia_transfobia,Itaitinga,2023,1
+homofobia_transfobia,Itapajé,2023,1
+homofobia_transfobia,Itapipoca,2023,4
+homofobia_transfobia,Itapipoca,2024,5
+homofobia_transfobia,Itapipoca,2025,2
+homofobia_transfobia,Itapiúna,2021,1
+homofobia_transfobia,Itarema,2021,2
+homofobia_transfobia,Itarema,2022,1
+homofobia_transfobia,Itarema,2024,2
+homofobia_transfobia,Itatira,2021,1
+homofobia_transfobia,Jaguaribara,2022,1
+homofobia_transfobia,Jaguaribara,2023,2
+homofobia_transfobia,Jaguaribe,2023,1
+homofobia_transfobia,Jaguaribe,2024,1
+homofobia_transfobia,Jaguaruana,2021,1
+homofobia_transfobia,Jaguaruana,2022,1
+homofobia_transfobia,Jaguaruana,2023,1
+homofobia_transfobia,Jaguaruana,2025,1
+homofobia_transfobia,Jardim,2023,2
+homofobia_transfobia,Jardim,2025,2
+homofobia_transfobia,Jijoca de Jericoacoara,2022,1
+homofobia_transfobia,Jijoca de Jericoacoara,2024,5
+homofobia_transfobia,Jijoca de Jericoacoara,2025,4
+homofobia_transfobia,Juazeiro do Norte,2021,5
+homofobia_transfobia,Juazeiro do Norte,2022,13
+homofobia_transfobia,Juazeiro do Norte,2023,16
+homofobia_transfobia,Juazeiro do Norte,2024,20
+homofobia_transfobia,Juazeiro do Norte,2025,18
+homofobia_transfobia,Jucás,2023,1
+homofobia_transfobia,Jucás,2024,3
+homofobia_transfobia,Limoeiro do Norte,2023,5
+homofobia_transfobia,Limoeiro do Norte,2025,5
+homofobia_transfobia,Madalena,2022,2
+homofobia_transfobia,Madalena,2023,1
+homofobia_transfobia,Madalena,2025,1
+homofobia_transfobia,Maracanaú,2021,1
+homofobia_transfobia,Maracanaú,2022,4
+homofobia_transfobia,Maracanaú,2023,11
+homofobia_transfobia,Maracanaú,2024,11
+homofobia_transfobia,Maracanaú,2025,3
+homofobia_transfobia,Maranguape,2022,1
+homofobia_transfobia,Maranguape,2023,1
+homofobia_transfobia,Maranguape,2024,5
+homofobia_transfobia,Maranguape,2025,6
+homofobia_transfobia,Marco,2022,1
+homofobia_transfobia,Marco,2025,1
+homofobia_transfobia,Massapê,2022,1
+homofobia_transfobia,Massapê,2024,1
+homofobia_transfobia,Massapê,2025,1
+homofobia_transfobia,Mauriti,2023,1
+homofobia_transfobia,Mauriti,2024,1
+homofobia_transfobia,Mauriti,2025,1
+homofobia_transfobia,Milhã,2023,2
+homofobia_transfobia,Milhã,2024,1
+homofobia_transfobia,Miraíma,2025,1
+homofobia_transfobia,Missão Velha,2021,2
+homofobia_transfobia,Missão Velha,2025,2
+homofobia_transfobia,Mombaça,2022,1
+homofobia_transfobia,Mombaça,2025,1
+homofobia_transfobia,Monsenhor Tabosa,2024,2
+homofobia_transfobia,Monsenhor Tabosa,2025,2
+homofobia_transfobia,Morada Nova,2024,1
+homofobia_transfobia,Morada Nova,2025,1
+homofobia_transfobia,Moraújo,2025,1
+homofobia_transfobia,Morrinhos,2025,1
+homofobia_transfobia,Nova Olinda,2025,1
+homofobia_transfobia,Nova Russas,2023,3
+homofobia_transfobia,Nova Russas,2024,3
+homofobia_transfobia,Nova Russas,2025,2
+homofobia_transfobia,Ocara,2022,1
+homofobia_transfobia,Ocara,2025,1
+homofobia_transfobia,Orós,2022,1
+homofobia_transfobia,Orós,2023,2
+homofobia_transfobia,Orós,2025,3
+homofobia_transfobia,Pacajus,2021,1
+homofobia_transfobia,Pacajus,2022,2
+homofobia_transfobia,Pacajus,2023,2
+homofobia_transfobia,Pacatuba,2021,1
+homofobia_transfobia,Pacatuba,2023,2
+homofobia_transfobia,Pacatuba,2024,1
+homofobia_transfobia,Pacatuba,2025,1
+homofobia_transfobia,Paracuru,2022,2
+homofobia_transfobia,Paracuru,2023,1
+homofobia_transfobia,Paracuru,2025,1
+homofobia_transfobia,Penaforte,2023,1
+homofobia_transfobia,Pentecoste,2022,2
+homofobia_transfobia,Pentecoste,2025,1
+homofobia_transfobia,Pindoretama,2025,2
+homofobia_transfobia,Poranga,2022,1
+homofobia_transfobia,Quiterianópolis,2024,1
+homofobia_transfobia,Quixadá,2021,1
+homofobia_transfobia,Quixadá,2022,1
+homofobia_transfobia,Quixadá,2023,3
+homofobia_transfobia,Quixadá,2024,3
+homofobia_transfobia,Quixadá,2025,5
+homofobia_transfobia,Quixeramobim,2022,1
+homofobia_transfobia,Quixeramobim,2024,1
+homofobia_transfobia,Quixeré,2023,1
+homofobia_transfobia,Quixeré,2025,1
+homofobia_transfobia,Redenção,2021,1
+homofobia_transfobia,Redenção,2023,1
+homofobia_transfobia,Redenção,2025,1
+homofobia_transfobia,Reriutaba,2023,1
+homofobia_transfobia,Russas,2022,5
+homofobia_transfobia,Russas,2023,2
+homofobia_transfobia,Russas,2024,2
+homofobia_transfobia,Russas,2025,2
+homofobia_transfobia,Santa Quitéria,2023,1
+homofobia_transfobia,Santana do Acaraú,2022,1
+homofobia_transfobia,Santana do Acaraú,2023,1
+homofobia_transfobia,Santana do Acaraú,2025,1
+homofobia_transfobia,Santana do Cariri,2023,1
+homofobia_transfobia,Senador Pompeu,2024,3
+homofobia_transfobia,Sobral,2021,1
+homofobia_transfobia,Sobral,2022,6
+homofobia_transfobia,Sobral,2023,9
+homofobia_transfobia,Sobral,2024,9
+homofobia_transfobia,Sobral,2025,18
+homofobia_transfobia,São Benedito,2022,1
+homofobia_transfobia,São Benedito,2023,1
+homofobia_transfobia,São Gonçalo do Amarante,2021,1
+homofobia_transfobia,São Gonçalo do Amarante,2022,2
+homofobia_transfobia,São Gonçalo do Amarante,2023,2
+homofobia_transfobia,São Gonçalo do Amarante,2025,1
+homofobia_transfobia,São João do Jaguaribe,2025,1
+homofobia_transfobia,Tabuleiro do Norte,2022,1
+homofobia_transfobia,Tabuleiro do Norte,2023,2
+homofobia_transfobia,Tabuleiro do Norte,2025,2
+homofobia_transfobia,Tamboril,2021,1
+homofobia_transfobia,Tamboril,2025,1
+homofobia_transfobia,Tauá,2021,1
+homofobia_transfobia,Tauá,2023,2
+homofobia_transfobia,Tauá,2024,1
+homofobia_transfobia,Tauá,2025,1
+homofobia_transfobia,Tianguá,2022,1
+homofobia_transfobia,Tianguá,2023,2
+homofobia_transfobia,Tianguá,2024,5
+homofobia_transfobia,Tianguá,2025,4
+homofobia_transfobia,Trairi,2021,1
+homofobia_transfobia,Trairi,2022,1
+homofobia_transfobia,Trairi,2023,1
+homofobia_transfobia,Trairi,2025,1
+homofobia_transfobia,Tururu,2025,1
+homofobia_transfobia,Ubajara,2024,3
+homofobia_transfobia,Umirim,2021,1
+homofobia_transfobia,Uruburetama,2024,1
+homofobia_transfobia,Uruburetama,2025,1
+homofobia_transfobia,Varjota,2021,1
+homofobia_transfobia,Viçosa do Ceará,2023,1
+homofobia_transfobia,Viçosa do Ceará,2024,1
+homofobia_transfobia,Viçosa do Ceará,2025,1
+homofobia_transfobia,Várzea Alegre,2022,1
+homofobia_transfobia,Várzea Alegre,2024,2
+racismo,Acarape,2012,1
+racismo,Acaraú,2021,1
+racismo,Acaraú,2025,1
+racismo,Acopiara,2011,1
+racismo,Acopiara,2024,2
+racismo,Acopiara,2025,3
+racismo,Alcântaras,2012,1
+racismo,Alcântaras,2023,1
+racismo,Altaneira,2024,2
+racismo,Amontada,2019,1
+racismo,Amontada,2021,3
+racismo,Antonina do Norte,2024,1
+racismo,Antonina do Norte,2025,1
+racismo,Apuiarés,2023,1
+racismo,Aquiraz,2016,1
+racismo,Aquiraz,2017,2
+racismo,Aquiraz,2018,1
+racismo,Aquiraz,2021,1
+racismo,Aquiraz,2023,3
+racismo,Aquiraz,2024,1
+racismo,Aquiraz,2025,1
+racismo,Aracati,2021,2
+racismo,Aracati,2022,2
+racismo,Aracati,2023,4
+racismo,Aracati,2024,3
+racismo,Aracati,2025,4
+racismo,Aracoiaba,2015,1
+racismo,Aracoiaba,2025,1
+racismo,Ararendá,2024,1
+racismo,Ararendá,2025,1
+racismo,Araripe,2020,1
+racismo,Araripe,2021,1
+racismo,Araripe,2022,1
+racismo,Araripe,2023,1
+racismo,Araripe,2024,1
+racismo,Aratuba,2023,1
+racismo,Assaré,2014,2
+racismo,Assaré,2015,1
+racismo,Assaré,2023,1
+racismo,Assaré,2024,3
+racismo,Assaré,2025,2
+racismo,Aurora,2022,1
+racismo,Aurora,2024,1
+racismo,Barbalha,2014,1
+racismo,Barbalha,2021,1
+racismo,Barbalha,2023,1
+racismo,Barbalha,2025,2
+racismo,Barro,2025,1
+racismo,Baturité,2011,4
+racismo,Baturité,2012,1
+racismo,Baturité,2023,5
+racismo,Baturité,2024,3
+racismo,Beberibe,2012,2
+racismo,Beberibe,2016,1
+racismo,Beberibe,2023,1
+racismo,Beberibe,2024,2
+racismo,Beberibe,2025,3
+racismo,Boa Viagem,2014,2
+racismo,Boa Viagem,2015,1
+racismo,Boa Viagem,2022,1
+racismo,Boa Viagem,2025,2
+racismo,Brejo Santo,2012,1
+racismo,Brejo Santo,2023,1
+racismo,Brejo Santo,2024,3
+racismo,Brejo Santo,2025,1
+racismo,Camocim,2013,2
+racismo,Camocim,2015,1
+racismo,Camocim,2016,1
+racismo,Camocim,2021,1
+racismo,Camocim,2022,1
+racismo,Camocim,2024,3
+racismo,Camocim,2025,1
+racismo,Campos Sales,2016,1
+racismo,Campos Sales,2024,3
+racismo,Canindé,2018,1
+racismo,Canindé,2019,1
+racismo,Canindé,2020,1
+racismo,Canindé,2021,3
+racismo,Canindé,2022,1
+racismo,Canindé,2023,1
+racismo,Canindé,2024,1
+racismo,Canindé,2025,2
+racismo,Capistrano,2025,1
+racismo,Caririaçu,2024,1
+racismo,Caririaçu,2025,3
+racismo,Cariré,2021,1
+racismo,Cascavel,2011,1
+racismo,Cascavel,2012,2
+racismo,Cascavel,2013,2
+racismo,Cascavel,2016,4
+racismo,Cascavel,2017,3
+racismo,Cascavel,2018,1
+racismo,Cascavel,2022,2
+racismo,Cascavel,2023,1
+racismo,Cascavel,2024,1
+racismo,Cascavel,2025,1
+racismo,Catunda,2023,1
+racismo,Catunda,2024,1
+racismo,Caucaia,2011,4
+racismo,Caucaia,2012,11
+racismo,Caucaia,2013,4
+racismo,Caucaia,2014,5
+racismo,Caucaia,2015,6
+racismo,Caucaia,2016,5
+racismo,Caucaia,2017,1
+racismo,Caucaia,2018,2
+racismo,Caucaia,2019,1
+racismo,Caucaia,2020,3
+racismo,Caucaia,2021,2
+racismo,Caucaia,2022,6
+racismo,Caucaia,2023,10
+racismo,Caucaia,2024,7
+racismo,Caucaia,2025,8
+racismo,Cedro,2023,2
+racismo,Cedro,2024,3
+racismo,Cedro,2025,3
+racismo,Chaval,2016,2
+racismo,Chaval,2017,1
+racismo,Chorozinho,2023,1
+racismo,Coreaú,2012,1
+racismo,Crateús,2016,1
+racismo,Crateús,2020,1
+racismo,Crateús,2023,6
+racismo,Crateús,2024,5
+racismo,Crateús,2025,3
+racismo,Crato,2011,1
+racismo,Crato,2012,2
+racismo,Crato,2013,1
+racismo,Crato,2019,1
+racismo,Crato,2021,1
+racismo,Crato,2022,2
+racismo,Crato,2023,2
+racismo,Crato,2024,11
+racismo,Crato,2025,5
+racismo,Croatá,2023,1
+racismo,Croatá,2024,2
+racismo,Croatá,2025,1
+racismo,Cruz,2023,2
+racismo,Eusébio,2013,2
+racismo,Eusébio,2014,1
+racismo,Eusébio,2015,1
+racismo,Eusébio,2021,1
+racismo,Eusébio,2022,1
+racismo,Eusébio,2023,3
+racismo,Eusébio,2024,5
+racismo,Eusébio,2025,6
+racismo,Farias Brito,2017,2
+racismo,Forquilha,2024,1
+racismo,Fortaleza,2011,46
+racismo,Fortaleza,2012,55
+racismo,Fortaleza,2013,42
+racismo,Fortaleza,2014,37
+racismo,Fortaleza,2015,21
+racismo,Fortaleza,2016,22
+racismo,Fortaleza,2017,16
+racismo,Fortaleza,2018,15
+racismo,Fortaleza,2019,10
+racismo,Fortaleza,2020,21
+racismo,Fortaleza,2021,56
+racismo,Fortaleza,2022,109
+racismo,Fortaleza,2023,186
+racismo,Fortaleza,2024,184
+racismo,Fortaleza,2025,218
+racismo,Fortim,2023,1
+racismo,Frecheirinha,2023,1
+racismo,Frecheirinha,2024,1
+racismo,Granja,2012,1
+racismo,Granja,2014,1
+racismo,Granja,2019,2
+racismo,Granja,2023,3
+racismo,Granja,2025,1
+racismo,Graça,2024,1
+racismo,Groaíras,2023,1
+racismo,Guaiúba,2016,1
+racismo,Guaraciaba do Norte,2015,1
+racismo,Guaraciaba do Norte,2016,1
+racismo,Guaraciaba do Norte,2021,1
+racismo,Guaraciaba do Norte,2023,2
+racismo,Guaraciaba do Norte,2024,4
+racismo,Guaraciaba do Norte,2025,1
+racismo,Guaramiranga,2019,1
+racismo,Horizonte,2014,2
+racismo,Horizonte,2023,1
+racismo,Horizonte,2024,1
+racismo,Horizonte,2025,5
+racismo,Ibaretama,2025,1
+racismo,Ibiapina,2021,1
+racismo,Ibiapina,2025,3
+racismo,Icapuí,2016,2
+racismo,Icapuí,2018,1
+racismo,Icapuí,2019,1
+racismo,Icapuí,2021,2
+racismo,Icapuí,2025,1
+racismo,Icó,2016,1
+racismo,Icó,2023,1
+racismo,Icó,2024,1
+racismo,Icó,2025,2
+racismo,Iguatu,2012,1
+racismo,Iguatu,2013,2
+racismo,Iguatu,2022,1
+racismo,Iguatu,2023,3
+racismo,Iguatu,2024,5
+racismo,Iguatu,2025,5
+racismo,Independência,2022,1
+racismo,Independência,2025,1
+racismo,Ipaporanga,2023,1
+racismo,Ipaumirim,2012,1
+racismo,Ipaumirim,2013,1
+racismo,Ipaumirim,2024,1
+racismo,Ipu,2017,1
+racismo,Ipu,2025,1
+racismo,Ipueiras,2024,2
+racismo,Ipueiras,2025,4
+racismo,Iracema,2025,1
+racismo,Irauçuba,2023,5
+racismo,Irauçuba,2024,2
+racismo,Itaitinga,2021,1
+racismo,Itaitinga,2023,1
+racismo,Itaitinga,2024,1
+racismo,Itaitinga,2025,1
+racismo,Itaiçaba,2024,1
+racismo,Itaiçaba,2025,1
+racismo,Itapajé,2016,1
+racismo,Itapajé,2018,2
+racismo,Itapajé,2023,1
+racismo,Itapajé,2024,5
+racismo,Itapajé,2025,2
+racismo,Itapipoca,2011,3
+racismo,Itapipoca,2013,3
+racismo,Itapipoca,2014,1
+racismo,Itapipoca,2016,1
+racismo,Itapipoca,2020,1
+racismo,Itapipoca,2021,2
+racismo,Itapipoca,2022,6
+racismo,Itapipoca,2023,5
+racismo,Itapipoca,2024,6
+racismo,Itapipoca,2025,3
+racismo,Itarema,2021,1
+racismo,Itarema,2023,3
+racismo,Itatira,2023,1
+racismo,Jaguaretama,2024,1
+racismo,Jaguaribara,2023,1
+racismo,Jaguaribara,2025,1
+racismo,Jaguaribe,2016,1
+racismo,Jaguaribe,2020,1
+racismo,Jaguaribe,2023,5
+racismo,Jaguaribe,2024,5
+racismo,Jaguaruana,2022,1
+racismo,Jaguaruana,2023,1
+racismo,Jaguaruana,2024,2
+racismo,Jaguaruana,2025,1
+racismo,Jardim,2024,2
+racismo,Jati,2023,1
+racismo,Jati,2024,1
+racismo,Jijoca de Jericoacoara,2022,2
+racismo,Jijoca de Jericoacoara,2023,6
+racismo,Jijoca de Jericoacoara,2025,1
+racismo,Juazeiro do Norte,2011,1
+racismo,Juazeiro do Norte,2012,3
+racismo,Juazeiro do Norte,2013,6
+racismo,Juazeiro do Norte,2014,1
+racismo,Juazeiro do Norte,2017,3
+racismo,Juazeiro do Norte,2021,8
+racismo,Juazeiro do Norte,2022,10
+racismo,Juazeiro do Norte,2023,20
+racismo,Juazeiro do Norte,2024,16
+racismo,Juazeiro do Norte,2025,24
+racismo,Jucás,2023,1
+racismo,Lavras da Mangabeira,2014,1
+racismo,Lavras da Mangabeira,2015,1
+racismo,Lavras da Mangabeira,2022,1
+racismo,Lavras da Mangabeira,2025,1
+racismo,Limoeiro do Norte,2022,1
+racismo,Limoeiro do Norte,2023,3
+racismo,Limoeiro do Norte,2024,1
+racismo,Madalena,2017,1
+racismo,Madalena,2025,3
+racismo,Maracanaú,2011,3
+racismo,Maracanaú,2012,4
+racismo,Maracanaú,2013,1
+racismo,Maracanaú,2014,2
+racismo,Maracanaú,2015,1
+racismo,Maracanaú,2017,2
+racismo,Maracanaú,2019,1
+racismo,Maracanaú,2021,5
+racismo,Maracanaú,2022,7
+racismo,Maracanaú,2023,10
+racismo,Maracanaú,2024,8
+racismo,Maracanaú,2025,9
+racismo,Maranguape,2011,5
+racismo,Maranguape,2013,1
+racismo,Maranguape,2021,2
+racismo,Maranguape,2022,1
+racismo,Maranguape,2024,1
+racismo,Maranguape,2025,3
+racismo,Massapê,2011,2
+racismo,Massapê,2012,8
+racismo,Massapê,2021,2
+racismo,Massapê,2024,3
+racismo,Massapê,2025,1
+racismo,Mauriti,2011,1
+racismo,Mauriti,2024,1
+racismo,Meruoca,2011,2
+racismo,Meruoca,2012,2
+racismo,Meruoca,2022,1
+racismo,Milagres,2022,1
+racismo,Missão Velha,2025,1
+racismo,Mombaça,2013,1
+racismo,Mombaça,2016,1
+racismo,Mombaça,2023,4
+racismo,Mombaça,2024,1
+racismo,Mombaça,2025,1
+racismo,Monsenhor Tabosa,2016,1
+racismo,Monsenhor Tabosa,2019,1
+racismo,Monsenhor Tabosa,2020,2
+racismo,Morada Nova,2013,1
+racismo,Morada Nova,2014,2
+racismo,Morada Nova,2018,1
+racismo,Morada Nova,2021,1
+racismo,Morada Nova,2022,1
+racismo,Morada Nova,2024,1
+racismo,Nova Russas,2023,2
+racismo,Nova Russas,2024,1
+racismo,Nova Russas,2025,2
+racismo,Novo Oriente,2025,3
+racismo,Ocara,2018,1
+racismo,Ocara,2025,2
+racismo,Orós,2024,1
+racismo,Orós,2025,1
+racismo,Pacajus,2011,1
+racismo,Pacajus,2012,2
+racismo,Pacajus,2014,1
+racismo,Pacajus,2015,1
+racismo,Pacajus,2019,2
+racismo,Pacajus,2024,3
+racismo,Pacatuba,2019,1
+racismo,Pacatuba,2020,1
+racismo,Pacatuba,2021,1
+racismo,Pacatuba,2022,1
+racismo,Pacatuba,2023,1
+racismo,Pacatuba,2024,2
+racismo,Pacatuba,2025,4
+racismo,Pacoti,2013,1
+racismo,Palmácia,2022,1
+racismo,Paracuru,2012,1
+racismo,Paracuru,2024,1
+racismo,Paracuru,2025,1
+racismo,Paraipaba,2015,1
+racismo,Parambu,2023,1
+racismo,Parambu,2025,1
+racismo,Paramoti,2024,1
+racismo,Pedra Branca,2014,1
+racismo,Pedra Branca,2023,1
+racismo,Penaforte,2024,1
+racismo,Penaforte,2025,1
+racismo,Pindoretama,2015,1
+racismo,Pindoretama,2019,1
+racismo,Piquet Carneiro,2015,1
+racismo,Poranga,2023,1
+racismo,Porteiras,2023,2
+racismo,Potengi,2025,1
+racismo,Potiretama,2023,1
+racismo,Quiterianópolis,2022,1
+racismo,Quiterianópolis,2023,2
+racismo,Quixadá,2015,1
+racismo,Quixadá,2021,2
+racismo,Quixadá,2023,5
+racismo,Quixadá,2024,4
+racismo,Quixadá,2025,2
+racismo,Quixelô,2024,2
+racismo,Quixelô,2025,1
+racismo,Quixeramobim,2014,1
+racismo,Quixeramobim,2016,1
+racismo,Quixeramobim,2021,1
+racismo,Quixeramobim,2023,3
+racismo,Quixeramobim,2024,2
+racismo,Quixeramobim,2025,9
+racismo,Quixeré,2024,1
+racismo,Redenção,2011,1
+racismo,Redenção,2023,2
+racismo,Redenção,2024,1
+racismo,Redenção,2025,1
+racismo,Russas,2015,2
+racismo,Russas,2016,1
+racismo,Russas,2021,1
+racismo,Russas,2022,3
+racismo,Russas,2025,2
+racismo,Saboeiro,2013,3
+racismo,Saboeiro,2014,1
+racismo,Saboeiro,2024,1
+racismo,Salitre,2025,1
+racismo,Santa Quitéria,2016,1
+racismo,Santa Quitéria,2022,1
+racismo,Santa Quitéria,2024,1
+racismo,Santa Quitéria,2025,1
+racismo,Senador Pompeu,2014,1
+racismo,Senador Pompeu,2015,1
+racismo,Senador Pompeu,2024,1
+racismo,Senador Sá,2011,1
+racismo,Sobral,2011,2
+racismo,Sobral,2012,6
+racismo,Sobral,2013,1
+racismo,Sobral,2015,2
+racismo,Sobral,2017,1
+racismo,Sobral,2019,4
+racismo,Sobral,2020,3
+racismo,Sobral,2021,3
+racismo,Sobral,2022,7
+racismo,Sobral,2023,14
+racismo,Sobral,2024,15
+racismo,Sobral,2025,11
+racismo,São Benedito,2016,1
+racismo,São Benedito,2018,1
+racismo,São Gonçalo do Amarante,2011,2
+racismo,São Gonçalo do Amarante,2012,1
+racismo,São Gonçalo do Amarante,2014,3
+racismo,São Gonçalo do Amarante,2015,1
+racismo,São Gonçalo do Amarante,2016,1
+racismo,São Gonçalo do Amarante,2019,1
+racismo,São Gonçalo do Amarante,2021,1
+racismo,São Gonçalo do Amarante,2022,1
+racismo,São Gonçalo do Amarante,2023,1
+racismo,São Gonçalo do Amarante,2024,1
+racismo,São Gonçalo do Amarante,2025,1
+racismo,São Luís do Curu,2020,1
+racismo,São Luís do Curu,2023,1
+racismo,Tabuleiro do Norte,2024,1
+racismo,Tabuleiro do Norte,2025,1
+racismo,Tamboril,2013,1
+racismo,Tamboril,2014,2
+racismo,Tamboril,2024,1
+racismo,Tamboril,2025,2
+racismo,Tauá,2011,1
+racismo,Tauá,2012,3
+racismo,Tauá,2022,2
+racismo,Tauá,2023,2
+racismo,Tauá,2025,4
+racismo,Tejuçuoca,2024,1
+racismo,Tianguá,2016,1
+racismo,Tianguá,2022,1
+racismo,Trairi,2012,1
+racismo,Trairi,2014,1
+racismo,Trairi,2015,1
+racismo,Trairi,2017,1
+racismo,Trairi,2022,1
+racismo,Trairi,2023,2
+racismo,Trairi,2024,1
+racismo,Trairi,2025,1
+racismo,Tururu,2025,2
+racismo,Ubajara,2013,1
+racismo,Ubajara,2015,1
+racismo,Ubajara,2021,1
+racismo,Ubajara,2023,1
+racismo,Umari,2025,1
+racismo,Umirim,2019,1
+racismo,Uruburetama,2023,1
+racismo,Uruburetama,2025,2
+racismo,Varjota,2017,1
+racismo,Varjota,2021,1
+racismo,Viçosa do Ceará,2017,2
+racismo,Viçosa do Ceará,2024,5
+racismo,Várzea Alegre,2012,1
+racismo,Várzea Alegre,2023,2
+racismo,Várzea Alegre,2025,1

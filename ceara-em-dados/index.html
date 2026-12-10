@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <meta name="description" content="Explore indicadores de renda, educação, saúde e segurança dos 184 municípios do Ceará por meio de mapas e gráficos interativos.">
+
+  <meta name="theme-color" content="#F4F7FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ceará em dados">
+  <meta property="og:description" content="78 indicadores dos 184 municípios do Ceará em mapas e gráficos interativos.">
+  <meta property="og:image" content="og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E %3Cdefs%3E %3ClinearGradient id=%22f%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22#2F6FEB%22/%3E%3Cstop offset=%221%22 stop-color=%22#0F8FA8%22/%3E%3C/linearGradient%3E %3CclipPath id=%22c%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22/%3E%3C/clipPath%3E %3C/defs%3E %3Cg clip-path=%22url(#c)%22%3E %3Crect width=%2264%22 height=%2264%22 fill=%22url(#f)%22/%3E %3Ccircle cx=%2244%22 cy=%2222%22 r=%229%22 fill=%22#FFB347%22/%3E %3Cpath d=%22M0 50 C14 44 26 44 40 49 C50 52 58 50 64 47 L64 64 L0 64Z%22 fill=%22#F4D6A0%22/%3E %3Crect x=%2211%22 y=%2236%22 width=%229%22 height=%2220%22 rx=%223%22 fill=%22#fff%22/%3E %3Crect x=%2224%22 y=%2228%22 width=%229%22 height=%2228%22 rx=%223%22 fill=%22#fff%22/%3E %3Crect x=%2237%22 y=%2240%22 width=%229%22 height=%2216%22 rx=%223%22 fill=%22#fff%22 opacity=%22.0%22/%3E %3C/g%3E %3C/svg%3E ">
+  <script>try{var t=localStorage.getItem('ced-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <script>try{if(!sessionStorage.getItem('ced-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on')}catch(e){}</script>
+  <title>Ceará em dados | Indicadores municipais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="style.css?v=16">
+
+  <script src="vendor/d3.min.js" defer></script>
+  <script src="data.js?v=12" defer></script>
+  <script src="app.js?v=12" defer></script>
+</head>
+
+<body>
+  <div id="intro" role="dialog" aria-label="Abertura: Ceará em dados">
+    <div class="intro-fotos" aria-hidden="true"><i style="background-image:url(img/foto-estatua.jpg)"></i><i style="background-image:url(img/foto-fortaleza.jpg)"></i><i style="background-image:url(img/foto-falesia.jpg)"></i><i style="background-image:url(img/foto-arco.jpg)"></i></div>
+    <div class="intro-in">
+      <svg id="intro-map" viewBox="0 0 600 680" aria-hidden="true"><g class="im-muns"></g><path class="im-borda" d=""></path></svg>
+      <svg class="marca marca-intro" viewBox="0 0 64 64" aria-hidden="true">
+  <defs>
+    <linearGradient id="li-fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6FEB"/><stop offset="1" stop-color="#0F8FA8"/></linearGradient>
+    <clipPath id="li-c"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#li-c)">
+    <rect width="64" height="64" fill="url(#li-fundo)"/>
+    <circle cx="44" cy="22" r="9" fill="#FFB347"/>
+    <path d="M0 50 C14 44 26 44 40 49 C50 52 58 50 64 47 L64 64 L0 64Z" fill="#F4D6A0"/>
+    <rect x="11" y="36" width="9" height="20" rx="3" fill="#fff"/>
+    <rect x="24" y="28" width="9" height="28" rx="3" fill="#fff"/>
+    <rect x="37" y="40" width="9" height="16" rx="3" fill="#fff" opacity=".0"/>
+  </g>
+
+</svg>
+      <p class="eyebrow">PAINEL DE INDICADORES MUNICIPAIS</p>
+      <div class="intro-t">Ceará em dados</div>
+      <div class="intro-n" id="intro-n" aria-hidden="true"></div>
+      <button type="button" id="intro-go" class="pill">Entrar no painel</button>
+    </div>
+    <p class="intro-fontes">Fontes: IBGE · INEP · SEFAZ-CE · JUCEC · SESA-CE · SECULT-CE · SSPDS-CE · SEDUC-CE · IPS Brasil</p>
+  </div>
+  <!-- Mosaico de fotos do Ceará (arquivos em img/) -->
+  <div class="paisagem" aria-hidden="true"><div class="mosaico"><i style="background-image:url(img/foto-falesia.jpg)"></i><i style="background-image:url(img/foto-estatua.jpg)"></i><i style="background-image:url(img/foto-arco.jpg)"></i><i style="background-image:url(img/foto-fortaleza.jpg)"></i></div></div>
+
+  <div class="wrap">
+
+    <header class="header">
+      <p class="eyebrow"><svg class="marca" viewBox="0 0 64 64" aria-hidden="true">
+  <defs>
+    <linearGradient id="lg-fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6FEB"/><stop offset="1" stop-color="#0F8FA8"/></linearGradient>
+    <clipPath id="lg-c"><rect width="64" height="64" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#lg-c)">
+    <rect width="64" height="64" fill="url(#lg-fundo)"/>
+    <circle cx="44" cy="22" r="9" fill="#FFB347"/>
+    <path d="M0 50 C14 44 26 44 40 49 C50 52 58 50 64 47 L64 64 L0 64Z" fill="#F4D6A0"/>
+    <rect x="11" y="36" width="9" height="20" rx="3" fill="#fff"/>
+    <rect x="24" y="28" width="9" height="28" rx="3" fill="#fff"/>
+    <rect x="37" y="40" width="9" height="16" rx="3" fill="#fff" opacity=".0"/>
+  </g>
+
+</svg><span>PAINEL DE INDICADORES MUNICIPAIS</span></p>
+      <h1>Ceará em dados</h1>
+      <p class="lead">
+        Explore como renda, educação, saúde e segurança se distribuem pelos 184 municípios
+        do Ceará. Escolha um indicador, navegue pelos anos e selecione
+        um município para analisar seus dados.
+      </p>
+      <div class="hdr-actions">
+        <button type="button" id="tour-btn" class="tour-btn"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7"/><path d="M12 17h.01"/></svg>Como usar</button>
+        <button type="button" id="tema-btn" class="tour-btn" aria-label="Alternar tema claro ou escuro"></button>
+      </div>
+      <div class="stats" id="stats" aria-label="Resumo do painel"></div>
+    </header>
+
+    <div class="grid">
+
+      <main class="main-content">
+
+        <section aria-labelledby="mt">
+          <h2 id="mt">Mapa dos municípios</h2>
+          <p class="desc" id="md">
+            Selecione um indicador para explorar sua distribuição geográfica.
+          </p>
+
+          <div class="map-tools">
+          <label class="mun-search">
+            <span>Buscar município</span>
+            <input id="mun" type="text" list="munlist" placeholder="Ex.: Sobral, Crato, Eusébio…" autocomplete="off">
+          </label>
+          <button type="button" id="info-btn" class="png-btn"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>Sobre este dado</button>
+          <button type="button" id="link-btn" class="png-btn"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Copiar link</button>
+          <button type="button" id="png-btn" class="png-btn"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Exportar PNG</button>
+          </div>
+
+          <div id="kpis" class="kpis"></div>
+
+          <div class="map-container">
+            <div class="skel" aria-hidden="true"></div>
+            <svg
+              id="map"
+              role="img"
+              aria-label="Mapa interativo dos municípios do Ceará"
+            ></svg>
+            <div
+              class="leg"
+              id="leg"
+              role="img"
+              aria-label="Legenda das cores do mapa"
+            ></div>
+          </div>
+
+          <div class="yr" id="yr">
+            <button id="play" type="button" aria-label="Reproduzir anos">
+              ▶
+            </button>
+
+            <input
+              id="rng"
+              type="range"
+              min="0"
+              value="0"
+              aria-label="Selecionar ano"
+            >
+
+            <b id="yl" aria-live="polite"></b>
+          </div>
+        </section>
+
+        <section aria-labelledby="scatter-title">
+          <h2 id="scatter-title">Um indicador explica o outro?</h2>
+          <p class="desc">
+            Compare dois indicadores e observe como os municípios se distribuem.
+          </p>
+
+          <div class="row">
+            <label for="sx">
+              Eixo horizontal
+              <select id="sx"></select>
+            </label>
+
+            <label for="sy">
+              Eixo vertical
+              <select id="sy"></select>
+            </label>
+          </div>
+
+          <div class="scroll-x"><svg
+            id="sc"
+            viewBox="0 0 640 400"
+            role="img"
+            aria-label="Gráfico de dispersão entre dois indicadores municipais"
+          ></svg></div>
+
+          <p class="desc" id="cap"></p>
+          <div id="brush-info" class="brush-info" hidden></div>
+        </section>
+
+
+        <section id="mov" aria-labelledby="mov-title">
+          <h2 id="mov-title">Quem subiu e quem caiu</h2>
+          <p class="desc" id="mov-desc"></p>
+          <div class="row">
+            <label>De <select id="mov-a"></select></label>
+            <label>Para <select id="mov-b"></select></label>
+          </div>
+          <div id="mov-chart"></div>
+        </section>
+      </main>
+
+      <aside class="side" aria-label="Painel de indicadores e detalhes">
+
+        <section class="indicator-panel">
+          <h2>Indicadores</h2>
+
+          <div class="cur-bar">
+            <div class="cur-txt"><small>Indicador atual</small><strong id="cur-nome"></strong></div>
+            <button type="button" id="cur-toggle" class="pill" aria-expanded="false" aria-controls="ip-body">Trocar</button>
+          </div>
+
+          <div class="ip-body" id="ip-body">
+          <p class="desc">
+            Escolha uma variável para atualizar o mapa.
+          </p>
+
+          <input id="busca" type="search" placeholder="Buscar indicador…" aria-label="Buscar indicador" autocomplete="off">
+
+          <div id="list"></div>
+
+          <div class="csv-panel">
+            <p class="gh">
+              Quer explorar outros dados? Importe um arquivo CSV com
+              o código IBGE dos municípios e colunas numéricas.
+            </p>
+
+            <button id="add" type="button" class="pill"><svg class="bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><path d="M12 16V5"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/></svg>Adicionar CSV</button>
+
+            <input
+              id="file"
+              type="file"
+              accept=".csv,text/csv"
+              hidden
+            >
+
+            <div id="msg" role="status" aria-live="polite"></div>
+          </div>
+          </div>
+        </section>
+
+        <div id="card" class="card" hidden></div>
+
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <p><strong>Fontes:</strong> IBGE (PIB, Censo 2000/2010/2022, malha municipal), INEP (IDEB e Censo Escolar), SEDUC-CE (SPAECE), SEFAZ-CE, JUCEC, SESA-CE, SECULT-CE, SSPDS-CE e IPS Brasil 2026.
+        Os valores seguem os anos indicados em cada indicador.</p>
+      <p>Arquivos CSV adicionados por você são processados só no seu navegador; nada é enviado a servidores.</p>
+    </footer>
+
+  </div>
+
+  <div id="tip" role="status" aria-live="polite"></div>
+  <dialog id="info-dlg" aria-labelledby="info-t"></dialog>
+</body>
+</html>
