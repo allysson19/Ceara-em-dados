@@ -1382,7 +1382,7 @@ if (!window.d3 || typeof D === 'undefined') {
     if (S.cmp) p.set('cmp', S.cmp);
     p.set('x', S.x); p.set('y', S.y);
     hashAtual = p.toString();
-    if (location.hash.slice(1) !== hashAtual) history.replaceState(null, '', '#' + hashAtual);
+    if (location.hash.slice(1) !== hashAtual) history.replaceState(history.state, '', '#' + hashAtual);
   }
 
   function lerHash() {
@@ -2272,7 +2272,19 @@ if (!window.d3 || typeof D === 'undefined') {
   (function abertura() {
     const root = document.documentElement, box = $('#intro');
     if (!box) return;
-    if (!root.classList.contains('intro-on')) { box.remove(); return; }
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { box.remove(); return; }
+
+    let aberto = root.classList.contains('intro-on');
+    let tSai = 0, tFoco = 0;
+
+    // Histórico: entrada {ced: 0} = abertura; entrada {ced: 1} = painel.
+    // Assim o botão "voltar" do navegador leva do painel de volta à abertura.
+    try {
+      if (!history.state || history.state.ced == null) {
+        history.replaceState({ ced: 0 }, '', location.href);
+        if (!aberto) history.pushState({ ced: 1 }, '', location.href);
+      }
+    } catch (err) {}
 
     const contorno = document.querySelector('#map path.sombra');
     const p = $('#intro-map .im-borda');
@@ -2282,8 +2294,18 @@ if (!window.d3 || typeof D === 'undefined') {
     }
 
     const gm = $('#intro-map .im-muns');
+    const ms = [...document.querySelectorAll('#map path')].filter(x => !x.classList.contains('sombra'));
+    function copiarCores(tent = 0) {
+      if (!gm) return;
+      const qs = gm.querySelectorAll('path');
+      let falta = false;
+      ms.forEach((x, i) => {
+        const f = x.getAttribute('fill');
+        if (f && qs[i]) qs[i].setAttribute('fill', f); else falta = true;
+      });
+      if (falta && tent < 20) setTimeout(() => copiarCores(tent + 1), 50);
+    }
     if (gm) {
-      const ms = [...document.querySelectorAll('#map path')].filter(x => !x.classList.contains('sombra'));
       const cy = ms.map(x => { const b = x.getBBox(); return b.y + b.height / 2; });
       const [a, z] = d3.extent(cy);
       ms.forEach((x, i) => {
@@ -2292,15 +2314,6 @@ if (!window.d3 || typeof D === 'undefined') {
         q.style.setProperty('--d', (0.9 + (cy[i] - a) / ((z - a) || 1) * 1.2) + 's');
         gm.appendChild(q);
       });
-      const copiarCores = (tent = 0) => {
-        const qs = gm.querySelectorAll('path');
-        let falta = false;
-        ms.forEach((x, i) => {
-          const f = x.getAttribute('fill');
-          if (f) qs[i].setAttribute('fill', f); else falta = true;
-        });
-        if (falta && tent < 20) setTimeout(() => copiarCores(tent + 1), 50);
-      };
       copiarCores();
     }
 
@@ -2310,22 +2323,33 @@ if (!window.d3 || typeof D === 'undefined') {
       [new Set(D.ind.map(i => i.grupo)).size, 'temas']
     ];
     $('#intro-n').innerHTML = alvo.map(([v, r]) => `<div><strong data-v="${v}">0</strong><span>${r}</span></div>`).join('');
-    const t0 = performance.now(), DUR = 1500;
-    (function conta(t) {
-      const k = Math.min(1, (t - t0) / DUR), e = 1 - Math.pow(1 - k, 3);
-      box.querySelectorAll('strong').forEach(s => { s.textContent = Math.round(s.dataset.v * e); });
-      if (k < 1 && box.isConnected) requestAnimationFrame(conta);
-    })(t0);
 
-    let fechado = false;
-    function fechar() {
-      if (fechado) return;
-      fechado = true;
+    function contar() {
+      const t0 = performance.now(), DUR = 1500;
+      (function conta(t) {
+        const k = Math.min(1, (t - t0) / DUR), e = 1 - Math.pow(1 - k, 3);
+        box.querySelectorAll('strong').forEach(s => { s.textContent = Math.round(s.dataset.v * e); });
+        if (k < 1 && aberto) requestAnimationFrame(conta);
+      })(t0);
+    }
+    contar();
+
+    const ir = $('#intro-go');
+    function focar() {
+      clearTimeout(tFoco);
+      tFoco = setTimeout(() => { if (aberto) ir.focus({ preventScroll: true }); }, 1200);
+    }
+
+    function fechar(empilhar = true) {
+      if (!aberto) return;
+      aberto = false;
       try { sessionStorage.setItem('ced-intro', '1'); } catch (err) {}
+      try {
+        if (empilhar && (!history.state || history.state.ced !== 1)) history.pushState({ ced: 1 }, '', location.href);
+      } catch (err) {}
       box.classList.add('saindo');
-      setTimeout(() => {
+      tSai = setTimeout(() => {
         root.classList.remove('intro-on');
-        box.remove();
         const ps = [...document.querySelectorAll('#map path')].filter(x => !x.classList.contains('sombra'));
         const ys = ps.map(x => { const b = x.getBBox(); return b.y + b.height / 2; });
         const [y0, y1] = d3.extent(ys);
@@ -2337,10 +2361,37 @@ if (!window.d3 || typeof D === 'undefined') {
         }, 1600);
       }, 500);
     }
-    const ir = $('#intro-go');
-    ir.addEventListener('click', fechar);
-    addEventListener('keydown', e => { if (e.key === 'Enter') fechar(); });
-    setTimeout(() => ir.focus({ preventScroll: true }), 1200);
+
+    function abrir() {
+      if (aberto) return;
+      aberto = true;
+      clearTimeout(tSai);
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      box.classList.remove('saindo');
+      root.classList.add('intro-on');
+      copiarCores();
+      contar();
+      focar();
+    }
+
+    ir.addEventListener('click', () => fechar());
+    addEventListener('keydown', e => { if (e.key === 'Enter' && aberto) fechar(); });
+
+    // Botão voltar/avançar do navegador
+    addEventListener('popstate', e => {
+      const c = e.state && e.state.ced;
+      if (c === 0) {
+        // mantém o painel como estava: não deixa a URL antiga reescrever os filtros
+        try {
+          if (hashAtual && location.hash.slice(1) !== hashAtual) history.replaceState(history.state, '', '#' + hashAtual);
+        } catch (err) {}
+        abrir();
+      } else if (c === 1) {
+        fechar(false);
+      }
+    });
+
+    focar();
   })();
 
   const TOUR = [

@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E %3Cdefs%3E %3ClinearGradient id=%22f%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22#2F6FEB%22/%3E%3Cstop offset=%221%22 stop-color=%22#0F8FA8%22/%3E%3C/linearGradient%3E %3CclipPath id=%22c%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22/%3E%3C/clipPath%3E %3C/defs%3E %3Cg clip-path=%22url(#c)%22%3E %3Crect width=%2264%22 height=%2264%22 fill=%22url(#f)%22/%3E %3Ccircle cx=%2244%22 cy=%2222%22 r=%229%22 fill=%22#FFB347%22/%3E %3Cpath d=%22M0 50 C14 44 26 44 40 49 C50 52 58 50 64 47 L64 64 L0 64Z%22 fill=%22#F4D6A0%22/%3E %3Crect x=%2211%22 y=%2236%22 width=%229%22 height=%2220%22 rx=%223%22 fill=%22#fff%22/%3E %3Crect x=%2224%22 y=%2228%22 width=%229%22 height=%2228%22 rx=%223%22 fill=%22#fff%22/%3E %3Crect x=%2237%22 y=%2240%22 width=%229%22 height=%2216%22 rx=%223%22 fill=%22#fff%22 opacity=%22.0%22/%3E %3C/g%3E %3C/svg%3E ">
   <script>try{var t=localStorage.getItem('ced-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-  <script>try{if(!sessionStorage.getItem('ced-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on')}catch(e){}</script>
+  <script>try{var s=sessionStorage,n=performance.getEntriesByType('navigation')[0],rec=!!n&&n.type==='reload',topo=Number(s.getItem('ced-y')||0)<10;if((!s.getItem('ced-intro')||(rec&&topo))&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on');addEventListener('pagehide',function(){try{s.setItem('ced-y',String(Math.round(scrollY)))}catch(e){}})}catch(e){}</script>
   <title>Ceará em dados | Indicadores municipais</title>
 
 
@@ -23,7 +23,7 @@
 
   <script src="vendor/d3.min.js" defer></script>
   <script src="data.js?v=12" defer></script>
-  <script src="app.js?v=12" defer></script>
+  <script src="app.js?v=13" defer></script>
 </head>
 
 <body>
