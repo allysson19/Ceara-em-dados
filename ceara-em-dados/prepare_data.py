@@ -12,7 +12,7 @@ import pandas as pd
 BASE = os.path.dirname(os.path.abspath(__file__))
 PIB = "dados/pib_municipios_ce_per_capita.csv"
 MAPA = "dados/ceara.json"
-IDEB = "dados/br_inep_ideb_municipio.csv"   # pode ser .csv ou .csv.gz
+IDEB = "dados/br_inep_ideb_municipio.csv"  
 
 
 def achar(padrao):
@@ -55,9 +55,6 @@ def serie_larga(id, nome, grupo, desc, fmt, df, prefixo, anos, log=False, casas=
                             log=log, anos=anos, v=v))
 
 
-# fmt aceitos: "brl" (R$), "int" (inteiro), "d1" (1 casa), "d2" (2 casas), "pct" (%), "auto" (até 3 casas)
-
-# ============================== ECONOMIA ==============================
 estatico("pib_pc", "PIB per capita (R$)", "Economia",
          "Riqueza produzida no município dividida pelo número de habitantes.",
          "brl", pib, "pib_per_capita", log=True)
@@ -68,20 +65,17 @@ estatico("pib_total", "PIB (R$)", "Economia",
          "brl", pib, "pib", log=True)
 
 
-# ---- Ajuda para casar nomes de município ----
 def norm(x):
     x = unicodedata.normalize("NFD", str(x)).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]", "", x)
 
 
-# grafias fora do padrão encontradas nos CSVs -> grafia oficial (IBGE)
 ALIAS = {
     "vazeaalegre": "varzeaalegre",
-    "juazdonort": "juazeirodonorte",     # unidades prisionais
-    "jdonorte": "juazeirodonorte",       # unidades prisionais
+    "juazdonort": "juazeirodonorte",     
+    "jdonorte": "juazeirodonorte",       
 }
 por_nome = {norm(m["n"]): cod for cod, m in meta.items()}
-# "Deputado Irapuan Pinheiro" (SEFAZ) x "Dep. Irapuan Pinheiro" (IDHM): aceita as duas grafias
 for _k, _cod in list(por_nome.items()):
     if _k.startswith("deputado"):
         por_nome.setdefault("dep" + _k[8:], _cod)
@@ -112,7 +106,6 @@ def tabela(d):
     return pd.DataFrame({"c": list(d), "v": list(d.values())})
 
 
-# ============================== EDUCAÇÃO ==============================
 if os.path.exists(IDEB) or os.path.exists(IDEB + ".gz"):
     d = pd.read_csv(IDEB if os.path.exists(IDEB) else IDEB + ".gz")
     d = d[(d.sigla_uf == "CE") & (d.rede == "municipal") & (d.ensino == "fundamental")]
@@ -122,19 +115,16 @@ if os.path.exists(IDEB) or os.path.exists(IDEB + ".gz"):
     serie("ideb_f", "IDEB, anos finais (6º ao 9º)", "Educação", desc_ideb, "d1",
           d[d.anos_escolares == "finais (6-9)"], "ideb", "id_municipio")
 else:
-    # Sem o CSV do IDEB na pasta: mantém os indicadores de IDEB que já estão no data.js.
     antigo = json.loads(open("data.js", encoding="utf-8").readline()[len("const D="):].strip().rstrip(";"))
     manter = [i for i in antigo["ind"] if i["id"].startswith("ideb")]
     indicadores.extend(manter)
     print("AVISO: IDEB csv não encontrado; reaproveitado do data.js:", [i["id"] for i in manter])
 
-# ---- Escolas profissionais (EEEP) ----
 escolas = contar_por_cidade("dados/escolas_profissionaisAS_WKT.csv", "municipio", "escolas profissionais")
 estatico("escolas_prof", "Escolas profissionais (EEEP)", "Educação",
          "Número de Escolas Estaduais de Educação Profissional no município.",
          "int", tabela(escolas), "v", cod="c")
 
-# ---- Escolas públicas (somente em atividade) ----
 publicas = contar_por_cidade(achar("escolas_publicas*.csv"), "municipio", "escolas públicas",
                              filtro=lambda t: t[t["situacao"] == "Em atividade"])
 estatico("escolas_pub", "Escolas públicas em atividade", "Educação",
@@ -142,7 +132,6 @@ estatico("escolas_pub", "Escolas públicas em atividade", "Educação",
          "int", tabela(publicas), "v", cod="c")
 
 
-# ============================== SAÚDE ==============================
 def contagem(csv_path, col):
     """Soma uma coluna de quantidade por município. Quem não aparece no arquivo tem 0, não 'sem dado'."""
     df = pd.read_csv(csv_path, encoding="utf-8-sig")
@@ -158,13 +147,11 @@ def contagem(csv_path, col):
 delegacias = contagem("dados/delegacias_por_municipio.csv", "quantidade_delegacias")
 hospitais = contagem("dados/hospitais_por_municipio.csv", "quantidade_hospitais")
 
-# ---- UPAs / unidades de pronto atendimento ----
 upas = contar_por_cidade(achar("upas*.csv"), "municipio", "UPAs")
 estatico("upas", "UPAs e unidades de pronto atendimento", "Saúde",
          "Número de UPAs e outras unidades de pronto atendimento (inclui salas de estabilização) no município.",
          "int", tabela(upas), "v", cod="c")
 
-# ---- Hospitais com coordenadas (WKT) -> pontos no mapa; também serve para conferir a contagem ----
 pontos = []
 for r in pd.read_csv("dados/hospital_regionalAS_WKT.csv", encoding="utf-8-sig").itertuples():
     lon, lat = map(float, re.findall(r"-?\d+\.\d+", r.WKT))
@@ -181,7 +168,6 @@ estatico("hospitais", "Hospitais estaduais de referência", "Saúde",
          "Hospitais regionais e de referência do Estado (7 unidades). Não inclui toda a rede hospitalar; municípios sem unidade aparecem com 0.",
          "int", tabela(hospitais), "v", cod="c")
 
-# ============================== SEGURANÇA ==============================
 pib_pop = {str(r.ibge7): r.populacao for r in pib.itertuples()}
 estatico("delegacias", "Delegacias (quantidade)", "Segurança",
          "Número de delegacias no município. Municípios que não constam na base aparecem com 0.",
@@ -190,9 +176,7 @@ estatico("delegacias_100k", "Delegacias por 100 mil habitantes", "Segurança",
          "Delegacias divididas pela população, para comparar municípios de tamanhos diferentes.",
          "d1", tabela({c: delegacias[c] / pib_pop[c] * 1e5 for c in delegacias}), "v", cod="c")
 
-# ---- Unidades prisionais em funcionamento ----
-# Contam só as de situação "Ativado"/"Ativo". As 12 com situação em branco (provavelmente
-# planejadas ou em construção) ficam de fora. Para incluí-las, troque o filtro por: lambda t: t
+
 prisoes = contar_por_cidade(
     achar("unidades_prisionais*.csv"), "municipio", "unidades prisionais",
     filtro=lambda t: t[t["situacao"].isin(["Ativado", "Ativo"])])
@@ -200,7 +184,6 @@ estatico("prisoes", "Unidades prisionais em funcionamento", "Segurança",
          "Número de unidades prisionais ativas no município (exclui desativadas e as sem situação informada). Municípios sem unidade aparecem com 0.",
          "int", tabela(prisoes), "v", cod="c")
 
-# ---- Policiamento rodoviário: PRF (federal) e PRE (estadual) ----
 prf = contar_por_cidade(achar("prf*.csv"), "município", "PRF")
 pre = contar_por_cidade(achar("pre*.csv"), "cidade", "PRE")
 pol_rod = {c: prf[c] + pre[c] for c in meta}
@@ -215,10 +198,8 @@ estatico("pol_rod", "Policiamento rodoviário (PRF + PRE)", "Segurança",
          "Soma das unidades da PRF e dos postos da PRE no município.",
          "int", tabela(pol_rod), "v", cod="c")
 
-# ============== IDHM, SANEAMENTO E DEMOGRAFIA (arquivo idhmAS_WKT.csv) ==============
 idh = pd.read_csv(achar("idhm*.csv"), encoding="utf-8-sig")
 
-# Chave: aceita código com 7 ou 6 dígitos e devolve o ibge7 usado em meta
 por6 = {c[:6]: c for c in meta}
 
 
@@ -232,18 +213,15 @@ if idh["cod"].isna().any():
     print("AVISO: municípios sem correspondência no idhm:", idh.loc[idh.cod.isna(), "municipio"].tolist())
 idh = idh.dropna(subset=["cod"])
 
-# Colunas derivadas
 for a in (2000, 2010, 2022):
     idh[f"pct_urbana_{a}"] = idh[f"populacao_urbana_{a}"] / idh[f"populacao_total_{a}"] * 100
 idh["densidade_2022"] = idh["populacao_total_2022"] / idh["area_km2"]
 idh["cresc_pop_10_22"] = (idh["populacao_total_2022"] / idh["populacao_total_2010"] - 1) * 100
 
-# Desenvolvimento humano (3 casas: 0,454 não pode virar 0,45)
 serie_larga("idhm", "IDHM", "Desenvolvimento humano",
             "Índice de Desenvolvimento Humano Municipal (0 a 1): longevidade, educação e renda.",
             "auto", idh, "idhm", [2000, 2010], casas=3)
 
-# Saneamento
 serie_larga("agua", "Domicílios com rede de água (%)", "Saneamento",
             "Percentual de domicílios ligados à rede geral de abastecimento de água.",
             "pct", idh, "%_domicilios_ligados_rede_geral_agua", [2010, 2022])
@@ -254,7 +232,6 @@ serie_larga("lixo", "Domicílios com coleta de lixo (%)", "Saneamento",
             "Percentual de domicílios atendidos por coleta de lixo.",
             "pct", idh, "%_domicilios_com_coleta_lixo", [2010, 2022])
 
-# Demografia
 serie_larga("pct_urb", "População urbana (%)", "Demografia",
             "Parcela da população que vive em área urbana.",
             "pct", idh, "pct_urbana", [2000, 2010, 2022])
@@ -268,9 +245,7 @@ estatico("cresc_pop", "Crescimento populacional 2010–2022 (%)", "Demografia",
          "Variação da população entre os Censos de 2010 e 2022.",
          "pct", idh, "cresc_pop_10_22", cod="cod")
 
-# ============== INDÚSTRIA (SEFAZ): empresas industriais por município, 2003-2025 ==============
-# O arquivo é uma exportação em UTF-16, separada por tabulação, com 2 linhas de título antes do
-# cabeçalho e ponto como separador de milhar (ex.: "6.456"). Células vazias viram "sem dado".
+
 _arq_ind = achar("industria1*.csv")
 _raw = open(_arq_ind, "rb").read()
 _enc = "utf-16" if _raw[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
@@ -288,7 +263,6 @@ serie_larga("empresas_ind", "Empresas industriais", "Economia",
             "Número de empresas industriais no município, por ano (Secretaria da Fazenda do Ceará). Anos sem informação aparecem como 'sem dado'.",
             "int", ind_df, "empresas", ANOS_IND, log=True)
 
-# Por 10 mil habitantes, em 2022 (mesmo ano do Censo, para a divisão ser coerente)
 _pop22 = idh.set_index("cod")["populacao_total_2022"]
 ind_df["empresas_10k_2022"] = ind_df.apply(
     lambda r: r["empresas_2022"] / _pop22[r["cod"]] * 1e4 if r["cod"] in _pop22.index else None, axis=1)
@@ -296,9 +270,7 @@ estatico("empresas_ind_10k", "Empresas industriais por 10 mil habitantes (2022)"
          "Empresas industriais de 2022 divididas pela população do Censo 2022, para comparar municípios de tamanhos diferentes.",
          "d1", ind_df, "empresas_10k_2022", cod="cod")
 
-# ============== AJUDAS PARA OS ARQUIVOS EM TABELA LARGA (comércio e saúde) ==============
-# Esses arquivos vêm em UTF-16/tabulação, com 3 linhas de cabeçalho (grupo, indicador, ano), um
-# município por linha (ou uma linha por fonte) e números no formato brasileiro ("1,00", "6.456,00").
+
 def ler_exportacao(padrao):
     bruto = open(achar(padrao), "rb").read()
     enc = "utf-16" if bruto[:2] in (b"\xff\xfe", b"\xfe\xff") else "utf-8-sig"
@@ -340,9 +312,7 @@ def serie_tab(id, nome, grupo, desc, fmt, m, log=False, zero_se_vazio=False, ano
                             log=log, anos=list(m.columns), v=v))
 
 
-# ============== COMÉRCIO (SEFAZ-CE e JUCEC): arquivo Indicador_1.csv ==============
-#   SEFAZ-CE -> estabelecimentos existentes (estoque)
-#   JUCEC    -> empresas abertas e fechadas no ano (fluxo)
+
 com_raw = ler_exportacao("Indicador*.csv")
 SEFAZ, JUCEC = "SEFAZ", "Junta"
 
@@ -362,14 +332,12 @@ serie_tab("com_atacado", "Estabelecimentos atacadistas", "Comércio",
           "Estabelecimentos comerciais atacadistas existentes no município (SEFAZ-CE). Município sem atacadista aparece como sem dado.",
           "int", com_bloco("Total de estabelecimentos comerciais atacadista", SEFAZ), log=True)
 
-# Por 10 mil habitantes em 2022 (mesmo ano do Censo)
 _pop22 = idh.set_index("cod")["populacao_total_2022"]
 _com10k = {c: com_total.loc[c, 2022] / _pop22[c] * 1e4 for c in com_total.index if c in _pop22.index}
 estatico("com_10k", "Estabelecimentos comerciais por 10 mil habitantes (2022)", "Comércio",
          "Estabelecimentos comerciais de 2022 divididos pela população do Censo 2022, para comparar municípios de tamanhos diferentes.",
          "d1", tabela(_com10k), "v", cod="c")
 
-# Abertura e fechamento de empresas (JUCEC). Ano sem registro conta como 0.
 com_aber = com_bloco("Movimento de constituição de empresas", JUCEC)
 com_fech = com_bloco("Movimento de extinção de empresas", JUCEC)
 serie_tab("emp_abertas", "Empresas abertas no ano", "Comércio",
@@ -386,10 +354,7 @@ serie_tab("mei_abertos", "MEIs abertos no ano", "Comércio",
           "int", com_bloco("Movimento de constituição de empresas - Microempreendedor Individual - MEI", JUCEC),
           log=True, zero_se_vazio=True)
 
-# ============== SAÚDE (SESA): arquivo saude.csv — unidades de saúde ligadas ao SUS ==============
-# De 2003 para 2004 o total do Ceará cai de 3.935 para 2.365 (-40%) e depois volta a subir: é uma
-# mudança na forma de contar, não perda real de unidades. Por isso a série começa em 2004.
-# Para incluir 2001-2003, troque ANO_INICIO_SAUDE por 2001.
+
 ANO_INICIO_SAUDE = 2004
 saude_raw = ler_exportacao("saude*.csv")
 
@@ -401,7 +366,6 @@ def saude(titulo):
 sus_total = saude("Unidades de saúde ligadas ao SUS")
 sus_priv = saude("Unidades de saúde ligadas ao SUS - Privadas")
 sus_pub = saude("Unidades de saúde ligadas ao SUS - Públicas")
-# A coluna de públicas está vazia em 2017 no arquivo todo; reconstruída como total - privadas
 sus_pub[2017] = sus_total[2017] - sus_priv[2017].fillna(0)
 POR_TIPO = "Unidades de saúde ligadas ao SUS, por tipo - "
 
@@ -427,17 +391,7 @@ serie_tab("saude_caps", "Centros de atenção psicossocial - CAPS (SUS)", "Saúd
           "Centros de atenção psicossocial ligados ao SUS no município (SESA). Município sem CAPS conta como 0. Série a partir de 2008.",
           "int", saude(POR_TIPO + "Centro de atenção psicossocial"), zero_se_vazio=True)
 
-# ---- NOVOS INDICADORES: copie um bloco acima e troque os nomes. Exemplo:
-# serie("saeb_mat", "Nota Saeb em matemática (anos iniciais)", "Educação",
-#       "Média padronizada no Saeb.", "d1",
-#       d[d.anos_escolares == "iniciais (1-5)"], "nota_saeb_matematica", "id_municipio")
-# outro = pd.read_csv("dados/meu_arquivo.csv")
-# estatico("meu_id", "Meu indicador", "Saúde", "Descrição.", "d2", outro, "coluna", cod="ibge7")
-# ============== DESENVOLVIMENTO HUMANO — ÍNDICE DE PROGRESSO SOCIAL (IPS Brasil 2026) ==============
-# Arquivo dados/ips_brasil_2026_ce.csv (só tem o nome do município, sem código IBGE; casamos pelo nome).
-# Notas de 0 a 100 (quanto maior, melhor). O IPS é a média das 3 dimensões, e cada dimensão é a média
-# dos seus 4 componentes. Entram aqui o índice geral, as dimensões e os componentes; as dezenas de
-# indicadores brutos do arquivo (unidades diferentes) ficam de fora.
+
 ips_raw = pd.read_csv(achar("ips_brasil*.csv"), encoding="utf-8-sig")
 ips_raw.columns = [c.strip() for c in ips_raw.columns]
 ips_raw["cod"] = ips_raw["Município"].map(cod_do_municipio)
@@ -486,13 +440,7 @@ IPS_INDICES = [
 for _id, _nome, _coluna, _desc in IPS_INDICES:
     estatico(_id, _nome, "Desenvolvimento humano", _desc, "d2", ips_raw, _coluna, cod="cod")
 
-# ============== EDUCAÇÃO — INFANTIL, FUNDAMENTAL, MÉDIO E PROFISSIONAL (INEP e SEDUC-CE) ==============
-# Quatro exportações em tabela larga (UTF-16, 3 linhas de cabeçalho, várias linhas por município, uma por fonte):
-#   dados/educacao_infantil.csv, educacao_fundamental.csv, educacao_medio.csv, educacao_profissional.csv
-# Os arquivos trazem centenas de colunas (desdobramentos por rede, série, grau de formação, localização...).
-# Aqui entram só os indicadores com cobertura nos 184 municípios e leitura direta: matrícula, escolas,
-# professores, taxas de rendimento, distorção idade-série, SPAECE e IDEB do médio. Para somar outro, copie um
-# bloco abaixo e troque o título (texto exato do cabeçalho da 2ª linha do arquivo).
+
 def _n(s):
     return re.sub(r"\s+", " ", str(s)).strip()
 
@@ -535,14 +483,13 @@ FONTE_EDU = "(INEP e SEDUC-CE)"
 SEM_AVAL = " Não há dado de 2020 e 2021, então esses anos não aparecem."
 
 
-# Só estes aparecem no painel (os principais). Os outros blocos abaixo ficam prontos: para trazer um de volta,
-# acrescente o id dele nesta lista e rode o script de novo.
+
 EDU_PRINCIPAIS = {
-    "inf_mat", "fun_mat", "med_mat", "prof_mat",            # tamanho da rede (matrícula)
-    "fun_aband", "fun_dist", "med_aband", "med_dist",       # abandono e atraso escolar
-    "fun_lp5", "fun_mt5", "med_lp", "med_mt",               # aprendizado (SPAECE)
-    "alfa_ant", "alfa_lp",                                  # alfabetização (SPAECE Alfa)
-    "med_ideb",                                             # IDEB do ensino médio
+    "inf_mat", "fun_mat", "med_mat", "prof_mat",            
+    "fun_aband", "fun_dist", "med_aband", "med_dist",       
+    "fun_lp5", "fun_mt5", "med_lp", "med_mt",               
+    "alfa_ant", "alfa_lp",                                 
+    "med_ideb",                                 
 }
 
 
@@ -552,7 +499,6 @@ def edu(id, nome, desc, fmt, m, log=False, zero_se_vazio=False):
     serie_tab(id, nome, "Educação", desc, fmt, m, log=log, zero_se_vazio=zero_se_vazio)
 
 
-# ---- Educação infantil ----
 inf_mat = bloco_edu(edu_inf, "Matrícula inicial da educação infantil")
 inf_doc = bloco_edu(edu_inf, "Docentes da educação infantil")
 edu("inf_mat", "Infantil · Matrícula inicial",
@@ -572,7 +518,6 @@ edu("inf_sup", "Infantil · Docentes com ensino superior (%)",
     "trazem zero em todos os municípios, o que parece dado não preenchido, e esses anos foram omitidos.",
     "pct", ate(bloco_edu(edu_inf, "Percentual de docentes na educação infantil com grau de formação superior (%)"), 2023))
 
-# ---- Ensino fundamental ----
 fun_mat = bloco_edu(edu_fun, "Matrícula inicial no ensino fundamental")
 fun_doc = bloco_edu(edu_fun, "Docentes do ensino fundamental")
 edu("fun_mat", "Fundamental · Matrícula inicial",
@@ -620,7 +565,6 @@ edu("fun_lp9", "Fundamental · SPAECE 9º ano, português (proficiência)",
 edu("fun_mt9", "Fundamental · SPAECE 9º ano, matemática (proficiência)",
     "Proficiência média em matemática dos alunos do 9º ano da rede municipal no SPAECE, em pontos da escala da avaliação (SEDUC-CE)." + SEM_AVAL,
     "d1", bloco_edu(edu_fun, "Proficiência média em matemática - SPAECE 9º ano - Rede municipal (%)"))
-# SPAECE Alfa (2º ano): a avaliação mudou em 2024 (nova escala e novos níveis), então são séries separadas.
 edu("alfa_ant", "Alfabetização · SPAECE Alfa, nível desejável (2014-2023)",
     "Percentual de alunos do 2º ano da rede municipal no nível Desejável em língua portuguesa no SPAECE Alfa (SEDUC-CE). "
     "A avaliação mudou em 2024 (nova escala e novos níveis); por isso a série nova é outro indicador." + SEM_AVAL,
@@ -638,7 +582,6 @@ edu("alfa_mt", "Alfabetização · SPAECE Alfa, matemática: proficiente ou avan
     "(soma dos dois níveis; SEDUC-CE). Avaliação aplicada a partir de 2024.",
     "pct", _alfa_mt)
 
-# ---- Ensino médio ----
 med_mat = bloco_edu(edu_med, "Matrícula inicial no ensino médio")
 med_doc = bloco_edu(edu_med, "Docentes do ensino médio")
 edu("med_mat", "Médio · Matrícula inicial",
@@ -685,7 +628,6 @@ edu("med_ideb", "Médio · IDEB da 3ª série (rede estadual)",
     "É um indicador diferente do IDEB dos anos iniciais e finais, que vem da rede municipal.",
     "d1", bloco_edu(edu_med, "Índice de Desenvolvimento da Educação Básica (IDEB) - 3ª série no ensino médio - Rede estadual"))
 
-# ---- Educação profissional ----
 edu("prof_mat", "Profissional · Matrícula inicial",
     f"Alunos matriculados na educação profissional no município, em todas as redes, por ano {FONTE_EDU}. Município sem registro no ano conta como 0.",
     "int", bloco_edu(edu_pro, "Matrícula inicial na educação profissional"), log=True, zero_se_vazio=True)
@@ -693,14 +635,7 @@ edu("prof_est", "Profissional · Estabelecimentos",
     f"Estabelecimentos com educação profissional no município, em todas as redes, por ano {FONTE_EDU}. Município sem registro no ano conta como 0.",
     "int", bloco_edu(edu_pro, "Estabelecimentos com educação profissional"), log=True, zero_se_vazio=True)
 
-# IMPORTANTE: cole novos blocos ACIMA desta linha (antes do sort), para a aba não aparecer duas vezes.
 
-# ============================== FECHAMENTO ==============================
-# Agrupa as abas na ordem desejada (sort é estável: mantém a ordem dentro de cada grupo)
-# ============== CULTURA (SECULT): arquivo cultura.csv — museus, teatros e bibliotecas ==============
-# Museus e teatros: a soma do Ceará salta de 2003 para 2004 (museus 51 -> 94, teatros 38 -> 48), o que
-# parece mudança na forma de levantar os dados, não surgimento real de equipamentos. Por isso começam em 2004.
-# Não há dados entre 2017 e 2021 no arquivo. Para incluir 2001-2003, troque ANO_INICIO_CULTURA por 2001.
 ANO_INICIO_CULTURA = 2004
 cult_raw = ler_exportacao("*cultura*.csv")
 
@@ -717,10 +652,7 @@ serie_tab("bibliotecas", "Bibliotecas públicas municipais", "Cultura",
           "Município sem registro conta como 0; não há dados de 2017 a 2021.",
           "int", bloco_larga(cult_raw, "Bibliotecas públicas municipais"), zero_se_vazio=True)
 
-# ============== SEGURANÇA — OCORRÊNCIAS (SSPDS-CE): furto, racismo, homofobia/transfobia ==============
-# Arquivo gerado a partir das planilhas de ocorrências (uma linha por registro) e já somado por
-# município e ano: dados/seguranca_ocorrencias_por_municipio_ano.csv (indicador, municipio, ano, ocorrencias).
-# Município/ano sem registro conta como 0 (é contagem de ocorrências, não ausência de dado).
+
 oc = pd.read_csv("dados/seguranca_ocorrencias_por_municipio_ano.csv", encoding="utf-8-sig")
 oc["cod"] = oc["municipio"].map(cod_do_municipio)
 if oc["cod"].isna().any():
@@ -738,7 +670,6 @@ serie_tab("furtos", "Furtos registrados no ano", "Segurança",
           "Ocorrências de furto registradas no município no ano (SSPDS-CE). Município sem registro conta como 0. "
           "Atenção: a base não tem nenhum registro de abril a junho de 2014, então esse ano está subcontado.",
           "int", furto, log=True)
-# Taxa por 100 mil habitantes, só nos anos de Censo (2010 e 2022), para o denominador ser do mesmo ano
 _taxa = pd.DataFrame({a: furto[a] / idh.set_index("cod")[f"populacao_total_{a}"].reindex(furto.index) * 1e5
                       for a in (2010, 2022)})
 serie_tab("furtos_100k", "Furtos por 100 mil habitantes", "Segurança",
@@ -763,7 +694,7 @@ CONTAGENS = {"hospitais", "delegacias", "upas", "escolas_prof", "escolas_pub",
              "furtos", "racismo", "homofobia", "prof_mat"}
 for i in indicadores:
     if i["id"] in CONTAGENS:
-        i["contagem"] = True   # o app não lista municípios com 0 no "Top 5"
+        i["contagem"] = True   
 
 dados = {"topo": json.load(open(MAPA)), "meta": meta, "ind": indicadores, "pontos": {"hospitais": pontos}}
 with open("data.js", "w", encoding="utf-8") as f:

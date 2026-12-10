@@ -124,20 +124,17 @@ if (!window.d3 || typeof D === 'undefined') {
     hov: null
   };
 
-  // Grupos abertos na lista lateral e no cartão (lembram o que o usuário abriu).
   const gruposAbertos = new Set();
   const cardAbertos = new Set();
 
   const maisProximo = (lista, alvo) =>
     lista.reduce((a, b) => Math.abs(b - alvo) < Math.abs(a - alvo) ? b : a);
 
-  // Ano usado de fato por um indicador: o ano do controle, ou o mais próximo que ele tem.
   const anoDe = i => {
     if (!i || !i.anos || !i.anos.length) return null;
     return i.anos.includes(S.year) ? S.year : maisProximo(i.anos, S.year);
   };
 
-  // O controle de ano acompanha o indicador do mapa; se ele não tem série, acompanha os eixos do gráfico.
   const anosSlider = () => {
     const cur = ind(S.cur);
     const lista = cur?.anos?.length
@@ -177,8 +174,7 @@ if (!window.d3 || typeof D === 'undefined') {
       );
   };
 
-  // Valores menores ficam em azul claro.
-  // Valores maiores ficam em azul escuro.
+  
   const RAMP = [
     '#DCEBFE', // Menor valor: azul claro
     '#BFDBFE',
@@ -226,21 +222,12 @@ if (!window.d3 || typeof D === 'undefined') {
   let brushSet = null, brushPx = null, movendoBrush = false, hashAtual = '';
   let cache = {};
 
-  // Para indicadores históricos, considera apenas o ano selecionado.
   const allv = i => Object.keys(i?.v || {})
     .map(c => get(i, c))
     .filter(v => v != null && Number.isFinite(v))
     .sort(d3.ascending);
 
-  /*
-   * Escala de cores por quantis.
-   * Em contagens (hospitais, delegacias) muitos municípios têm o mesmo
-   * valor mínimo (0). Numa escala de quantis comum, esses empates ficariam
-   * com uma cor intermediária, o que engana. Aqui, quando mais de 20% dos
-   * municípios estão empatados no menor valor, esse valor recebe a cor mais
-   * clara e os quantis são calculados só com os demais.
-   * A função devolvida tem a propriedade legendValues, usada na legenda.
-   */
+ 
   function construirEscala(values, grupo) {
     const f = interp(grupo);
 
@@ -250,8 +237,7 @@ if (!window.d3 || typeof D === 'undefined') {
       return vazia;
     }
 
-    // Poucos valores distintos (ex.: 0, 1, 3 hospitais): uma cor por valor.
-    // Evita faixas de quantis repetidas e rótulos duplicados na legenda.
+   
     const distintos = [...new Set(values)];
 
     if (distintos.length >= 2 && distintos.length <= 8) {
@@ -369,7 +355,6 @@ if (!window.d3 || typeof D === 'undefined') {
     hl();
   }
 
-  // Clicar de novo no município já selecionado remove a seleção.
   function pick(c) {
     painelAberto = false;
     S.sel = S.sel == c ? null : c;
@@ -420,17 +405,14 @@ if (!window.d3 || typeof D === 'undefined') {
       }
     });
 
-  // Camada de pontos: hospitais com coordenadas, agrupados por município
-  // (em Fortaleza há três hospitais a poucas centenas de metros um do outro).
+  
   const camadaPontos = map.append('g').attr('class', 'pontos');
 
-  // Contorno e sombra do estado: camada logo abaixo dos municípios.
   map.insert('path', ':first-child')
     .attr('class', 'sombra')
     .attr('d', pg({ type: 'FeatureCollection', features: feats }))
     .attr('aria-hidden', 'true');
 
-  // Rótulos de orientação: cidade, alinhamento, deslocamento x e y.
   const CIDADES = {
     '2304400': ['Fortaleza', 'end', -10, 4],
     '2312908': ['Sobral', 'middle', 0, -8],
@@ -714,7 +696,6 @@ if (!window.d3 || typeof D === 'undefined') {
         `<dl>${lista.map(linha).join('')}</dl></details>`;
     });
 
-    // Primeiro os gráficos do indicador escolhido; depois os valores, por aba.
     el.hidden = false;
     const chaveCard = S.sel + '|' + S.cur + '|' + S.cmp;
     el.classList.toggle('anima', !RM && chaveCard !== ultimaChaveCard);
@@ -826,13 +807,11 @@ if (!window.d3 || typeof D === 'undefined') {
       .filter(d => d.v != null && !(I.contagem && d.v <= 0))
       .sort((a, b) => b.v - a.v);
 
-    // Posição considerando empates (mesmo critério do card).
     const posicao = d => todos.filter(x => x.v > d.v).length + 1;
 
     const data = todos.slice(0, 5).map(d => ({ ...d, pos: posicao(d) }));
     const nTop = data.length;
 
-    // Se o município selecionado está fora do top 5, mostra ele também.
     if (!data.some(d => d.c === selCod)) {
       const sel = todos.find(d => d.c === selCod);
       if (sel) data.push({ ...sel, pos: posicao(sel) });
@@ -884,7 +863,6 @@ if (!window.d3 || typeof D === 'undefined') {
         hover(null);
       });
 
-    // Valor ao lado de cada barra.
     sv.append('g')
       .selectAll('text')
       .data(data)
@@ -1124,12 +1102,10 @@ if (!window.d3 || typeof D === 'undefined') {
     }
   }
 
-  // Corta textos longos com reticências.
   function abrev(texto, max) {
     return texto.length > max ? texto.slice(0, max - 1) + '…' : texto;
   }
 
-  // Quebra um rótulo em até 'linhas' linhas de 'max' caracteres (a última leva reticências).
   function quebrar(texto, max, linhas) {
     const palavras = String(texto).split(/\s+/);
     const out = [];
@@ -1154,7 +1130,6 @@ if (!window.d3 || typeof D === 'undefined') {
     return out.map(l => abrev(l, max));
   }
 
-  // Nomes curtos para os eixos do gráfico de perfil do município.
   const ROTULOS_CURTOS = {
     pib_pc: 'PIB per capita',
     pop: 'População',
@@ -1173,7 +1148,6 @@ if (!window.d3 || typeof D === 'undefined') {
     return ds.map(x => x / mx * 600);
   }
 
-  // Texto automático sobre o município no indicador atual.
   function textoResumo(c) {
     const I = ind(S.cur);
     if (!I) return '';
@@ -1220,7 +1194,6 @@ if (!window.d3 || typeof D === 'undefined') {
     (el.querySelector('p.desc') || el.querySelector('h3')).after(box);
   }
 
-  // Ficha do município em PNG, pronta para compartilhar.
   function exportarFicha(c) {
     const I = ind(S.cur), nome = D.meta[c].n;
     if (!I) return;
@@ -1307,7 +1280,6 @@ if (!window.d3 || typeof D === 'undefined') {
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml);
   }
 
-  // Quem subiu e quem caiu de posição entre dois anos.
   function movimentos() {
     const box = $('#mov-chart'), sa = $('#mov-a'), sb = $('#mov-b'), desc = $('#mov-desc');
     if (!box || !sa || !sb) return;
@@ -1357,7 +1329,6 @@ if (!window.d3 || typeof D === 'undefined') {
     box.querySelectorAll('.mov-row').forEach(b => b.classList.toggle('sel', b.dataset.c == S.sel));
   }
 
-  // Recorte feito no gráfico de dispersão: destaca os municípios no mapa.
   function setBrush(set) {
     brushSet = set && set.size ? set : null;
     aplicarBrush();
@@ -1383,7 +1354,6 @@ if (!window.d3 || typeof D === 'undefined') {
       (nomes.length > 24 ? `<span class="mais">+${nomes.length - 24}</span>` : '') + '</div>';
   }
 
-  // Ficha do dado.
   function mostrarInfo() {
     const I = ind(S.cur), dlg = $('#info-dlg');
     if (!I || !dlg) return;
@@ -1403,7 +1373,6 @@ if (!window.d3 || typeof D === 'undefined') {
     dlg.showModal();
   }
 
-  // Estado na URL (#ind=...&ano=...&mun=...).
   function escreverHash() {
     const I = ind(S.cur), p = new URLSearchParams();
     p.set('ind', S.cur);
@@ -1462,8 +1431,6 @@ if (!window.d3 || typeof D === 'undefined') {
       card('Com dado', `${arr.length} de ${Object.keys(D.meta).length}`, '<span class="kn">municípios</span>');
   }
 
-  // Painel de indicadores compacto: no celular (mapa vem primeiro) e no
-  // desktop quando um município está aberto na lateral.
   let painelAberto = false;
   const mqMobile = matchMedia('(max-width: 900px)');
 
@@ -1567,7 +1534,6 @@ if (!window.d3 || typeof D === 'undefined') {
     );
   }
 
-  // Agrupa uma lista de indicadores pelo campo "grupo" (mantém a ordem de aparição).
   function porGrupo(lista) {
     const m = new Map();
     lista.forEach(i => {
@@ -1618,7 +1584,6 @@ if (!window.d3 || typeof D === 'undefined') {
       $('#list').innerHTML = html;
     }
 
-    // Lembra o que o usuário abriu ou fechou (clique no título, não abertura por código).
     document.querySelectorAll('#list details.grp > summary').forEach(sm => {
       sm.addEventListener('click', () => {
         const d = sm.parentElement;
@@ -1726,10 +1691,8 @@ if (!window.d3 || typeof D === 'undefined') {
       return;
     }
 
-    // Remove BOM e normaliza quebras de linha.
     txt = txt.replace(/^\uFEFF/, '').trim();
 
-    // Detecta o separador com base no cabeçalho.
     const detectarSeparador = texto => {
       const primeiraLinha = texto.split(/\r?\n/)[0] || '';
       const candidatos = [',', ';', '\t', '|'];
@@ -1768,7 +1731,6 @@ if (!window.d3 || typeof D === 'undefined') {
           rows = tentativa;
         }
       } catch (_) {
-        // Tenta outro separador.
       }
     }
 
@@ -1822,8 +1784,7 @@ if (!window.d3 || typeof D === 'undefined') {
       return;
     }
 
-    // Mapas para casar o CSV com os municípios do mapa.
-    // Aceita código IBGE com 7 dígitos, com 6 dígitos, ou o nome.
+    
     const codigosMeta = new Map();
     const nomesMeta = new Map();
 
@@ -1866,14 +1827,7 @@ if (!window.d3 || typeof D === 'undefined') {
       return null;
     };
 
-    /*
-     * Conversão de números:
-     * 1.234,56 -> 1234.56
-     * 1234,56  -> 1234.56
-     * 1234.56  -> 1234.56
-     * R$ 1.234,56 -> 1234.56
-     * 12,5% -> 12.5
-     */
+  
     const converterCSVNumero = valor => {
       if (valor == null) return null;
 
@@ -1905,7 +1859,6 @@ if (!window.d3 || typeof D === 'undefined') {
       const ultimoPonto = s.lastIndexOf('.');
 
       if (ultimaVirgula >= 0 && ultimoPonto >= 0) {
-        // O último separador é tratado como decimal.
         if (ultimaVirgula > ultimoPonto) {
           s = s.replace(/\./g, '').replace(',', '.');
         } else {
@@ -1941,7 +1894,6 @@ if (!window.d3 || typeof D === 'undefined') {
           partes[0].length <= 3 &&
           !/^0/.test(partes[0])
         ) {
-          // Exemplo: 1.234. Ambíguo; assume separador de milhar.
           s = partes.join('');
         }
       }
@@ -2098,7 +2050,6 @@ if (!window.d3 || typeof D === 'undefined') {
     IND.push(...novosIndicadores);
     addedCsvIds.push(...novosIndicadores.map(i => i.id));
 
-    // Mostra no mapa o primeiro indicador importado.
     S.cur = novosIndicadores[0].id;
 
     cache = {};
@@ -2316,7 +2267,6 @@ if (!window.d3 || typeof D === 'undefined') {
     });
   }
 
-  // ---------- Abertura (uma vez por sessão) ----------
   (function abertura() {
     const root = document.documentElement, box = $('#intro');
     if (!box) return;
@@ -2329,7 +2279,6 @@ if (!window.d3 || typeof D === 'undefined') {
       try { p.style.setProperty('--len', Math.ceil(p.getTotalLength())); } catch (err) {}
     }
 
-    // Os municípios "acendem" com as cores do mapa real, de norte a sul.
     const gm = $('#intro-map .im-muns');
     if (gm) {
       const ms = [...document.querySelectorAll('#map path')].filter(x => !x.classList.contains('sombra'));
@@ -2341,7 +2290,6 @@ if (!window.d3 || typeof D === 'undefined') {
         q.style.setProperty('--d', (0.9 + (cy[i] - a) / ((z - a) || 1) * 1.2) + 's');
         gm.appendChild(q);
       });
-      // As cores do mapa são aplicadas pelo primeiro render, logo depois desta função.
       const copiarCores = (tent = 0) => {
         const qs = gm.querySelectorAll('path');
         let falta = false;
@@ -2376,7 +2324,6 @@ if (!window.d3 || typeof D === 'undefined') {
       setTimeout(() => {
         root.classList.remove('intro-on');
         box.remove();
-        // Repete a entrada do mapa, que já tinha rodado por trás da abertura.
         const ps = [...document.querySelectorAll('#map path')].filter(x => !x.classList.contains('sombra'));
         const ys = ps.map(x => { const b = x.getBBox(); return b.y + b.height / 2; });
         const [y0, y1] = d3.extent(ys);
@@ -2388,7 +2335,6 @@ if (!window.d3 || typeof D === 'undefined') {
         }, 1600);
       }, 500);
     }
-    // Só fecha pelo botão "Entrar no painel" (clique, toque, Enter ou espaço).
     const ir = $('#intro-go');
     ir.addEventListener('click', fechar);
     addEventListener('keydown', e => { if (e.key === 'Enter') fechar(); });
@@ -2444,7 +2390,6 @@ if (!window.d3 || typeof D === 'undefined') {
   });
   let tourVisto = false;
   try { tourVisto = localStorage.getItem('ced-tour') === '1'; } catch (err) {}
-  // Sem abrir sozinho: só destaca o botão "Como usar" para quem chega pela primeira vez.
   if (!tourVisto && $('#tour-btn')) $('#tour-btn').classList.add('pulse');
 
   if ($('#info-btn')) $('#info-btn').addEventListener('click', mostrarInfo);
