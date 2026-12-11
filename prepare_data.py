@@ -1,5 +1,3 @@
-"""Lê os arquivos da pasta dados/ e gera data.js (os dados que a página usa).
-Rode:  python prepare_data.py   e depois recarregue o index.html no navegador (Ctrl+F5)."""
 import glob
 import io
 import json
